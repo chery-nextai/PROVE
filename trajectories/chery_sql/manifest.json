@@ -1,0 +1,223 @@
+{
+  "model": "Qwen38-27B",
+  "total": 4145,
+  "datasets": [
+    {
+      "dataset": "spider",
+      "model": "Qwen38-27B",
+      "purpose": "Chery-SQL construction reference",
+      "count": 1034,
+      "cases_sha256": "9df8c17c97726f0ea9754848c298cae0224958c1fb8289fc02fbe50427af273c",
+      "source_manifest_sha256": "a7658bee01f7e1da5f7d7f6aded80c36a51670f60aaa517dad7a26d9c041ed4b",
+      "review_workbook_sha256": "68b9af330d8313761baf526847b2d228a12cf0f5d6f619e11fe9dfad5ea01dc7",
+      "review_alignment": {
+        "fields": [
+          "question",
+          "candidate_sql",
+          "final_sql"
+        ],
+        "matched": 1034,
+        "comparison": "strip surrounding whitespace only"
+      },
+      "recorded_method_versions": {
+        "cover-evidence-v4": 1034
+      },
+      "settings": {
+        "max_rounds": 3,
+        "max_llm_calls": 6,
+        "ppc_k": 3,
+        "max_db_calls": 30,
+        "query_timeout": 5,
+        "row_limit": 20000,
+        "evaluation_row_limit": 100000,
+        "request_timeout": 120,
+        "reasoning_effort": "low",
+        "enable_thinking": false,
+        "max_tokens": 2048,
+        "workers": 8
+      },
+      "nonempty_trace": 1032,
+      "nonempty_model_log": 1032,
+      "statuses": {
+        "verified": 899,
+        "abstained": 132,
+        "row_limit": 2,
+        "model_error": 1
+      },
+      "records_unchanged": true
+    },
+    {
+      "dataset": "cspider",
+      "model": "Qwen38-27B",
+      "purpose": "Chery-SQL construction reference",
+      "count": 1034,
+      "cases_sha256": "06c9c94ae93e1c25f85579c3b048c5d0f736d41780c14d4cda281bf46814b409",
+      "source_manifest_sha256": "38b05a1dd5269f0704ceed1230ce236c1647e573f8c27a98581d65233675c87a",
+      "review_workbook_sha256": "302da63f1385599eab8e0de2d70bd200a395559fe941ac9d8ee7b9f727d2f5ba",
+      "review_alignment": {
+        "fields": [
+          "question",
+          "candidate_sql",
+          "final_sql"
+        ],
+        "matched": 1034,
+        "comparison": "strip surrounding whitespace only"
+      },
+      "recorded_method_versions": {
+        "cover-evidence-v4": 1034
+      },
+      "settings": {
+        "max_rounds": 3,
+        "max_llm_calls": 6,
+        "ppc_k": 3,
+        "max_db_calls": 30,
+        "query_timeout": 5,
+        "row_limit": 20000,
+        "evaluation_row_limit": 100000,
+        "request_timeout": 120,
+        "reasoning_effort": "low",
+        "enable_thinking": false,
+        "max_tokens": 2048,
+        "workers": 8
+      },
+      "nonempty_trace": 1031,
+      "nonempty_model_log": 1031,
+      "statuses": {
+        "verified": 797,
+        "abstained": 231,
+        "row_limit": 3,
+        "model_error": 3
+      },
+      "records_unchanged": true
+    },
+    {
+      "dataset": "spider-dk",
+      "model": "Qwen38-27B",
+      "purpose": "Chery-SQL construction reference",
+      "count": 535,
+      "cases_sha256": "44fe703248be63ab5feeb0c9067b9379d534cc5fca6237dec1f769d19ec11afc",
+      "source_manifest_sha256": "fcc978d0f957fef075889ceca44d486063d504957abd6dcf2a4de452f0a4ecf3",
+      "review_workbook_sha256": "f82296b0c02f26708ab49562f8743245ab17f5798ff7e368bca5eeb3bff9af1f",
+      "review_alignment": {
+        "fields": [
+          "question",
+          "candidate_sql",
+          "final_sql"
+        ],
+        "matched": 535,
+        "comparison": "strip surrounding whitespace only"
+      },
+      "recorded_method_versions": {
+        "cover-evidence-v4": 535
+      },
+      "settings": {
+        "max_rounds": 3,
+        "max_llm_calls": 6,
+        "ppc_k": 3,
+        "max_db_calls": 30,
+        "query_timeout": 5,
+        "row_limit": 20000,
+        "evaluation_row_limit": 100000,
+        "request_timeout": 120,
+        "reasoning_effort": "low",
+        "enable_thinking": false,
+        "max_tokens": 2048,
+        "workers": 2
+      },
+      "nonempty_trace": 533,
+      "nonempty_model_log": 533,
+      "statuses": {
+        "verified": 435,
+        "abstained": 98,
+        "row_limit": 2
+      },
+      "records_unchanged": true
+    },
+    {
+      "dataset": "spider-realistic",
+      "model": "Qwen38-27B",
+      "purpose": "Chery-SQL construction reference",
+      "count": 508,
+      "cases_sha256": "b74777b5e13665d603c44e947e0d305c07fd7d2c3ff376af09a8bbd06a412ba3",
+      "source_manifest_sha256": "8abb60acb2dfe39afe0538a3a54da6d5fd63279801bfbb17472329425a2f4984",
+      "review_workbook_sha256": "265aff275dd5378e97f6ec63bbc6298f177720abd592d18ca22dcc6704ef5b2e",
+      "review_alignment": {
+        "fields": [
+          "question",
+          "candidate_sql",
+          "final_sql"
+        ],
+        "matched": 508,
+        "comparison": "strip surrounding whitespace only"
+      },
+      "recorded_method_versions": {
+        "cover-evidence-v4": 508
+      },
+      "settings": {
+        "max_rounds": 3,
+        "max_llm_calls": 6,
+        "ppc_k": 3,
+        "max_db_calls": 30,
+        "query_timeout": 5,
+        "row_limit": 20000,
+        "evaluation_row_limit": 100000,
+        "request_timeout": 120,
+        "reasoning_effort": "low",
+        "enable_thinking": false,
+        "max_tokens": 2048,
+        "workers": 2
+      },
+      "nonempty_trace": 506,
+      "nonempty_model_log": 506,
+      "statuses": {
+        "verified": 440,
+        "abstained": 66,
+        "row_limit": 2
+      },
+      "records_unchanged": true
+    },
+    {
+      "dataset": "spider-syn",
+      "model": "Qwen38-27B",
+      "purpose": "Chery-SQL construction reference",
+      "count": 1034,
+      "cases_sha256": "770fdd67887f282739adc6886e0213fe783d5a34195bfdead363820e2d209e3c",
+      "source_manifest_sha256": "b5ba3b412e847fa59a603435c9bf67fe6aff29f9b0ad96f0d2718d39aa4711e1",
+      "review_workbook_sha256": "c67598bed0bc3d081caf0c899583f54b40cfb78c8e27d18f4cf5590bcc176a95",
+      "review_alignment": {
+        "fields": [
+          "question",
+          "candidate_sql",
+          "final_sql"
+        ],
+        "matched": 1034,
+        "comparison": "strip surrounding whitespace only"
+      },
+      "recorded_method_versions": {
+        "cover-evidence-v4": 1034
+      },
+      "settings": {
+        "max_rounds": 3,
+        "max_llm_calls": 6,
+        "ppc_k": 3,
+        "max_db_calls": 30,
+        "query_timeout": 5,
+        "row_limit": 20000,
+        "evaluation_row_limit": 100000,
+        "request_timeout": 120,
+        "reasoning_effort": "low",
+        "enable_thinking": false,
+        "max_tokens": 2048,
+        "workers": 2
+      },
+      "nonempty_trace": 1031,
+      "nonempty_model_log": 1031,
+      "statuses": {
+        "verified": 833,
+        "abstained": 198,
+        "row_limit": 3
+      },
+      "records_unchanged": true
+    }
+  ]
+}

@@ -104,3 +104,5 @@ The intended remote is `chery-nextai/PROVE`; this local preparation does not cla
 Generalization repair-and-evaluation pipelines: [datasets, languages, SQL dialects, and model scales](experiments/generalization/README.md).
 
 For paper experiments, use the category pipelines in [experiments](experiments/README.md). They default to small smoke runs; full runs require `--full`. `experiments/run.py` and `python -m topline suite` are advanced matrix tools, not additional required quickstart steps. Local business-project snapshots and manuscript working copies are excluded from Git and source distributions.
+
+Recorded [Spider-series 27B trajectories used as Chery-SQL construction references](trajectories/chery_sql/README.md) are included for inspection. They preserve the original run records and are distinct from current-version reproduction results.

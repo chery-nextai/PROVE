@@ -4,6 +4,7 @@ recursive-include data *.json *.jsonl *.md
 recursive-include evaluation *.json *.jsonl *.md *LICENSE*
 recursive-include experiments *.py *.json *.md
 recursive-include trajectories *.json *.md
+prune trajectories/chery_sql
 recursive-include docs *.json *.md
 recursive-include scripts *.py *.md
 recursive-include tests *.py *.md
