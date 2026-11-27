@@ -157,8 +157,8 @@ def run_pipeline(args):
                           trajectory_path=str(repair_output), repair_usage=usage, health=health,
                           scores=results, note='Smoke tests validate the pipeline, not benchmark accuracy.')
             write_json(output/'summary.json', report)
-            lines = [f'# {dataset} / {method} 修复与评估', '', f'模型：{model}', f'运行：{run_name}', f'题数：{expected}', f'轨迹：{repair_output}', f"技术冒烟通过：{health['technical_smoke_pass']}；运行状态：{health['statuses']}", '',
-                     '| Gold | 候选EX | 修复后EX | 修复数 | 退化数 | 不可评分 |',
+            lines = [f'# {dataset} / {method} repair and evaluation', '', f'Model: {model}', f'Run: {run_name}', f'Questions: {expected}', f'Trajectory: {repair_output}', f"Technical smoke passed: {health['technical_smoke_pass']}; statuses: {health['statuses']}", '',
+                     '| Gold | Candidate EX | Final EX | Fixes | Regressions | Unscoreable |',
                      '| --- | ---: | ---: | ---: | ---: | ---: |']
             def percent(value):
                 return 'N/A' if value is None else f'{100*value:.2f}%'

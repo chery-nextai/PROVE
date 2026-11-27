@@ -4,7 +4,7 @@
 
 PROVE repairs an existing SQL candidate against a question and a database. It grounds task requirements, gathers database evidence when needed, proposes linked SQL edits, reviews the complete change, and updates the candidate only after acceptance. It returns the latest accepted candidate if further repair fails or runs out of budget.
 
-This repository is an independent extraction of the implementation used for the paper. Historical experiment infrastructure and BIRD dialect translation are excluded. [中文使用说明](docs/quickstart.zh-CN.md) · [Method and modules](docs/method.md) · [Data](data/README.md) · [Reproduction](docs/reproduction.md) · [Verification and release status](docs/verification.md).
+This repository provides the paper implementation and experiment pipelines. [Quickstart](docs/quickstart.md) · [Method and modules](docs/method.md) · [Data](data/README.md) · [Reproduction](docs/reproduction.md) · [Verification and release status](docs/verification.md).
 
 ## Install
 
@@ -99,7 +99,7 @@ python scripts/replay_case.py
 
 These commands make no model requests. Database-dependent integration tests explicitly skip when publisher databases are absent; use `-m "not integration"` for the portable suite and `-m integration` after data preparation. See [test guide](tests/README.md). Real replay requires the prepared Spider database. Historical result reconstruction, offline replay, and fresh inference are different checks; none is a proof of semantic correctness.
 
-The intended remote is `chery-nextai/PROVE`; this local preparation does not claim that repository has been published. Project licensing and final paper metadata require owner confirmation before public release. Third-party data and vendored code retain their own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The repository is maintained at [simon-xu-dev/PROVE](https://github.com/simon-xu-dev/PROVE) with private visibility. Project licensing and final paper metadata require owner confirmation before public release. Third-party data and vendored code retain their own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Generalization repair-and-evaluation pipelines: [datasets, languages, SQL dialects, and model scales](experiments/generalization/README.md).
 

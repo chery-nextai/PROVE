@@ -1,32 +1,12 @@
-"""四种对照方法：固定候选修复与评估一体化入口。
+"""Run the comparison repair and evaluation pipeline.
 
-用途：运行 MapleDoctor(maple)、PV-SQL(pv_sql)、Self-Refine(self_refine)、EFR(efr)，
-不运行 PROVE。默认四种方法 × Spider dev/BIRD SQLite，各前1题，共8个组合。
---methods、--datasets 可筛选；Spider评分official/ts/chery，BIRD评分official/chery。
-模型：从已导出的 PROVE_MODEL、PROVE_BASE_URL、PROVE_API_KEY 读取；
-没有 --models 或 --env-file 参数，不自动固定为27B。环境变量示例见 .env.example。
-完整过程记录按各方法实际实现保存；Maple规则分支可能无模型日志。
+Run from the repository root. Without --execute, print the plan. Defaults use small smoke runs; --full selects the full experiment scope. Model execution sends questions, schema and evidence to the configured endpoint and may incur costs. Use a new --date for changed settings; --resume requires an identical run. Success: completed state, technical_smoke_pass=true and valid scores. See the directory README for data, model and output details.
 
-所有命令先在 PROVE 根目录执行。以下相对路径均相对于该目录。
-风险：加 --execute 才真实调用模型，发送题目/schema/证据并产生费用；
-不加 --execute 仅查看计划。默认每组合前1题、运行1次；--full 才全量。
---date YYYY-MM-DD 默认北京时间当天；全量须选择未占用日期，不能覆盖冒烟结果。
-同配置中断续跑：原命令保留原 --date，增加 --resume。
-成功标志：评分目录 pipeline.json 中 state=completed、technical_smoke_pass=true、
-valid=true；report.md 查看准确率。可评分的回退结果不代表修复成功。
-轨迹统一在 trajectories/<dataset>/<method>/<实际模型>/<日期>/。
-
-只测EFR、Spider（普通PROVE环境）：
+Examples (replace placeholder paths and dates):
     .venv/bin/python experiments/comparison/pipeline_baselines.py --datasets spider --methods efr --execute
-默认全部组合（含Maple，使用已准备的独立依赖环境）：
     topline/.cache/maple-venv/bin/python experiments/comparison/pipeline_baselines.py --execute
-全量全部组合（YYYY-MM-DD 替换成未占用日期）：
     topline/.cache/maple-venv/bin/python experiments/comparison/pipeline_baselines.py --full --date YYYY-MM-DD --execute
-参数说明：
     .venv/bin/python experiments/comparison/pipeline_baselines.py --help
-Maple须事先按 topline/README.md 准备模型缓存、检索库及独立环境；资源配置位于
-configs/experiments/baseline_resources.json，不自动下载或模拟资源。
-评分：experiments/comparison/<dataset>/<method>/<实际模型>/<日期>/。
 """
 import argparse
 from dataclasses import replace
@@ -139,7 +119,7 @@ def pipeline(a):
                     scores[gold]=dict(valid=result['valid'],**result['overall'])
                 summary=dict(dataset=ds,method=method,model=model,date=day,questions=len(items),trajectory_path=str(trajectory),health=health,usage=usage,scores=scores)
                 write_json(output/'summary.json',summary)
-                lines=[f'# {method} / {ds} / {model} / {day}','','| Gold | 候选EX | 修复后EX | 修复数 | 退化数 | 不可评分 |','| --- | ---: | ---: | ---: | ---: | ---: |']
+                lines=[f'# {method} / {ds} / {model} / {day}','','| Gold | Candidate EX | Final EX | Fixes | Regressions | Unscoreable |','| --- | ---: | ---: | ---: | ---: | ---: |']
                 for gold,s in scores.items():
                     pct=lambda v:'N/A' if v is None else f'{100*v:.2f}%'
                     lines.append(f"| {gold} | {pct(s['candidate_accuracy'])} | {pct(s['final_accuracy'])} | {s['fixes']} | {s['regressions']} | {s['unscoreable']} |")

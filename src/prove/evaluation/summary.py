@@ -27,21 +27,21 @@ def summarize(rows, *, metric, gold, levels):
 def report(summary):
     def pct(value):
         return 'N/A' if value is None else f'{100*value:.2f}%'
-    lines = ['# SQL 执行评估', '',f"评估器：`{summary['metric']}`；gold：`{summary['gold']}`。",
-             f"范围：{summary['scope']}；新增模型调用：0。", '',
-             '| 难度 | 总数 | 可判定 | PROVE前正确数 / EX | PROVE后正确数 / EX | 提升百分点 | 改对 | 改坏 |',
+    lines = ['# SQL execution evaluation', '',f"Evaluator: `{summary['metric']}`; gold: `{summary['gold']}`.",
+             f"Scope: {summary['scope']}; new model calls: 0.", '',
+             '| Difficulty | Total | Scoreable | Candidate correct / EX | Final correct / EX | Gain (pp) | Fixes | Regressions |',
              '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
-    for level,row in [('全集',summary['overall']),*summary['by_difficulty'].items()]:
+    for level,row in [('All',summary['overall']),*summary['by_difficulty'].items()]:
         delta='N/A' if row['improvement_pp'] is None else f"{row['improvement_pp']:+.2f}"
         lines.append(f"| {level} | {row['total']} | {row['scoreable']} | {row['candidate_correct']} / "
                      f"{pct(row['candidate_accuracy'])} | {row['final_correct']} / {pct(row['final_accuracy'])} | "
                      f"{delta} | {row['fixes']} | {row['regressions']} |")
-    lines += ['',f"未判定：{summary['overall']['unscoreable']}。预测执行失败计错；gold/基础设施失败独立标记。",
-              'EX表使用可判定分母；summary.json另保留全量分母下界。存在未判定时，本次评估不视为完整有效结果。',
-              'Spider单库结果不称为完整test-suite；测试库覆盖、参数、源码与输入哈希见manifest.json。',
-              '使用指定第三方gold时，其标签不表示全部修正已人工确认。']
+    lines += ['',f"Unscoreable: {summary['overall']['unscoreable']}. Prediction execution failures count as wrong; gold and infrastructure failures are reported separately.",
+              'EX uses scoreable cases; summary.json also reports all-case lower bounds. Unscoreable cases prevent a complete valid evaluation.',
+              'Single-database Spider results are not the full test-suite metric. See manifest.json for database coverage, settings and hashes.',
+              'Third-party gold labels do not imply complete human adjudication.']
     if 'source_failed_cases' in summary:
-        lines += [f"原修复运行模型/基础设施错误：{summary['source_failed_cases']}题；按已保存最终SQL评分，失败与弃权均保留。"]
+        lines += [f"Source repair model/infrastructure failures: {summary['source_failed_cases']} cases; saved final SQL is scored, retaining failures and abstentions."]
     if 'comparison' in summary:
-        lines += ['',f"相对指定历史报告，共{summary['comparison']['changed_cases']}题的得分或状态变化，见score_changes.jsonl。"]
+        lines += ['',f"Compared with the selected report, {summary['comparison']['changed_cases']} cases changed score or status; see score_changes.jsonl."]
     return '\n'.join(lines)+'\n'

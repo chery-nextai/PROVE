@@ -1,15 +1,11 @@
-"""检查八个数据集的冻结输入、数据库文件与Gold对齐情况。
+"""Validate registered task, candidate, gold and database identities. No model or native service calls.
 
-在PROVE根目录执行；只读本地文件，不调用模型或数据库服务，不修改数据：
+Use --deep to hash database files. Native checks validate seed files, not running services. Success: ready=true with no alignment problems.
+
+Examples (replace placeholder paths and dates):
     .venv/bin/python scripts/check_benchmarks.py
-只检查指定数据集：
     .venv/bin/python scripts/check_benchmarks.py --datasets spider bird-sqlite
-深度检查数据库文件SHA-256（读取大文件，耗时较长）：
     .venv/bin/python scripts/check_benchmarks.py --deep
-成功标志：所有报告ready=true、problems为空，进程退出码为0。
---root可指定独立PROVE根目录。默认检查全部八个数据集。
-MySQL/PostgreSQL仅检查本地种子文件，不验证实际服务、已导入数据或只读权限。
-此工具检查数据准备与对齐，不执行修复、不计算准确率。
 """
 import argparse,json
 from pathlib import Path

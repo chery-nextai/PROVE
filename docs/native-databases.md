@@ -4,7 +4,7 @@ Native seeds are database dumps, not SQLite files translated at runtime. The shi
 
 ## Prepare isolated services
 
-The preserved seed headers identify MySQL **8.4.0** and PostgreSQL **14.12**. Use isolated instances with those compatible versions for reproduction. SQL import writes tables and can replace existing tables; never point these steps at an existing research or production database. This migration did not import seeds or change any running service.
+The preserved seed headers identify MySQL **8.4.0** and PostgreSQL **14.12**. Use isolated instances with those compatible versions for reproduction. SQL import writes tables and can replace existing tables; never point these steps at an existing research or production database. Repair commands do not import seeds.
 
 1. Download seeds using `scripts/download_bird_databases.py --dialect mysql` or `postgresql`. Success: `prove check-data --dataset bird-mysql --deep` (or PostgreSQL) reports all eleven seeds present and hash-correct.
 2. Create a separate empty database per `db_id` in the dataset manifest. Success: eleven empty named databases in the dedicated service.
@@ -34,4 +34,4 @@ Native execution uses read-only transactions, query validation, statement timeou
 
 The CLI fingerprints table contents and session settings before repair and compares them after repair, including when the run fails. Resume verifies the frozen identity again. These checks detect drift; they do not lock out concurrent external writers. Preflight scans can be substantial on large databases and are not counted as per-question repair probes.
 
-Native service smoke validation was completed on 2026-11-26: BIRD MySQL and PostgreSQL, one question each, with Qwen38-27B, Qwen3-14B and Qwen35-9B. Repair and independent official/Chery scoring passed, including pre/post database snapshot checks. This verifies the pipeline, not full benchmark accuracy. See [the live smoke report](temp/generalization-pipeline-smoke-20261126.md) and [generalization commands](../experiments/generalization/README.md).
+Native service smoke validation was completed on 2026-11-26: BIRD MySQL and PostgreSQL, one question each, with Qwen38-27B, Qwen3-14B and Qwen35-9B. Repair and independent official/Chery scoring passed, including pre/post database snapshot checks. This verifies the pipeline, not full benchmark accuracy. See [generalization commands](../experiments/generalization/README.md).

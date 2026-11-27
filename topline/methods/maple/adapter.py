@@ -198,7 +198,7 @@ class MapleRepair:
 
     def convention_repair(self, sql: SQL, gold_sql: str, db_id: str, origin_res) -> Tuple[SQL, int]:
         """
-        检测并修复约定错误。
+        Detect and repair convention errors.
         """
         res = origin_res
         for repairer in self.convention_repairers:
@@ -209,7 +209,7 @@ class MapleRepair:
 
     def semantic_repair(self, sql: SQL, gold_sql: str, db_id: str, origin_res) -> Tuple[SQL, int]:
         """
-        检测并修复语义层可疑结果。
+        Inspect and repair suspicious semantic results.
         """
         res = origin_res
         for repairer in self.semantic_repairers:
@@ -229,7 +229,7 @@ class MapleRepair:
     def repair(self, sql_statement: str, db_id: str, gold_sql: str = None, origin_res=None,
                question_id: int = None, question: str = None, evidence: str = None) -> str:
         """
-        对外暴露的修复方法，执行检测-修复流程。
+        Run the public diagnosis and repair interface.
         """
         sql = SQL(sql=sql_statement, db_id=db_id, gold_sql=gold_sql, question=question,
                   evidence=evidence, question_id=question_id)
