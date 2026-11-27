@@ -1,0 +1,373 @@
+{
+  "date": "2026-11-26",
+  "scope": "Fresh live first-question smoke, one run per dataset/method; not full benchmark accuracy",
+  "layout": "dataset/method/model/date",
+  "tests": "127 passed",
+  "verified_score_manifests": 25,
+  "old_smokes_deleted": true,
+  "cover_source_hashes_unchanged": true,
+  "results": [
+    {
+      "dataset": "bird-sqlite",
+      "method": "efr",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": false,
+      "statuses": {
+        "model_error": 1
+      },
+      "failures": [
+        {
+          "qid": 0,
+          "status": "model_error",
+          "kind": "transport_error"
+        }
+      ],
+      "trace_events": 2,
+      "model_log_entries": 2,
+      "model_calls": 2,
+      "db_calls": 2,
+      "scores": {
+        "official": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/bird-sqlite/efr/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/bird-sqlite/efr/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "maple",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "trace_events": 3,
+      "model_log_entries": 0,
+      "model_calls": 0,
+      "db_calls": 3,
+      "scores": {
+        "official": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/bird-sqlite/maple/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/bird-sqlite/maple/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "prove",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": false,
+      "statuses": {
+        "model_error": 1
+      },
+      "failures": [
+        {
+          "qid": 0,
+          "status": "model_error",
+          "kind": "transport_error"
+        }
+      ],
+      "trace_events": 4,
+      "model_log_entries": 3,
+      "model_calls": 3,
+      "db_calls": 1,
+      "scores": {
+        "official": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/bird-sqlite/prove/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/bird-sqlite/prove/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "pv_sql",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "trace_events": 6,
+      "model_log_entries": 4,
+      "model_calls": 4,
+      "db_calls": 7,
+      "scores": {
+        "official": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/bird-sqlite/pv_sql/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/bird-sqlite/pv_sql/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "self_refine",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "self_assessed_keep": 1
+      },
+      "failures": [],
+      "trace_events": 2,
+      "model_log_entries": 1,
+      "model_calls": 1,
+      "db_calls": 2,
+      "scores": {
+        "official": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 0,
+          "final_correct": 0,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/bird-sqlite/self_refine/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/bird-sqlite/self_refine/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "spider",
+      "method": "efr",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "execution_only_delivery": 1
+      },
+      "failures": [],
+      "trace_events": 2,
+      "model_log_entries": 1,
+      "model_calls": 1,
+      "db_calls": 3,
+      "scores": {
+        "official": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "ts": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/spider/efr/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/spider/efr/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "spider",
+      "method": "maple",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "trace_events": 3,
+      "model_log_entries": 0,
+      "model_calls": 0,
+      "db_calls": 3,
+      "scores": {
+        "official": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "ts": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/spider/maple/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/spider/maple/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "spider",
+      "method": "prove",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "abstained": 1
+      },
+      "failures": [],
+      "trace_events": 4,
+      "model_log_entries": 2,
+      "model_calls": 2,
+      "db_calls": 1,
+      "scores": {
+        "official": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "ts": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/spider/prove/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/spider/prove/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "spider",
+      "method": "pv_sql",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "trace_events": 4,
+      "model_log_entries": 1,
+      "model_calls": 1,
+      "db_calls": 3,
+      "scores": {
+        "official": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "ts": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/spider/pv_sql/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/spider/pv_sql/Qwen38-27B/2026-11-26"
+    },
+    {
+      "dataset": "spider",
+      "method": "self_refine",
+      "model": "Qwen38-27B",
+      "date": "2026-11-26",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "self_assessed_keep": 1
+      },
+      "failures": [],
+      "trace_events": 2,
+      "model_log_entries": 1,
+      "model_calls": 1,
+      "db_calls": 2,
+      "scores": {
+        "official": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "ts": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        },
+        "chery": {
+          "candidate_correct": 1,
+          "final_correct": 1,
+          "total": 1,
+          "valid": true
+        }
+      },
+      "trajectory_path": "trajectories/spider/self_refine/Qwen38-27B/2026-11-26",
+      "score_path": "experiments/comparison/spider/self_refine/Qwen38-27B/2026-11-26"
+    }
+  ]
+}

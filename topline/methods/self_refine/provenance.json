@@ -1,0 +1,68 @@
+{
+  "method": "Self-Refine (SQL adaptation)",
+  "method_version": "self-refine-sql-adaptation-v1",
+  "upstream": {
+    "repository": "https://github.com/madaan/self-refine",
+    "revision": "9a206d41e5d2d0c241bb441f41eeadb945afaa55",
+    "revision_verified": true,
+    "verification": "Full commit extracted from official commit page, each stored reference downloaded from that full revision and matched against inspected main file bytes",
+    "paper": "https://arxiv.org/abs/2303.17651",
+    "license": "Apache-2.0",
+    "files": {
+      "LICENSE": {
+        "upstream_path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "local_path": "upstream/LICENSE"
+      },
+      "README.md": {
+        "upstream_path": "README.md",
+        "sha256": "54f667a07214567976b2966fcb87ce881afdc1aeb745ce07d1f139ae8747882a",
+        "local_path": "upstream/README.md"
+      },
+      "readability.py": {
+        "upstream_path": "src/readability/readability.py",
+        "sha256": "64676bdd44009a1d239394537935cbdd2c8df29e0074608c22c81bd6c6caeab4",
+        "local_path": "upstream/readability.py"
+      }
+    }
+  },
+  "implementation": "Independent SQL task implementation of the feedback/refinement protocol; stored upstream files are references, never imported or executed",
+  "adaptations": [
+    {
+      "change": "Frozen SQL candidate replaces initial generation",
+      "reason": "Repair-only controlled comparison; upstream generation is outside scope"
+    },
+    {
+      "change": "SQL-specific prompts and typed Feedback/Revision JSON contracts",
+      "reason": "Upstream has no SQL task and uses task-specific free-text prompts; structured response constraints and validation retries differ from upstream task examples"
+    },
+    {
+      "change": "Question, allowed context, DDL schema and bounded current execution observations supplied",
+      "reason": "Task-specific SQL feedback input; no extra database probes or semantic auditors"
+    },
+    {
+      "change": "KEEP early stop plus bounded rounds and physical request budgets",
+      "reason": "SQL-specific stop decision instantiates the paper stop criterion; readability reference itself runs five fixed rounds"
+    },
+    {
+      "change": "Execute proposed SQL and retain latest executable query on invalid SQL, resource failure or model failure",
+      "reason": "Added executability-only delivery guard for controlled SQL comparison; not a PROVE semantic acceptance rule"
+    },
+    {
+      "change": "Feedback/refinement history serialized in prompt",
+      "reason": "Retain previous suggestions and failed proposals when generating subsequent feedback"
+    },
+    {
+      "change": "Schema read through db.schema() consumes one uncached per-question database request",
+      "reason": "Uniform budget accounting; no direct metadata connection"
+    }
+  ],
+  "omissions": [
+    "No initial output generation",
+    "No upstream seven-task benchmark reproduction",
+    "No upstream task few-shot prompts",
+    "No claim of paper-level SQL results"
+  ],
+  "online_gold_access": false,
+  "notes": "Apache license applies to included upstream references; project license decision remains separate."
+}

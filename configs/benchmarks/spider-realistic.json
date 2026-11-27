@@ -1,0 +1,10 @@
+{
+  "dataset": "spider-realistic",
+  "family": "spider",
+  "dialect": "sqlite",
+  "tasks": "data/spider-realistic/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/spider-realistic.jsonl",
+  "db_root": "data/spider-realistic/database",
+  "gold": "evaluation/gold_sql/official_sql/spider-realistic.jsonl",
+  "manifest": "data/manifests/spider-realistic.json"
+}

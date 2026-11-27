@@ -1,0 +1,35 @@
+{
+  "repository": "https://github.com/magic-YuanTian/PV-SQL",
+  "revision": "9f2bcd9a16ec1029649222851bd9e08a2af3e2c6",
+  "license": "MIT",
+  "retrieved": "2026-11-25",
+  "upstream_files": {
+    "LICENSE": "1eb9c96fe5c6ea85c1cdfe6858057cc99337b53ba56f4bf483d6f5bda300345f",
+    "README.md": "8ba09ada89521bd8d21671bfab69e94ff9836e595cc5b9d6b9741907b0f1e9dc",
+    "requirements.txt": "20068d528fab9256a3331a6ac50a35383dfdf2b193f613b7ff2637dc7dfc98fb",
+    "pvsql/__init__.py": "234b50a137503d3b43d2353c77a9726a8e676640df6e91bbc2d6a30b6a999755",
+    "pvsql/db.py": "fd44e57075659f363a2cdbe54955e713150eb8a3257b34d700d32e8c6b17010f",
+    "pvsql/pv_sql.py": "5308f5be35a8c2e98bd2870e1b9a5d34100c63dccc06d111f567b606870170c7",
+    "pvsql/llm.py": "6cdcd78f46120f073bc0e251148847ef4995b4fc9603711a2af2c1e3c776ba0f",
+    "scripts/run_batch.py": "2d5f4e13483b28d8cbc5f304d635a3cacc9ca94577d30aab87b53542b3287cba",
+    "examples/run_example.py": "8a8a689df28ec4ed5896fcbd9861c25549e45cdff240f932e12d3c0da2ee06f9",
+    "examples/build_example_db.py": "9b1f0f21a01774b3fb1041e4659a056ce8e15574f6f2dde88524a37d497e85bd"
+  },
+  "upstream_files_modified": false,
+  "used_modules": [
+    "pvsql/pv_sql.py",
+    "pvsql/db.py"
+  ],
+  "not_used": [
+    "pvsql/llm.py: provider adapter superseded by budgeted shared client"
+  ],
+  "scope": "Official code snapshot plus separate fixed-candidate adapter; not native full-generation reproduction",
+  "adaptations": [
+    "Skip initial generation only; keep unmodified upstream grounding, constraints, prompts, repair rules and stop condition",
+    "Count one metadata snapshot request; per-case cache for metadata and EXPLAIN",
+    "Read-only SQLite timeout/row limits and common physical call budget replace upstream unbounded DB access",
+    "Raw-text model transport replaces provider-specific SDK adapter; original messages preserved",
+    "Shared resource/model interruption returns last produced SQL with explicit non-success status; no PROVE semantic gate",
+    "Shared runner precharges one actual db.schema() request for all non-unchanged methods; PV metadata PRAGMAs are internal steps of that same interface snapshot, with no extra request charge. Standalone PV snapshot remains one charged request."
+  ]
+}

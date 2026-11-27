@@ -1,0 +1,6 @@
+{
+  "source": "evaluation/ablation analysis/runs/full_r1_27b_unstarted_continuation_20261116/cases/spider/full/885.json",
+  "sha256": "1ab8e69f3116ca81744c912a48e74392f43da4b96ca043ad0ab8b799413cf11e",
+  "kind": "historical_R1_actual_trajectory",
+  "join_only_intermediate": false
+}

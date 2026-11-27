@@ -1,0 +1,162 @@
+{
+  "actual_model": "Qwen38-27B",
+  "date": "2026-11-26",
+  "online_inference": true,
+  "scope": "One question per method/dataset; PROVE Spider reused the preceding live smoke without another model request",
+  "runs": [
+    {
+      "dataset": "spider",
+      "method": "prove",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "abstained": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 2,
+      "db_calls": 1,
+      "report": "experiments/comparison/spider/Qwen38-27B/2026-11-26/report.md"
+    },
+    {
+      "dataset": "spider",
+      "method": "maple",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 0,
+      "db_calls": 3,
+      "report": "experiments/comparison/spider/Qwen38-27B/2026-11-26/maple/report.md"
+    },
+    {
+      "dataset": "spider",
+      "method": "pv_sql",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 1,
+      "db_calls": 3,
+      "report": "experiments/comparison/spider/Qwen38-27B/2026-11-26/pv_sql/report.md"
+    },
+    {
+      "dataset": "spider",
+      "method": "self_refine",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "self_assessed_keep": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 1,
+      "db_calls": 2,
+      "report": "experiments/comparison/spider/Qwen38-27B/2026-11-26/self_refine/report.md"
+    },
+    {
+      "dataset": "spider",
+      "method": "efr",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "execution_only_delivery": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 1,
+      "db_calls": 3,
+      "report": "experiments/comparison/spider/Qwen38-27B/2026-11-26/efr/report.md"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "prove",
+      "questions": 1,
+      "technical_smoke_pass": false,
+      "statuses": {
+        "model_error": 1
+      },
+      "failures": [
+        {
+          "qid": 0,
+          "status": "model_error",
+          "kind": "transport_error"
+        }
+      ],
+      "scores_valid": true,
+      "model_calls": 3,
+      "db_calls": 1,
+      "report": "experiments/comparison/bird-sqlite/Qwen38-27B/2026-11-26/report.md"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "maple",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 0,
+      "db_calls": 3,
+      "report": "experiments/comparison/bird-sqlite/Qwen38-27B/2026-11-26/maple/report.md"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "pv_sql",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "completed": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 4,
+      "db_calls": 7,
+      "report": "experiments/comparison/bird-sqlite/Qwen38-27B/2026-11-26/pv_sql/report.md"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "self_refine",
+      "questions": 1,
+      "technical_smoke_pass": true,
+      "statuses": {
+        "self_assessed_keep": 1
+      },
+      "failures": [],
+      "scores_valid": true,
+      "model_calls": 1,
+      "db_calls": 2,
+      "report": "experiments/comparison/bird-sqlite/Qwen38-27B/2026-11-26/self_refine/report.md"
+    },
+    {
+      "dataset": "bird-sqlite",
+      "method": "efr",
+      "questions": 1,
+      "technical_smoke_pass": false,
+      "statuses": {
+        "model_error": 1
+      },
+      "failures": [
+        {
+          "qid": 0,
+          "status": "model_error",
+          "kind": "transport_error"
+        }
+      ],
+      "scores_valid": true,
+      "model_calls": 2,
+      "db_calls": 2,
+      "report": "experiments/comparison/bird-sqlite/Qwen38-27B/2026-11-26/efr/report.md"
+    }
+  ],
+  "cover_recorded_sources_unchanged": true,
+  "baseline_trajectories_saved": false
+}

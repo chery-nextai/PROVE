@@ -1,0 +1,10 @@
+{
+  "dataset": "spider-syn",
+  "family": "spider",
+  "dialect": "sqlite",
+  "tasks": "data/spider-syn/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/spider-syn.jsonl",
+  "db_root": "data/spider-syn/database",
+  "gold": "evaluation/gold_sql/official_sql/spider-syn.jsonl",
+  "manifest": "data/manifests/spider-syn.json"
+}

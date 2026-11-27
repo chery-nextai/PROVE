@@ -1,0 +1,31 @@
+[project]
+name = "prove-text2sql"
+version = "1.0.0"
+description = "Progressive evidence-guided SQL repair"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["sqlglot==30.18.0", "pydantic>=2.10,<3", "sqlparse>=0.5,<1", "tqdm>=4,<5", "func-timeout==4.3.5"]
+
+[project.optional-dependencies]
+native = ["PyMySQL>=1.1,<2", "psycopg[binary]>=3.2,<4"]
+test = ["pytest>=8,<10", "openpyxl>=3.1,<4"]
+curation = ["openpyxl>=3.1,<4"]
+
+[project.scripts]
+prove = "prove.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"prove.evaluation.vendor" = ["LICENSE", "README.md", "*/*.json", "*/LICENSE", "*/README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-p no:cacheprovider"
+markers = ["integration: requires prepared publisher benchmark databases; no model network calls"]

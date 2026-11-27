@@ -1,0 +1,7 @@
+{
+  "qid": 885,
+  "db_id": "network_1",
+  "question": "What are the names of the high schoolers and how many friends does each have?",
+  "candidate_sql": "SELECT T1.name , count(*) FROM Highschooler AS T1 JOIN Friend AS T2 ON T1.ID = T2.student_id GROUP BY T1.ID",
+  "context": {}
+}

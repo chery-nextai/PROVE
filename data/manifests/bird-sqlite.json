@@ -1,0 +1,81 @@
+{
+  "dataset": "bird-sqlite",
+  "family": "bird",
+  "dialect": "sqlite",
+  "count": 500,
+  "annotation_source": "data/offical_data/bird/minidev_20261028/data/mini_dev_sqlite.jsonl",
+  "annotation_sha256": "926af2a0d1b47e5d0d15a7aa8a34d4721007f4550a881555b6a89496b54a2606",
+  "candidate_source": "benchmark/candidates/reproduced/deepeye_sql/candidates.jsonl",
+  "candidate_sha256": "c3fe608f3b3724879c5a91b5ca6eb80dd63f36908eb4b824c9cca3356e2dfc0d",
+  "tasks_sha256": "f96735dda4eb0a9ebcd0ef545ee3dc0236f83c213a302118265f03a2089d46b0",
+  "normalized_candidates_sha256": "50c1041e0e8c6f3887dc30d7a8d5e45e0caf7512640919c976eb8d945e246e00",
+  "databases": {
+    "california_schools": {
+      "file": "california_schools/california_schools.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/california_schools/california_schools.sqlite",
+      "sha256": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+      "bytes": 11116544
+    },
+    "card_games": {
+      "file": "card_games/card_games.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/card_games/card_games.sqlite",
+      "sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "bytes": 261820416
+    },
+    "codebase_community": {
+      "file": "codebase_community/codebase_community.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/codebase_community/codebase_community.sqlite",
+      "sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+      "bytes": 481419264
+    },
+    "debit_card_specializing": {
+      "file": "debit_card_specializing/debit_card_specializing.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/debit_card_specializing/debit_card_specializing.sqlite",
+      "sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+      "bytes": 34635776
+    },
+    "european_football_2": {
+      "file": "european_football_2/european_football_2.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/european_football_2/european_football_2.sqlite",
+      "sha256": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+      "bytes": 597754880
+    },
+    "financial": {
+      "file": "financial/financial.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/financial/financial.sqlite",
+      "sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+      "bytes": 71294976
+    },
+    "formula_1": {
+      "file": "formula_1/formula_1.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/formula_1/formula_1.sqlite",
+      "sha256": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+      "bytes": 22360064
+    },
+    "student_club": {
+      "file": "student_club/student_club.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/student_club/student_club.sqlite",
+      "sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+      "bytes": 2641920
+    },
+    "superhero": {
+      "file": "superhero/superhero.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/superhero/superhero.sqlite",
+      "sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "bytes": 237568
+    },
+    "thrombosis_prediction": {
+      "file": "thrombosis_prediction/thrombosis_prediction.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/thrombosis_prediction/thrombosis_prediction.sqlite",
+      "sha256": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+      "bytes": 7327744
+    },
+    "toxicology": {
+      "file": "toxicology/toxicology.sqlite",
+      "source_path": "offical_data/bird/minidev_20261028/databases/sqlite/toxicology/toxicology.sqlite",
+      "sha256": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+      "bytes": 2678784
+    }
+  },
+  "database_hash_status": "Canonical source SHA256SUMS; import/check --deep rehashes actual bytes"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "gold_review_postgresql.xlsx",
+  "sha256": "b9eacbcb0db19ac91e1faf97e7d9020f985f766a3a24935bf3053c047271d03f",
+  "count": 500,
+  "statuses": {
+    "unreviewed_official_fallback": 496,
+    "selected_by_review_decision": 4
+  },
+  "decisions": {
+    "UNREVIEWED": 496,
+    "custom": 4
+  }
+}

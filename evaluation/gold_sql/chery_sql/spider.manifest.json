@@ -1,0 +1,16 @@
+{
+  "source": "gold_review_human.xlsx",
+  "sha256": "68b9af330d8313761baf526847b2d228a12cf0f5d6f619e11fe9dfad5ea01dc7",
+  "count": 1034,
+  "statuses": {
+    "selected_by_review_decision": 1034
+  },
+  "decisions": {
+    "auto-official": 599,
+    "official/final": 212,
+    "custom": 11,
+    "final": 91,
+    "curated": 45,
+    "official": 76
+  }
+}

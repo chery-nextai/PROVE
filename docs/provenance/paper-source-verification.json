@@ -1,0 +1,306 @@
+{
+  "reference": "evaluation/ablation analysis/runs/full_r1_27b_14groups_20261115/config.json",
+  "reference_sha256": "57e66af655c4f91aaf8d878e4e0602f79d1c76960377c8fcf37592f08d744ba8",
+  "files": [
+    {
+      "source": "experiments/ablation study/offline.py",
+      "expected": "a970f045215074131817fa08f78e66b806bba8b85d6c400b9e28e247990b421f",
+      "actual": "a970f045215074131817fa08f78e66b806bba8b85d6c400b9e28e247990b421f",
+      "matches": true
+    },
+    {
+      "source": "experiments/modification_v13.py",
+      "expected": "a73d9d2f69941a9eb78224287eeed53ecd40df2f4e77562a1758c1d45da4ae7b",
+      "actual": "a73d9d2f69941a9eb78224287eeed53ecd40df2f4e77562a1758c1d45da4ae7b",
+      "matches": true
+    },
+    {
+      "source": "experiments/e1_interventions.py",
+      "expected": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+      "actual": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+      "matches": true
+    },
+    {
+      "source": "adapters/dialect.py",
+      "expected": "aaf023d8ae5f68bc2dd5c0612f497a3929336f9479a3438be2d3fd13be9ee4f8",
+      "actual": "aaf023d8ae5f68bc2dd5c0612f497a3929336f9479a3438be2d3fd13be9ee4f8",
+      "matches": true
+    },
+    {
+      "source": "benchmark/dataset.py",
+      "expected": "f248a923bd12bf8fe1707dcdad098f221b1be348d7789c37560547bd9eb2082b",
+      "actual": "f248a923bd12bf8fe1707dcdad098f221b1be348d7789c37560547bd9eb2082b",
+      "matches": true
+    },
+    {
+      "source": "benchmark/native_bird.py",
+      "expected": "5595a51212be8d8ee5d91e98518c4446e7f45d199bc1126125093b02cd079cbb",
+      "actual": "5595a51212be8d8ee5d91e98518c4446e7f45d199bc1126125093b02cd079cbb",
+      "matches": true
+    },
+    {
+      "source": "benchmark/spider.py",
+      "expected": "bdf90295209c640313cb6227b804bfc421d104203950d076347aa58e9dd06277",
+      "actual": "bdf90295209c640313cb6227b804bfc421d104203950d076347aa58e9dd06277",
+      "matches": true
+    },
+    {
+      "source": "benchmark/toplines/__init__.py",
+      "expected": "6918ccc7a101555c294b060b101c6d933bdddd54794b7a00271a3b58854cb89b",
+      "actual": "6918ccc7a101555c294b060b101c6d933bdddd54794b7a00271a3b58854cb89b",
+      "matches": true
+    },
+    {
+      "source": "evaluation/inputs.py",
+      "expected": "bedde6fb85c4ddfcbaccea16241946a94efb8f4d888445f75d368da99693980b",
+      "actual": "bedde6fb85c4ddfcbaccea16241946a94efb8f4d888445f75d368da99693980b",
+      "matches": true
+    },
+    {
+      "source": "experiments/config.py",
+      "expected": "86b13fb65f626d3a07416cefefcf6b3cde91d7d39f809c56de1d9950b46d957a",
+      "actual": "86b13fb65f626d3a07416cefefcf6b3cde91d7d39f809c56de1d9950b46d957a",
+      "matches": true
+    },
+    {
+      "source": "experiments/llm.py",
+      "expected": "8cf7c4d21e531f89e806397510528890ac0f8d1a8806eb5f866720739463cd5a",
+      "actual": "8cf7c4d21e531f89e806397510528890ac0f8d1a8806eb5f866720739463cd5a",
+      "matches": true
+    },
+    {
+      "source": "experiments/report.py",
+      "expected": "4dbe4a6a77d589d8609d7786c3446719580efb24d2a10b2a38cc553200abe2f5",
+      "actual": "4dbe4a6a77d589d8609d7786c3446719580efb24d2a10b2a38cc553200abe2f5",
+      "matches": true
+    },
+    {
+      "source": "experiments/runner.py",
+      "expected": "e58eb51ee4f66c6b8f10fc0b06fd97e10327c67cbee5e81865e76103ef524603",
+      "actual": "e58eb51ee4f66c6b8f10fc0b06fd97e10327c67cbee5e81865e76103ef524603",
+      "matches": true
+    },
+    {
+      "source": "experiments/storage.py",
+      "expected": "7afc4aa2360ceb15f642edf129fde6dbdce4961091febce10310cde1ea0633fa",
+      "actual": "7afc4aa2360ceb15f642edf129fde6dbdce4961091febce10310cde1ea0633fa",
+      "matches": true
+    },
+    {
+      "source": "method/__init__.py",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "source": "method/adoption.py",
+      "expected": "6c4fcf435480a8180eca9b279ea9c39525c95eeb2f8d49cb3f2d263bc84262ac",
+      "actual": "6c4fcf435480a8180eca9b279ea9c39525c95eeb2f8d49cb3f2d263bc84262ac",
+      "matches": true
+    },
+    {
+      "source": "method/changes.py",
+      "expected": "0067af75c06ec50a8b34c08220b829c18319b4b3addef7cd50c1bea42274e793",
+      "actual": "0067af75c06ec50a8b34c08220b829c18319b4b3addef7cd50c1bea42274e793",
+      "matches": true
+    },
+    {
+      "source": "method/database.py",
+      "expected": "cccb4bd71e53dc03e46b16b8cf3eb3e04f7032337bef79935a42ad3bffd92977",
+      "actual": "cccb4bd71e53dc03e46b16b8cf3eb3e04f7032337bef79935a42ad3bffd92977",
+      "matches": true
+    },
+    {
+      "source": "method/empty.py",
+      "expected": "d0e7fd425bc11032a2ffcbc5a63709c9044c80e1527b0533bc8fa2b5c68fc008",
+      "actual": "d0e7fd425bc11032a2ffcbc5a63709c9044c80e1527b0533bc8fa2b5c68fc008",
+      "matches": true
+    },
+    {
+      "source": "method/evidence.py",
+      "expected": "821b38acf61d3e4d4d54612c0f6672b718732eabdca03192a80d769a6a234712",
+      "actual": "821b38acf61d3e4d4d54612c0f6672b718732eabdca03192a80d769a6a234712",
+      "matches": true
+    },
+    {
+      "source": "method/execution.py",
+      "expected": "99603891961b1f646a3b4b887554554b73c89e3b96de4dc80bcd13e7ab20e55f",
+      "actual": "99603891961b1f646a3b4b887554554b73c89e3b96de4dc80bcd13e7ab20e55f",
+      "matches": true
+    },
+    {
+      "source": "method/model.py",
+      "expected": "82b9904c6102da38c60420d1b470fb1fc23db3d93a7b05b65d465477f2b40316",
+      "actual": "82b9904c6102da38c60420d1b470fb1fc23db3d93a7b05b65d465477f2b40316",
+      "matches": true
+    },
+    {
+      "source": "method/ppc.py",
+      "expected": "3aa50a3c33ecda0fdcaf239d8911a52c3c731ac0a035a9ae47108e81297c4a51",
+      "actual": "3aa50a3c33ecda0fdcaf239d8911a52c3c731ac0a035a9ae47108e81297c4a51",
+      "matches": true
+    },
+    {
+      "source": "method/probes.py",
+      "expected": "e4db87fccd2ef6ef8c9cab6e6e9d362a36f5b1659ecffac673371b4afd2e0789",
+      "actual": "e4db87fccd2ef6ef8c9cab6e6e9d362a36f5b1659ecffac673371b4afd2e0789",
+      "matches": true
+    },
+    {
+      "source": "method/quality.py",
+      "expected": "9c11dcbb945feb0249acc125cc803cba7a6c9a9cfacb195895a57856a943d19c",
+      "actual": "9c11dcbb945feb0249acc125cc803cba7a6c9a9cfacb195895a57856a943d19c",
+      "matches": true
+    },
+    {
+      "source": "method/records.py",
+      "expected": "1abb654d9579682e3194be9e9d98b25b591833ec9628cce58ae862b2dee87807",
+      "actual": "1abb654d9579682e3194be9e9d98b25b591833ec9628cce58ae862b2dee87807",
+      "matches": true
+    },
+    {
+      "source": "method/repair.py",
+      "expected": "d091bad29cf549d6605e3bb030fb1f5baf463d506fd330378cda877e992db92c",
+      "actual": "d091bad29cf549d6605e3bb030fb1f5baf463d506fd330378cda877e992db92c",
+      "matches": true
+    },
+    {
+      "source": "method/results.py",
+      "expected": "9990a9c433ef2b08ae3b403e0a7368d511b09e9089d2ef0f36146643ad875dc4",
+      "actual": "9990a9c433ef2b08ae3b403e0a7368d511b09e9089d2ef0f36146643ad875dc4",
+      "matches": true
+    },
+    {
+      "source": "method/review.py",
+      "expected": "4120abb647c42b94c85c232bd4a6775c463b777311c145aa50c99e4643685e95",
+      "actual": "4120abb647c42b94c85c232bd4a6775c463b777311c145aa50c99e4643685e95",
+      "matches": true
+    },
+    {
+      "source": "method/review_contract.py",
+      "expected": "9bf4cc6f486886812b5faa29441c1c5338481750022eb4c6bd1673c00016cf77",
+      "actual": "9bf4cc6f486886812b5faa29441c1c5338481750022eb4c6bd1673c00016cf77",
+      "matches": true
+    },
+    {
+      "source": "method/schema.py",
+      "expected": "26e6d83e1fc724f5f61d832d35716ee4327cabc43442e69eabcda46445938015",
+      "actual": "26e6d83e1fc724f5f61d832d35716ee4327cabc43442e69eabcda46445938015",
+      "matches": true
+    },
+    {
+      "source": "method/semantic_obligations.py",
+      "expected": "62d2f635bbb2cd608f0137ee275eeb0363eea16efaf7ef0a7e4748d1337c27ef",
+      "actual": "62d2f635bbb2cd608f0137ee275eeb0363eea16efaf7ef0a7e4748d1337c27ef",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/comparison_protocol.py",
+      "expected": "74fe7fe6e01e0c6839f170354949e04c0cd275b3ad5a61447d7a937087e16627",
+      "actual": "74fe7fe6e01e0c6839f170354949e04c0cd275b3ad5a61447d7a937087e16627",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/cover_pipeline.py",
+      "expected": "2441142ad261f7ff329f664b1ea04b0d76babd462f8bce20c6d10da31a78349e",
+      "actual": "2441142ad261f7ff329f664b1ea04b0d76babd462f8bce20c6d10da31a78349e",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/cover_profiles.py",
+      "expected": "14eb173d28c8e72b06126256aaa88c4b79c741fed46d5431557247903e4202e2",
+      "actual": "14eb173d28c8e72b06126256aaa88c4b79c741fed46d5431557247903e4202e2",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_usage_continuation_v4.py",
+      "expected": "34e1104f92e1ac65c56c308a876dd44cf45a25fabc7fa2cd79d54454d0e0647a",
+      "actual": "34e1104f92e1ac65c56c308a876dd44cf45a25fabc7fa2cd79d54454d0e0647a",
+      "matches": true
+    },
+    {
+      "source": "experiments/e1_iterative_baseline.py",
+      "expected": "c8618147298500d153473e754ccd63dfd6ac3372561336c75eb8b38bc84b5813",
+      "actual": "c8618147298500d153473e754ccd63dfd6ac3372561336c75eb8b38bc84b5813",
+      "matches": true
+    },
+    {
+      "source": "experiments/dispute_repair.py",
+      "expected": "ab2d100d8964b68e36881ef1bdd81bc7dc07669c05cdf9c3d36734fe12e92ca8",
+      "actual": "ab2d100d8964b68e36881ef1bdd81bc7dc07669c05cdf9c3d36734fe12e92ca8",
+      "matches": true
+    },
+    {
+      "source": "experiments/dispute_review.py",
+      "expected": "d6a742563ac41305e93ab2072305ca783754470ec48b052d09206f30155b26d2",
+      "actual": "d6a742563ac41305e93ab2072305ca783754470ec48b052d09206f30155b26d2",
+      "matches": true
+    },
+    {
+      "source": "experiments/dispute_checks.py",
+      "expected": "f91c8db5b7b733b499b56b6fdf74afc974470f9d18d684af5101c120a165a753",
+      "actual": "f91c8db5b7b733b499b56b6fdf74afc974470f9d18d684af5101c120a165a753",
+      "matches": true
+    },
+    {
+      "source": "experiments/dispute_evidence.py",
+      "expected": "fbf5427f5552192425f7e82231401b38b5b7dda50d1a2109bb09f0700cf7f8f7",
+      "actual": "fbf5427f5552192425f7e82231401b38b5b7dda50d1a2109bb09f0700cf7f8f7",
+      "matches": true
+    },
+    {
+      "source": "experiments/dispute_impact.py",
+      "expected": "ec9ca0214aa60f0606a08b86ce73dc9742f59d46a2e673135545ccef6816014a",
+      "actual": "ec9ca0214aa60f0606a08b86ce73dc9742f59d46a2e673135545ccef6816014a",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_runtime_audit.py",
+      "expected": "8fa2d2960816527a66b8cfe6dd0d96fd1f47cc4482aa9cbc8bab90c53c56a52f",
+      "actual": "8fa2d2960816527a66b8cfe6dd0d96fd1f47cc4482aa9cbc8bab90c53c56a52f",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_smoke_audit.py",
+      "expected": "9b4ed66172f0f300d44e521e9617970a37c18301928558429eb878d3768ab286",
+      "actual": "9b4ed66172f0f300d44e521e9617970a37c18301928558429eb878d3768ab286",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_controlled_batch.py",
+      "expected": "64385244705497316afa366a83afdeef289fff95be575069ff28d0d02f12c9b6",
+      "actual": "64385244705497316afa366a83afdeef289fff95be575069ff28d0d02f12c9b6",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_intervention_run.py",
+      "expected": "3d15984acd12b10b593d2b245cc544f684374c57ff6569f76558d0e83f962650",
+      "actual": "3d15984acd12b10b593d2b245cc544f684374c57ff6569f76558d0e83f962650",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_usage_continuation_v5.py",
+      "expected": "d3c532dcaec21f9593107f1957423abefa5afa2d50f2883cda6d201ff72a61f6",
+      "actual": "d3c532dcaec21f9593107f1957423abefa5afa2d50f2883cda6d201ff72a61f6",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_service_continuation_v6.py",
+      "expected": "4cf79e78478c52e477af58a1b9b893015d4d54f49860e5a7bf484fd0c0bf5404",
+      "actual": "4cf79e78478c52e477af58a1b9b893015d4d54f49860e5a7bf484fd0c0bf5404",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_queue_continuation_v8.py",
+      "expected": "13c14fd0f9bbe26a7d42032225fa3990f44be6011aaf56f31e9e8ec6a9ae2e5e",
+      "actual": "13c14fd0f9bbe26a7d42032225fa3990f44be6011aaf56f31e9e8ec6a9ae2e5e",
+      "matches": true
+    },
+    {
+      "source": "scripts/experiments/e1_queue_continuation_v9.py",
+      "expected": "6300259b11558cee2d65b0a4d22eefe0e8fedd0cd5cfdd66a12207d4fe8d9861",
+      "actual": "6300259b11558cee2d65b0a4d22eefe0e8fedd0cd5cfdd66a12207d4fe8d9861",
+      "matches": true
+    }
+  ]
+}

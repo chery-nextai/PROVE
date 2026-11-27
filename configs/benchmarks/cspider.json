@@ -1,0 +1,10 @@
+{
+  "dataset": "cspider",
+  "family": "spider",
+  "dialect": "sqlite",
+  "tasks": "data/cspider/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/cspider.jsonl",
+  "db_root": "data/cspider/database",
+  "gold": "evaluation/gold_sql/official_sql/cspider.jsonl",
+  "manifest": "data/manifests/cspider.json"
+}

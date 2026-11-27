@@ -1,0 +1,589 @@
+{
+  "scope": "Read-only preview of all independent SQLite copies; no vector indexing/embedding/model requests",
+  "setup_limits": {
+    "row_limit": 100000,
+    "query_timeout_seconds": 30
+  },
+  "records": [
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "california_schools",
+      "database_sha256": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+      "collections": 54,
+      "documents": 169649,
+      "setup_status": "ok",
+      "setup_db_calls": 240,
+      "setup_seconds": 0.7050424171611667,
+      "estimated_collections": 54,
+      "estimated_documents": 169649,
+      "largest_value_collection": {
+        "table": "schools",
+        "column": "CDSCode",
+        "documents": 17686
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.8947600834071636
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "card_games",
+      "database_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "setup_status": "blocked",
+      "error_type": "SetupUnavailable",
+      "setup_db_calls": 185,
+      "setup_seconds": 5.191864457912743,
+      "estimated_collections": 48,
+      "estimated_documents": 223360,
+      "largest_value_collection": {
+        "table": "foreign_data",
+        "column": "name",
+        "documents": 160581
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 9.81505616568029
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "codebase_community",
+      "database_sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+      "setup_status": "blocked",
+      "error_type": "SetupUnavailable",
+      "setup_db_calls": 7,
+      "setup_seconds": 2.8369176662527025,
+      "estimated_collections": 8,
+      "estimated_documents": 43052,
+      "largest_value_collection": {
+        "table": "users",
+        "column": "DisplayName",
+        "documents": 35644
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 16.82244045799598
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "debit_card_specializing",
+      "database_sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+      "collections": 5,
+      "documents": 541,
+      "setup_status": "ok",
+      "setup_db_calls": 27,
+      "setup_seconds": 0.056624125223606825,
+      "estimated_collections": 5,
+      "estimated_documents": 541,
+      "largest_value_collection": {
+        "table": "products",
+        "column": "Description",
+        "documents": 529
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.07815904123708606
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "european_football_2",
+      "database_sha256": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+      "collections": 22,
+      "documents": 17257,
+      "setup_status": "ok",
+      "setup_db_calls": 120,
+      "setup_seconds": 18.739247082732618,
+      "estimated_collections": 22,
+      "estimated_documents": 17257,
+      "largest_value_collection": {
+        "table": "Player",
+        "column": "player_name",
+        "documents": 10848
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 24.34690137486905
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "financial",
+      "database_sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+      "collections": 17,
+      "documents": 329,
+      "setup_status": "ok",
+      "setup_db_calls": 75,
+      "setup_seconds": 0.625833208207041,
+      "estimated_collections": 17,
+      "estimated_documents": 329,
+      "largest_value_collection": {
+        "table": "district",
+        "column": "A2",
+        "documents": 77
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.8550048330798745
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "formula_1",
+      "database_sha256": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+      "collections": 23,
+      "documents": 24081,
+      "setup_status": "ok",
+      "setup_db_calls": 116,
+      "setup_seconds": 0.6321579162031412,
+      "estimated_collections": 23,
+      "estimated_documents": 24081,
+      "largest_value_collection": {
+        "table": "qualifying",
+        "column": "q1",
+        "documents": 6283
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.6657005832530558
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "student_club",
+      "database_sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+      "collections": 26,
+      "documents": 21276,
+      "setup_status": "ok",
+      "setup_db_calls": 140,
+      "setup_seconds": 0.2359661660157144,
+      "estimated_collections": 26,
+      "estimated_documents": 21276,
+      "largest_value_collection": {
+        "table": "zip_code",
+        "column": "city",
+        "documents": 18729
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.29296916583552957
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "superhero",
+      "database_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "collections": 9,
+      "documents": 1527,
+      "setup_status": "ok",
+      "setup_db_calls": 38,
+      "setup_seconds": 0.015806375071406364,
+      "estimated_collections": 9,
+      "estimated_documents": 1527,
+      "largest_value_collection": {
+        "table": "superhero",
+        "column": "superhero_name",
+        "documents": 743
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.01839337544515729
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "thrombosis_prediction",
+      "database_sha256": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+      "collections": 20,
+      "documents": 1527,
+      "setup_status": "ok",
+      "setup_db_calls": 87,
+      "setup_seconds": 0.061353791039437056,
+      "estimated_collections": 20,
+      "estimated_documents": 1527,
+      "largest_value_collection": {
+        "table": "Laboratory",
+        "column": "RF",
+        "documents": 903
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.084221082739532
+    },
+    {
+      "dataset": "bird-sqlite",
+      "db_id": "toxicology",
+      "database_sha256": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+      "collections": 3,
+      "documents": 23,
+      "setup_status": "ok",
+      "setup_db_calls": 35,
+      "setup_seconds": 0.035373167134821415,
+      "estimated_collections": 3,
+      "estimated_documents": 23,
+      "largest_value_collection": {
+        "table": "atom",
+        "column": "element",
+        "documents": 18
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.03917775023728609
+    },
+    {
+      "dataset": "spider",
+      "db_id": "battle_death",
+      "database_sha256": "12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d",
+      "collections": 10,
+      "documents": 50,
+      "setup_status": "ok",
+      "setup_db_calls": 44,
+      "setup_seconds": 0.004649499896913767,
+      "estimated_collections": 10,
+      "estimated_documents": 50,
+      "largest_value_collection": {
+        "table": "death",
+        "column": "note",
+        "documents": 9
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.005701333750039339
+    },
+    {
+      "dataset": "spider",
+      "db_id": "car_1",
+      "database_sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+      "collections": 10,
+      "documents": 675,
+      "setup_status": "ok",
+      "setup_db_calls": 42,
+      "setup_seconds": 0.004870417062193155,
+      "estimated_collections": 10,
+      "estimated_documents": 675,
+      "largest_value_collection": {
+        "table": "car_names",
+        "column": "Make",
+        "documents": 310
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0068002501502633095
+    },
+    {
+      "dataset": "spider",
+      "db_id": "concert_singer",
+      "database_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+      "collections": 9,
+      "documents": 52,
+      "setup_status": "ok",
+      "setup_db_calls": 42,
+      "setup_seconds": 0.0039022499695420265,
+      "estimated_collections": 9,
+      "estimated_documents": 52,
+      "largest_value_collection": {
+        "table": "stadium",
+        "column": "Location",
+        "documents": 9
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.004941415973007679
+    },
+    {
+      "dataset": "spider",
+      "db_id": "course_teach",
+      "database_sha256": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793",
+      "collections": 4,
+      "documents": 31,
+      "setup_status": "ok",
+      "setup_db_calls": 20,
+      "setup_seconds": 0.002415083348751068,
+      "estimated_collections": 4,
+      "estimated_documents": 31,
+      "largest_value_collection": {
+        "table": "course",
+        "column": "Course",
+        "documents": 10
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.003354458138346672
+    },
+    {
+      "dataset": "spider",
+      "db_id": "cre_Doc_Template_Mgt",
+      "database_sha256": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5",
+      "collections": 0,
+      "documents": 0,
+      "setup_status": "ok",
+      "setup_db_calls": 2,
+      "setup_seconds": 0.001382417045533657,
+      "estimated_collections": 0,
+      "estimated_documents": 0,
+      "largest_value_collection": null,
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0028929170221090317
+    },
+    {
+      "dataset": "spider",
+      "db_id": "dog_kennels",
+      "database_sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+      "collections": 0,
+      "documents": 0,
+      "setup_status": "ok",
+      "setup_db_calls": 2,
+      "setup_seconds": 0.0030554579570889473,
+      "estimated_collections": 0,
+      "estimated_documents": 0,
+      "largest_value_collection": null,
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0043268329463899136
+    },
+    {
+      "dataset": "spider",
+      "db_id": "employee_hire_evaluation",
+      "database_sha256": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373",
+      "collections": 8,
+      "documents": 63,
+      "setup_status": "ok",
+      "setup_db_calls": 36,
+      "setup_seconds": 0.0023488327860832214,
+      "estimated_collections": 8,
+      "estimated_documents": 63,
+      "largest_value_collection": {
+        "table": "employee",
+        "column": "Name",
+        "documents": 10
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0033705830574035645
+    },
+    {
+      "dataset": "spider",
+      "db_id": "flight_2",
+      "database_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+      "collections": 10,
+      "documents": 502,
+      "setup_status": "ok",
+      "setup_db_calls": 42,
+      "setup_seconds": 0.004570709075778723,
+      "estimated_collections": 10,
+      "estimated_documents": 502,
+      "largest_value_collection": {
+        "table": "airports",
+        "column": "AirportCode",
+        "documents": 100
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.007922584190964699
+    },
+    {
+      "dataset": "spider",
+      "db_id": "museum_visit",
+      "database_sha256": "3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd",
+      "collections": 3,
+      "documents": 20,
+      "setup_status": "ok",
+      "setup_db_calls": 16,
+      "setup_seconds": 0.003400334157049656,
+      "estimated_collections": 3,
+      "estimated_documents": 20,
+      "largest_value_collection": {
+        "table": "museum",
+        "column": "Name",
+        "documents": 8
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0049647921696305275
+    },
+    {
+      "dataset": "spider",
+      "db_id": "network_1",
+      "database_sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+      "collections": 1,
+      "documents": 14,
+      "setup_status": "ok",
+      "setup_db_calls": 6,
+      "setup_seconds": 0.002263209316879511,
+      "estimated_collections": 1,
+      "estimated_documents": 14,
+      "largest_value_collection": {
+        "table": "Highschooler",
+        "column": "name",
+        "documents": 14
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.00290395924821496
+    },
+    {
+      "dataset": "spider",
+      "db_id": "orchestra",
+      "database_sha256": "13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86",
+      "collections": 9,
+      "documents": 75,
+      "setup_status": "ok",
+      "setup_db_calls": 40,
+      "setup_seconds": 0.003335000015795231,
+      "estimated_collections": 9,
+      "estimated_documents": 75,
+      "largest_value_collection": {
+        "table": "conductor",
+        "column": "Name",
+        "documents": 12
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.00661004101857543
+    },
+    {
+      "dataset": "spider",
+      "db_id": "pets_1",
+      "database_sha256": "8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb",
+      "collections": 0,
+      "documents": 0,
+      "setup_status": "ok",
+      "setup_db_calls": 2,
+      "setup_seconds": 0.0013042502105236053,
+      "estimated_collections": 0,
+      "estimated_documents": 0,
+      "largest_value_collection": null,
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0020302501507103443
+    },
+    {
+      "dataset": "spider",
+      "db_id": "poker_player",
+      "database_sha256": "63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba",
+      "collections": 2,
+      "documents": 9,
+      "setup_status": "ok",
+      "setup_db_calls": 12,
+      "setup_seconds": 0.0022151670418679714,
+      "estimated_collections": 2,
+      "estimated_documents": 9,
+      "largest_value_collection": {
+        "table": "people",
+        "column": "Name",
+        "documents": 7
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0037664580158889294
+    },
+    {
+      "dataset": "spider",
+      "db_id": "real_estate_properties",
+      "database_sha256": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29",
+      "collections": 0,
+      "documents": 0,
+      "setup_status": "ok",
+      "setup_db_calls": 2,
+      "setup_seconds": 0.002257124986499548,
+      "estimated_collections": 0,
+      "estimated_documents": 0,
+      "largest_value_collection": null,
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0030119167640805244
+    },
+    {
+      "dataset": "spider",
+      "db_id": "singer",
+      "database_sha256": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a",
+      "collections": 3,
+      "documents": 21,
+      "setup_status": "ok",
+      "setup_db_calls": 14,
+      "setup_seconds": 0.001861541997641325,
+      "estimated_collections": 3,
+      "estimated_documents": 21,
+      "largest_value_collection": {
+        "table": "singer",
+        "column": "Name",
+        "documents": 8
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0030939998105168343
+    },
+    {
+      "dataset": "spider",
+      "db_id": "student_transcripts_tracking",
+      "database_sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+      "collections": 0,
+      "documents": 0,
+      "setup_status": "ok",
+      "setup_db_calls": 2,
+      "setup_seconds": 0.011742916889488697,
+      "estimated_collections": 0,
+      "estimated_documents": 0,
+      "largest_value_collection": null,
+      "database_unchanged": true,
+      "total_preview_seconds": 0.01326966704800725
+    },
+    {
+      "dataset": "spider",
+      "db_id": "tvshow",
+      "database_sha256": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4",
+      "collections": 18,
+      "documents": 130,
+      "setup_status": "ok",
+      "setup_db_calls": 78,
+      "setup_seconds": 0.0046777501702308655,
+      "estimated_collections": 18,
+      "estimated_documents": 130,
+      "largest_value_collection": {
+        "table": "TV_Channel",
+        "column": "id",
+        "documents": 15
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.00843749986961484
+    },
+    {
+      "dataset": "spider",
+      "db_id": "voter_1",
+      "database_sha256": "815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531",
+      "collections": 0,
+      "documents": 0,
+      "setup_status": "ok",
+      "setup_db_calls": 2,
+      "setup_seconds": 0.0011760829947888851,
+      "estimated_collections": 0,
+      "estimated_documents": 0,
+      "largest_value_collection": null,
+      "database_unchanged": true,
+      "total_preview_seconds": 0.0018763751722872257
+    },
+    {
+      "dataset": "spider",
+      "db_id": "world_1",
+      "database_sha256": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65",
+      "collections": 2,
+      "documents": 9,
+      "setup_status": "ok",
+      "setup_db_calls": 10,
+      "setup_seconds": 0.0022068750113248825,
+      "estimated_collections": 2,
+      "estimated_documents": 9,
+      "largest_value_collection": {
+        "table": "country",
+        "column": "Continent",
+        "documents": 7
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.004133624956011772
+    },
+    {
+      "dataset": "spider",
+      "db_id": "wta_1",
+      "database_sha256": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+      "collections": 17,
+      "documents": 23214,
+      "setup_status": "ok",
+      "setup_db_calls": 75,
+      "setup_seconds": 0.15849716728553176,
+      "estimated_collections": 17,
+      "estimated_documents": 23214,
+      "largest_value_collection": {
+        "table": "players",
+        "column": "last_name",
+        "documents": 15928
+      },
+      "database_unchanged": true,
+      "total_preview_seconds": 0.2487157080322504
+    }
+  ],
+  "summaries": {
+    "bird-sqlite": {
+      "databases": 11,
+      "setup_ready": 9,
+      "estimated_documents": 502622,
+      "estimate_incomplete": false
+    },
+    "spider": {
+      "databases": 20,
+      "setup_ready": 20,
+      "estimated_documents": 24865,
+      "estimate_incomplete": false
+    }
+  },
+  "status": "historical_scale_estimate_only",
+  "classifier_at_generation": "legacy regex; superseded by official spaCy NER",
+  "valid_current_preflight": false
+}

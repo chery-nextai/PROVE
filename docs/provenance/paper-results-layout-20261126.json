@@ -1,0 +1,515 @@
+{
+  "date": "2026-11-26",
+  "purpose": "Classify paper experiment archives; SQL and scores unchanged",
+  "source_root": "COVER",
+  "notes": [
+    "Original provenance files retain original export target paths. Use this move map to locate them.",
+    "Only historical candidate registry paths updated; source hashes remain unchanged."
+  ],
+  "files": [
+    {
+      "old": "experiments/reference/ablation-27b-per_repeat.csv",
+      "new": "experiments/paper_results/ablations/ablation-27b-per_repeat.csv",
+      "sha256": "f0fe60bad59624091881d9d41d70da0ba316ae467e95e06a1887c9e788b74bf0",
+      "after_sha256": "f0fe60bad59624091881d9d41d70da0ba316ae467e95e06a1887c9e788b74bf0",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/ablation-27b-summary.csv",
+      "new": "experiments/paper_results/ablations/ablation-27b-summary.csv",
+      "sha256": "e8a302517339ca2334d9e0aa597705be52f972f95b839e27000d1db55ad0a7e5",
+      "after_sha256": "e8a302517339ca2334d9e0aa597705be52f972f95b839e27000d1db55ad0a7e5",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/ablation-scale-per_repeat.csv",
+      "new": "experiments/paper_results/ablations/ablation-scale-per_repeat.csv",
+      "sha256": "0f2d509021f8cf8ad939e44ca893b07d395740ea2d394427b5e4283151e3a186",
+      "after_sha256": "0f2d509021f8cf8ad939e44ca893b07d395740ea2d394427b5e4283151e3a186",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/ablation-scale-summary.csv",
+      "new": "experiments/paper_results/ablations/ablation-scale-summary.csv",
+      "sha256": "52347e3662d909e3b1d2ad1550a9fe51bb343031f9ea962a65722cbfb8c3e4ab",
+      "after_sha256": "52347e3662d909e3b1d2ad1550a9fe51bb343031f9ea962a65722cbfb8c3e4ab",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-mysql.14b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-mysql/bird-mysql.14b.official.scores.jsonl",
+      "sha256": "01aac7265ded98593e02bc5b67451c44d390170c8027574b8745091f0278172d",
+      "after_sha256": "01aac7265ded98593e02bc5b67451c44d390170c8027574b8745091f0278172d",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-mysql.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-mysql/bird-mysql.14b.predictions.jsonl",
+      "sha256": "89701300b1019b4d6fd0d2271153021e9917d2c278219e69d7feb92c35d3f950",
+      "after_sha256": "89701300b1019b4d6fd0d2271153021e9917d2c278219e69d7feb92c35d3f950",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-mysql.27b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-mysql/bird-mysql.27b.official.scores.jsonl",
+      "sha256": "4801a8950519fb503a6fbf3212e19cba6796c64a70751430ab0cbb5bc13598fb",
+      "after_sha256": "4801a8950519fb503a6fbf3212e19cba6796c64a70751430ab0cbb5bc13598fb",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-mysql.27b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-mysql/bird-mysql.27b.predictions.jsonl",
+      "sha256": "5371c44fce780f09c85c3b5f31d319cb3d4531d6e836c75fa8cfca0af6a2bbd9",
+      "after_sha256": "5371c44fce780f09c85c3b5f31d319cb3d4531d6e836c75fa8cfca0af6a2bbd9",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-mysql.9b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-mysql/bird-mysql.9b.official.scores.jsonl",
+      "sha256": "b5a1f84ed0bcd38fac72f06e9ac4a4483c3e7ab818c15b16c51b500e7d955c33",
+      "after_sha256": "b5a1f84ed0bcd38fac72f06e9ac4a4483c3e7ab818c15b16c51b500e7d955c33",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-mysql.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-mysql/bird-mysql.9b.predictions.jsonl",
+      "sha256": "18bf5ef41ce1b819040c0730435d05f41e299834a8c0afae08be11b7e3f47f0c",
+      "after_sha256": "18bf5ef41ce1b819040c0730435d05f41e299834a8c0afae08be11b7e3f47f0c",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-postgresql.14b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-postgresql/bird-postgresql.14b.official.scores.jsonl",
+      "sha256": "e698d8f001e20697e87aaab74fa27842ee84aa32ef862f6aa114cbcde8a46a1f",
+      "after_sha256": "e698d8f001e20697e87aaab74fa27842ee84aa32ef862f6aa114cbcde8a46a1f",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-postgresql.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-postgresql/bird-postgresql.14b.predictions.jsonl",
+      "sha256": "bbfec7d04affefe24437bcb2014be994faadc4853655280ecac2a022fe4ee420",
+      "after_sha256": "bbfec7d04affefe24437bcb2014be994faadc4853655280ecac2a022fe4ee420",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-postgresql.27b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-postgresql/bird-postgresql.27b.official.scores.jsonl",
+      "sha256": "cbe35c613917f3793c02fd731c6d7acb15559eba6d3f356b5bcadf128c3a5c1c",
+      "after_sha256": "cbe35c613917f3793c02fd731c6d7acb15559eba6d3f356b5bcadf128c3a5c1c",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-postgresql.27b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-postgresql/bird-postgresql.27b.predictions.jsonl",
+      "sha256": "51e15d61c482ee7c09e5e8f1f5081e52c1d8f2ee81cc675561c7f9cac4b4d588",
+      "after_sha256": "51e15d61c482ee7c09e5e8f1f5081e52c1d8f2ee81cc675561c7f9cac4b4d588",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-postgresql.9b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-postgresql/bird-postgresql.9b.official.scores.jsonl",
+      "sha256": "43624da5c43aadf7b92a1bf1cc0d83584b67bb3167be6e399a2115ed4fbd6ba8",
+      "after_sha256": "43624da5c43aadf7b92a1bf1cc0d83584b67bb3167be6e399a2115ed4fbd6ba8",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-postgresql.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-postgresql/bird-postgresql.9b.predictions.jsonl",
+      "sha256": "0efa52190ad099afbd576dbab17a58f9cc8e8e081b665bae82ba36d1f485d2c9",
+      "after_sha256": "0efa52190ad099afbd576dbab17a58f9cc8e8e081b665bae82ba36d1f485d2c9",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.14b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-sqlite/bird-sqlite.14b.official.scores.jsonl",
+      "sha256": "daf5dc029b964429f9c7281ca5f58c446f95c2e05e3427ac21121f9f0f68caad",
+      "after_sha256": "daf5dc029b964429f9c7281ca5f58c446f95c2e05e3427ac21121f9f0f68caad",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-sqlite/bird-sqlite.14b.predictions.jsonl",
+      "sha256": "2aa1aefa73a291f37e74d16cf9614dba4423ca2d0a6ade9e4bd3abc6eae0c4a0",
+      "after_sha256": "2aa1aefa73a291f37e74d16cf9614dba4423ca2d0a6ade9e4bd3abc6eae0c4a0",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.9b.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-sqlite/bird-sqlite.9b.official.scores.jsonl",
+      "sha256": "72fa705dea77b6e397592a46e70af3133b3d5c2aa9c814bad5481b4a2363001f",
+      "after_sha256": "72fa705dea77b6e397592a46e70af3133b3d5c2aa9c814bad5481b4a2363001f",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-sqlite/bird-sqlite.9b.predictions.jsonl",
+      "sha256": "7fb88e4f338e7d0b8c15eb5e964f071cd5976ea89211ffc6263d339068b996d9",
+      "after_sha256": "7fb88e4f338e7d0b8c15eb5e964f071cd5976ea89211ffc6263d339068b996d9",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.efr.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-sqlite/bird-sqlite.efr.official.scores.jsonl",
+      "sha256": "f2cf97718a56c5bc6384c03bf554db489f27ca25429c91120c19f07a4f978130",
+      "after_sha256": "f2cf97718a56c5bc6384c03bf554db489f27ca25429c91120c19f07a4f978130",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.efr.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-sqlite/bird-sqlite.efr.predictions.jsonl",
+      "sha256": "08127b84205bf65c2cfa40a4e403bd4a00f5299a729b29039a1792bbc619dcca",
+      "after_sha256": "08127b84205bf65c2cfa40a4e403bd4a00f5299a729b29039a1792bbc619dcca",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.prove.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/bird-sqlite/bird-sqlite.prove.official.scores.jsonl",
+      "sha256": "6a3273f31a327ce611a1fb0b9fcfa93fa52090f704a4457bc11bf2babc67bf72",
+      "after_sha256": "6a3273f31a327ce611a1fb0b9fcfa93fa52090f704a4457bc11bf2babc67bf72",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/bird-sqlite.prove.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/bird-sqlite/bird-sqlite.prove.predictions.jsonl",
+      "sha256": "7f8e10b7cbad28e6707fb1115ce181869f35384f26ba46c1c2331fbdb93675ea",
+      "after_sha256": "7f8e10b7cbad28e6707fb1115ce181869f35384f26ba46c1c2331fbdb93675ea",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/candidate-inputs.json",
+      "new": "experiments/paper_results/historical_inputs/candidate-inputs.json",
+      "sha256": "1ada79c863cdd239997134d38f2d0b8435d80d3eaca326601762101bf21d6530",
+      "after_sha256": "0daf2a86bc484c7af064a1ab95d1140748e76169a5043497f3e2a8e26bbc25e0",
+      "content_unchanged": false
+    },
+    {
+      "old": "experiments/reference/cspider.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/cspider/cspider.14b.predictions.jsonl",
+      "sha256": "659839c9932f0318e6cd2680d600bceb78595b061ab283cf5829ab67aa2b3d1f",
+      "after_sha256": "659839c9932f0318e6cd2680d600bceb78595b061ab283cf5829ab67aa2b3d1f",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/cspider.14b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/cspider/cspider.14b.ts_sql.scores.jsonl",
+      "sha256": "e77413fbb0ac8cd54c42f03ede05d6fcd4819d372d47120684353a37e5d5451a",
+      "after_sha256": "e77413fbb0ac8cd54c42f03ede05d6fcd4819d372d47120684353a37e5d5451a",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/cspider.27b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/cspider/cspider.27b.predictions.jsonl",
+      "sha256": "9811f84b7bbc427668b8fd29028f3e46fe8fba0c2f53692b7d32e43033b14653",
+      "after_sha256": "9811f84b7bbc427668b8fd29028f3e46fe8fba0c2f53692b7d32e43033b14653",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/cspider.27b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/cspider/cspider.27b.ts_sql.scores.jsonl",
+      "sha256": "2c21db8d279fd6a41c9f329e970ebe9eba6b99a59e929ccf88d2d4c42bfce6b2",
+      "after_sha256": "2c21db8d279fd6a41c9f329e970ebe9eba6b99a59e929ccf88d2d4c42bfce6b2",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/cspider.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/cspider/cspider.9b.predictions.jsonl",
+      "sha256": "4f3afcc032145b065786c21649a9b23bc01a7e2b192dce82c10545504b40b8be",
+      "after_sha256": "4f3afcc032145b065786c21649a9b23bc01a7e2b192dce82c10545504b40b8be",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/cspider.9b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/cspider/cspider.9b.ts_sql.scores.jsonl",
+      "sha256": "8895a48de908ca8d38b5df5ce2828615c61ec4fe4ea3bacdf9c7a2875c8b65e6",
+      "after_sha256": "8895a48de908ca8d38b5df5ce2828615c61ec4fe4ea3bacdf9c7a2875c8b65e6",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/generalization.json",
+      "new": "experiments/paper_results/summaries/generalization.json",
+      "sha256": "2decdd8ae5fe82aa4696b3aefca2a62a162a5bcc23abd7ad4e68c53abb35a08b",
+      "after_sha256": "2decdd8ae5fe82aa4696b3aefca2a62a162a5bcc23abd7ad4e68c53abb35a08b",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/inputs/candidates/bird-mysql.jsonl",
+      "new": "experiments/paper_results/historical_inputs/bird-mysql.jsonl",
+      "sha256": "bf0836735c43bcd42347ecc60240190519d9da51bcad18ed967a0d5441825fbe",
+      "after_sha256": "bf0836735c43bcd42347ecc60240190519d9da51bcad18ed967a0d5441825fbe",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/inputs/candidates/bird-mysql.manifest.json",
+      "new": "experiments/paper_results/historical_inputs/bird-mysql.manifest.json",
+      "sha256": "7dfd10ba3678ca2ba7ccf7defc9f5c7e271e732b65f4f633b36fa9266055f068",
+      "after_sha256": "7dfd10ba3678ca2ba7ccf7defc9f5c7e271e732b65f4f633b36fa9266055f068",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/inputs/candidates/bird-postgresql.jsonl",
+      "new": "experiments/paper_results/historical_inputs/bird-postgresql.jsonl",
+      "sha256": "35a4c2d7c06b08d5e82c913878432a7666e3a0165496f468ea13d95a0e56771c",
+      "after_sha256": "35a4c2d7c06b08d5e82c913878432a7666e3a0165496f468ea13d95a0e56771c",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/inputs/candidates/bird-postgresql.manifest.json",
+      "new": "experiments/paper_results/historical_inputs/bird-postgresql.manifest.json",
+      "sha256": "4049da392c50b53082342ec6eda8855bcf2e3c74b9b9045afa54ae783d7ad8bd",
+      "after_sha256": "4049da392c50b53082342ec6eda8855bcf2e3c74b9b9045afa54ae783d7ad8bd",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/local-paper-tables.tex",
+      "new": "experiments/paper_results/paper_snapshot/local-paper-tables.tex",
+      "sha256": "d7b19eebee80e059482fe7dba76514141595ca180d81b531c9c93cd2966955bc",
+      "after_sha256": "d7b19eebee80e059482fe7dba76514141595ca180d81b531c9c93cd2966955bc",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/primary-results.json",
+      "new": "experiments/paper_results/summaries/primary-results.json",
+      "sha256": "872b44d89047a9735c4c90929c20d8ac14cc698a808893b29695edbf1ea78afb",
+      "after_sha256": "872b44d89047a9735c4c90929c20d8ac14cc698a808893b29695edbf1ea78afb",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/resource-measurements.jsonl",
+      "new": "experiments/paper_results/resources/resource-measurements.jsonl",
+      "sha256": "cccffafc24598d4d98b441348b581610103ded873908d4b7e4d0c8044771ddbb",
+      "after_sha256": "cccffafc24598d4d98b441348b581610103ded873908d4b7e4d0c8044771ddbb",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/resource-sources.json",
+      "new": "experiments/paper_results/provenance/resource-sources.json",
+      "sha256": "3871792d929e46a0c90655f114fa76ba37dfcff8d3cc1c0efa7f4ba18244f3ed",
+      "after_sha256": "3871792d929e46a0c90655f114fa76ba37dfcff8d3cc1c0efa7f4ba18244f3ed",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/resources.json",
+      "new": "experiments/paper_results/resources/resources.json",
+      "sha256": "44a0f99bc4e9c035c7588f787c10d46ff57da017de577d4a7790d05b07ad14a1",
+      "after_sha256": "44a0f99bc4e9c035c7588f787c10d46ff57da017de577d4a7790d05b07ad14a1",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/sources.json",
+      "new": "experiments/paper_results/provenance/sources.json",
+      "sha256": "2ef92b5e58509a69197e80bfd517d50cd9c93d95471d3017de895c8437134b70",
+      "after_sha256": "2ef92b5e58509a69197e80bfd517d50cd9c93d95471d3017de895c8437134b70",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-dk.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-dk/spider-dk.14b.predictions.jsonl",
+      "sha256": "3b395aaf32916caa5ea0dae81f2798e0ca1a1785f0d63c63e1bc001735960909",
+      "after_sha256": "3b395aaf32916caa5ea0dae81f2798e0ca1a1785f0d63c63e1bc001735960909",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-dk.14b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-dk/spider-dk.14b.ts_sql.scores.jsonl",
+      "sha256": "989cf27286af7a11b56510cd6547afec27ba30bea5d5209072699b865ba2a2cc",
+      "after_sha256": "989cf27286af7a11b56510cd6547afec27ba30bea5d5209072699b865ba2a2cc",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-dk.27b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-dk/spider-dk.27b.predictions.jsonl",
+      "sha256": "1546f0da90bc22297e1e679cd1b9a2db1d2c3b292945f0c28a19aaa028e0a06a",
+      "after_sha256": "1546f0da90bc22297e1e679cd1b9a2db1d2c3b292945f0c28a19aaa028e0a06a",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-dk.27b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-dk/spider-dk.27b.ts_sql.scores.jsonl",
+      "sha256": "cd10df3d5d4b57057dde7f1b9ae0ff54199b58b31ffd8ddb12e3b78623375eb5",
+      "after_sha256": "cd10df3d5d4b57057dde7f1b9ae0ff54199b58b31ffd8ddb12e3b78623375eb5",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-dk.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-dk/spider-dk.9b.predictions.jsonl",
+      "sha256": "8ae7f42cc9eec901b9b075a3a5a059d444414570fe39f00b0aae6df7470f7b23",
+      "after_sha256": "8ae7f42cc9eec901b9b075a3a5a059d444414570fe39f00b0aae6df7470f7b23",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-dk.9b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-dk/spider-dk.9b.ts_sql.scores.jsonl",
+      "sha256": "01d4646cce6194797619ee551f126dd59e64e5234cc59dab656a576b7cfe89db",
+      "after_sha256": "01d4646cce6194797619ee551f126dd59e64e5234cc59dab656a576b7cfe89db",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-realistic.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-realistic/spider-realistic.14b.predictions.jsonl",
+      "sha256": "a6e23dcfa4daf95020929b6b68fb1a70ef65fe6aac5b49b76146dac3b44319ef",
+      "after_sha256": "a6e23dcfa4daf95020929b6b68fb1a70ef65fe6aac5b49b76146dac3b44319ef",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-realistic.14b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-realistic/spider-realistic.14b.ts_sql.scores.jsonl",
+      "sha256": "0680e503be0ab5dfcdf2cc130d4e4f37141f0b19972b6ce2a0b65ed988f9a205",
+      "after_sha256": "0680e503be0ab5dfcdf2cc130d4e4f37141f0b19972b6ce2a0b65ed988f9a205",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-realistic.27b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-realistic/spider-realistic.27b.predictions.jsonl",
+      "sha256": "e2286a5eb3f960491c4078d27018df6776b2c361ae00798c8864569670e59e80",
+      "after_sha256": "e2286a5eb3f960491c4078d27018df6776b2c361ae00798c8864569670e59e80",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-realistic.27b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-realistic/spider-realistic.27b.ts_sql.scores.jsonl",
+      "sha256": "5ee3f452cd4701cc56e75802a67fa1ca06d7c99d1ab42af250d1e9df1790772c",
+      "after_sha256": "5ee3f452cd4701cc56e75802a67fa1ca06d7c99d1ab42af250d1e9df1790772c",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-realistic.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-realistic/spider-realistic.9b.predictions.jsonl",
+      "sha256": "5309eb58c77ce76648a5405d4ae08e0b83bb2d72133de21287f1bf49e56549ee",
+      "after_sha256": "5309eb58c77ce76648a5405d4ae08e0b83bb2d72133de21287f1bf49e56549ee",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-realistic.9b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-realistic/spider-realistic.9b.ts_sql.scores.jsonl",
+      "sha256": "e5f2e77e1da90fc64e5eb28ceaafc07271d0a7b6c9e774145320c2333721ed86",
+      "after_sha256": "e5f2e77e1da90fc64e5eb28ceaafc07271d0a7b6c9e774145320c2333721ed86",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-syn.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-syn/spider-syn.14b.predictions.jsonl",
+      "sha256": "8b574f64bf73a946735084fbd58e35182436f30c96c1ff04dc2785e9e0263143",
+      "after_sha256": "8b574f64bf73a946735084fbd58e35182436f30c96c1ff04dc2785e9e0263143",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-syn.14b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-syn/spider-syn.14b.ts_sql.scores.jsonl",
+      "sha256": "843a1661077a3dff1828773ae8062885f60e8a1f2c9adeb73a8a2f2a12f9a1bf",
+      "after_sha256": "843a1661077a3dff1828773ae8062885f60e8a1f2c9adeb73a8a2f2a12f9a1bf",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-syn.27b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-syn/spider-syn.27b.predictions.jsonl",
+      "sha256": "bf299116cf05e34c58de264bff41f6de4feafef12bc2b9e2b3752be873f8ac62",
+      "after_sha256": "bf299116cf05e34c58de264bff41f6de4feafef12bc2b9e2b3752be873f8ac62",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-syn.27b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-syn/spider-syn.27b.ts_sql.scores.jsonl",
+      "sha256": "644075afc38cde4cf7b7fa1df806026d3d47dc56a90eb20f5226b1f00d8cef0d",
+      "after_sha256": "644075afc38cde4cf7b7fa1df806026d3d47dc56a90eb20f5226b1f00d8cef0d",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-syn.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider-syn/spider-syn.9b.predictions.jsonl",
+      "sha256": "82033c5764984140853bfcb53856189e874fbbfb741199561930c7a249bdf82f",
+      "after_sha256": "82033c5764984140853bfcb53856189e874fbbfb741199561930c7a249bdf82f",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider-syn.9b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider-syn/spider-syn.9b.ts_sql.scores.jsonl",
+      "sha256": "ba81ddd855fab5c1104e6483fc62c694a1f7f87ac9097419ffbe9487d7cac6e7",
+      "after_sha256": "ba81ddd855fab5c1104e6483fc62c694a1f7f87ac9097419ffbe9487d7cac6e7",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.14b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider/spider.14b.predictions.jsonl",
+      "sha256": "a596c570a0ff2e89dac89fd7ae62ab03fc5704fbb1a4cd29571e1a13bdebe23c",
+      "after_sha256": "a596c570a0ff2e89dac89fd7ae62ab03fc5704fbb1a4cd29571e1a13bdebe23c",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.14b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.14b.ts_sql.scores.jsonl",
+      "sha256": "5c65276563e716bc65e87fa205741ef75990f6bee1e68581b6615c8b760ada74",
+      "after_sha256": "5c65276563e716bc65e87fa205741ef75990f6bee1e68581b6615c8b760ada74",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.9b.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider/spider.9b.predictions.jsonl",
+      "sha256": "0cf966d28946ad2d8836c3084838df48209ffcc4d9564c23e8767cc24a4a89ad",
+      "after_sha256": "0cf966d28946ad2d8836c3084838df48209ffcc4d9564c23e8767cc24a4a89ad",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.9b.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.9b.ts_sql.scores.jsonl",
+      "sha256": "93bd7f217d7d91fed81ade779989caa2279eec154419d257cc9b98fc0b36103f",
+      "after_sha256": "93bd7f217d7d91fed81ade779989caa2279eec154419d257cc9b98fc0b36103f",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.efr.chery_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.efr.chery_sql.scores.jsonl",
+      "sha256": "4f3b5d2d945f2ed71f34230af6f596894476e2182d2ebf4252ffa03f10b689b4",
+      "after_sha256": "4f3b5d2d945f2ed71f34230af6f596894476e2182d2ebf4252ffa03f10b689b4",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.efr.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.efr.official.scores.jsonl",
+      "sha256": "763493ab7e4c2dc26da827beaa436a7bccc3c382169ecdfcdfa860c4e202b38f",
+      "after_sha256": "763493ab7e4c2dc26da827beaa436a7bccc3c382169ecdfcdfa860c4e202b38f",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.efr.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider/spider.efr.predictions.jsonl",
+      "sha256": "4012a46c2fd535bbf02b154c9643166d96400024a547fe41bbd5cd93df8cee0a",
+      "after_sha256": "4012a46c2fd535bbf02b154c9643166d96400024a547fe41bbd5cd93df8cee0a",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.efr.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.efr.ts_sql.scores.jsonl",
+      "sha256": "49827a972b9605550cd53f281558caf13f49ddf9213544d094e38955c5c11153",
+      "after_sha256": "49827a972b9605550cd53f281558caf13f49ddf9213544d094e38955c5c11153",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.prove.chery_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.prove.chery_sql.scores.jsonl",
+      "sha256": "2b356e0b00128c7bde64627743cf2e8dfdddccfdc641782eada2d4188cc8b5af",
+      "after_sha256": "2b356e0b00128c7bde64627743cf2e8dfdddccfdc641782eada2d4188cc8b5af",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.prove.official.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.prove.official.scores.jsonl",
+      "sha256": "a8ac6654dde6245797af167610bd111e4128246c30441930e08a0e5636c67062",
+      "after_sha256": "a8ac6654dde6245797af167610bd111e4128246c30441930e08a0e5636c67062",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.prove.predictions.jsonl",
+      "new": "experiments/paper_results/predictions/spider/spider.prove.predictions.jsonl",
+      "sha256": "21078148a621d5ed4bea779025a4460df2eb447a3beef70710c93a4fa136eabc",
+      "after_sha256": "21078148a621d5ed4bea779025a4460df2eb447a3beef70710c93a4fa136eabc",
+      "content_unchanged": true
+    },
+    {
+      "old": "experiments/reference/spider.prove.ts_sql.scores.jsonl",
+      "new": "experiments/paper_results/scores/spider/spider.prove.ts_sql.scores.jsonl",
+      "sha256": "741332b56b6d52da9c6cc1b8e6ee3481b16adc54afe5b13739023d11a2763184",
+      "after_sha256": "741332b56b6d52da9c6cc1b8e6ee3481b16adc54afe5b13739023d11a2763184",
+      "content_unchanged": true
+    }
+  ]
+}

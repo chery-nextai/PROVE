@@ -1,0 +1,26 @@
+{
+  "wheel_installed_in_isolated_environment": true,
+  "source_imports": false,
+  "demo_status": "verified",
+  "new_model_requests": 0,
+  "official_evaluation": {
+    "total": 1,
+    "scoreable": 1,
+    "unscoreable": 0,
+    "candidate_correct": 0,
+    "final_correct": 1,
+    "candidate_accuracy": 0.0,
+    "final_accuracy": 1.0,
+    "improvement_pp": 100.0,
+    "candidate_accuracy_all_lower_bound": 0.0,
+    "final_accuracy_all_lower_bound": 1.0,
+    "fixes": 1,
+    "regressions": 0,
+    "net_fixes": 1,
+    "both_correct": 0,
+    "both_wrong": 0
+  },
+  "sdist_small_assets_present": true,
+  "large_databases_in_artifacts": false,
+  "scope": "Final code wheel installed with --no-deps --force-reinstall; isolated Python -I process launched outside checkout. Report itself is generated after artifact build."
+}

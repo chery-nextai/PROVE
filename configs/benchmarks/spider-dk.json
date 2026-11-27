@@ -1,0 +1,10 @@
+{
+  "dataset": "spider-dk",
+  "family": "spider",
+  "dialect": "sqlite",
+  "tasks": "data/spider-dk/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/spider-dk.jsonl",
+  "db_root": "data/spider-dk/database",
+  "gold": "evaluation/gold_sql/official_sql/spider-dk.jsonl",
+  "manifest": "data/manifests/spider-dk.json"
+}

@@ -1,0 +1,91 @@
+{
+  "dataset": "bird-postgresql",
+  "family": "bird",
+  "dialect": "postgresql",
+  "count": 500,
+  "annotation_source": "data/offical_data/bird/minidev_20261028/data/mini_dev_postgresql.jsonl",
+  "annotation_sha256": "ff8b561724d8e643bc906434e9e612cc43a782a385764f1c288ffe82c73cbc2c",
+  "candidate_source": "benchmark/candidates/reproduced/deepeye_sql/deepeye/predictions_postgresql.json",
+  "candidate_sha256": "462a912e942139bffb0fabacfd124b063e03ef54997cf819b2020474c59fbdd6",
+  "tasks_sha256": "f96735dda4eb0a9ebcd0ef545ee3dc0236f83c213a302118265f03a2089d46b0",
+  "normalized_candidates_sha256": "e06bede6b60b97bbad2ddbfd4201de9b3f5931a906fe50feadb1ebe27c8596d9",
+  "databases": {
+    "california_schools": {
+      "file": "california_schools/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/california_schools/seed.sql.gz",
+      "sha256": "28f84180024fbdbbfc151d679a6231810f63fa0f1c92c671251e2a3f4b5dab50",
+      "bytes": 1778061
+    },
+    "card_games": {
+      "file": "card_games/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/card_games/seed.sql.gz",
+      "sha256": "20c0a1fa1e7d29d87fb0f0cf32cd878bd735d99b3d9227709a5b111bf7923fc4",
+      "bytes": 47590613
+    },
+    "codebase_community": {
+      "file": "codebase_community/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/codebase_community/seed.sql.gz",
+      "sha256": "8abc5c910c784dc133fb69ac66c894cba4a4948fdb03547b41672766ea024028",
+      "bytes": 128521068
+    },
+    "debit_card_specializing": {
+      "file": "debit_card_specializing/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/debit_card_specializing/seed.sql.gz",
+      "sha256": "95c11dce484e1af8261994a1c97ed1ab92ea86c5ee217f7fde9e7d5041cefc06",
+      "bytes": 2554025
+    },
+    "european_football_2": {
+      "file": "european_football_2/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/european_football_2/seed.sql.gz",
+      "sha256": "fd634a53f1aad8b03ed2535c2f27ddb37f6b9a66d20fd402f6170dd1f1d94ac4",
+      "bytes": 25662942
+    },
+    "financial": {
+      "file": "financial/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/financial/seed.sql.gz",
+      "sha256": "6d111d08ed187649c550e42e91d7615b5a3f7fa809e5c9ccb18a555f1c8b34c7",
+      "bytes": 11428860
+    },
+    "formula_1": {
+      "file": "formula_1/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/formula_1/seed.sql.gz",
+      "sha256": "6d468928b8a55e7b0ef5ad22d32fd9dc51a39ff1b4620a20578ae8a1db459167",
+      "bytes": 4481064
+    },
+    "student_club": {
+      "file": "student_club/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/student_club/seed.sql.gz",
+      "sha256": "3eaa2557daf636b97943135d51ae97e6acfc62078bd728847c3e1c53367abfb5",
+      "bytes": 347750
+    },
+    "superhero": {
+      "file": "superhero/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/superhero/seed.sql.gz",
+      "sha256": "cb9c9aed5b8436730aa850bfde846fc88f25a35e7e037eba667269b3fc7c0bc1",
+      "bytes": 43641
+    },
+    "thrombosis_prediction": {
+      "file": "thrombosis_prediction/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/thrombosis_prediction/seed.sql.gz",
+      "sha256": "c83d993557af0b358fe9e8ba539c29c55b76720adcac1410c5c3c42791cf77c3",
+      "bytes": 451954
+    },
+    "toxicology": {
+      "file": "toxicology/seed.sql.gz",
+      "source_path": "offical_data/bird/minidev_20261028/databases/postgresql/toxicology/seed.sql.gz",
+      "sha256": "8ea87218562256f6b437fd4903b76022a92e00e76bd2ec326157dd0e0b9eb75e",
+      "bytes": 132234
+    }
+  },
+  "database_hash_status": "Canonical source SHA256SUMS; import/check --deep rehashes actual bytes",
+  "candidate_kind": "deepeye_target_dialect_reproduction",
+  "candidate_import": {
+    "date": "2026-11-26",
+    "mapping": "predictions JSON string key -> task qid; db_id from frozen tasks; SQL preserved verbatim",
+    "validation_source": "benchmark/candidates/reproduced/deepeye_sql/deepeye/evaluation_postgresql.json",
+    "validation_source_sha256": "d384be54c10a3532e2b1826465fc76dc1f6b66d02f5b5b8c35f43cf8671ca2cd",
+    "evaluation_labels_imported": false,
+    "generation_model": "not independently identified by supplied prediction files",
+    "historical_reference_candidates": "temp_cover/paper_results/historical_inputs/bird-postgresql.jsonl"
+  }
+}

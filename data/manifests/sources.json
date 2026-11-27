@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "snapshot_created_at": "2026-10-31T07:23:03.883139+00:00",
+  "sources": [
+    {
+      "id": "spider",
+      "path": "offical_data/spider/spider_data",
+      "publisher_url": "https://yale-lily.github.io/spider",
+      "version": "Existing local snapshot; upstream revision not established",
+      "license_status": "Official Spider website states CC BY-SA 4.0; retain applicable original database terms.",
+      "notes": "Original db_id.sqlite databases retained. Synthetic v*/test* suite databases, local error sample and concatenated training annotations archived outside COVER.",
+      "verification_status": "PARTIAL: official main archive currently download-quota limited; not certified as latest in full",
+      "official_download_url": "https://drive.google.com/file/d/1403EGqzIDoHMdQF4c9Bkyl7dZLZ5Wt6J/view",
+      "official_mirror_revision": "xlangai/spider@0c350918f3f29ec754f1181c65cdce76cd6c133c",
+      "annotation_check": "7000 train_spider and 1034 dev rows match all six fields supplied by publisher mirror; parsed SQL, train_others and main-source test not directly verified",
+      "database_crosscheck": "All 372 canonical SQLite files match CSpider author-published same-source database bytes; this is not direct verification of the latest Spider archive.",
+      "known_difference": "database/store_1/schema.sql contains Boris The drop-Spider; CSpider official same-source schema has Boris The Spider. No silent replacement across releases."
+    },
+    {
+      "id": "cspider",
+      "path": "offical_data/spider/CSpider",
+      "publisher_url": "https://taolusi.github.io/CSpider-explorer/",
+      "version": "Latest full_CSpider.zip available at official folder on 2026-10-31; includes test set released 2024-03-01",
+      "license_status": "Check publisher and original Spider database terms",
+      "download_url": "https://drive.google.com/uc?id=1ecF1YUhbvFgN6lXzzIQeEwdiuhWj_o32",
+      "archive_sha256": "edea769706e91bd71741e61de30c41ab8da97b365e15eb492c02ed281f3ebaf8",
+      "notes": "All 531 files byte-identical to official package after synchronization. Previous store_1/schema.sql backed up; 133 missing official test files added.",
+      "verification_status": "VERIFIED_CURRENT"
+    },
+    {
+      "id": "spider_syn",
+      "path": "offical_data/spider/Spider-Syn",
+      "publisher_url": "https://github.com/ygan/Spider-Syn",
+      "version": "Author current HEAD 0b996a57b7e329c14c300a8fb13661da128a9ddc; all 19 files byte-identical",
+      "license_file": "LICENSE",
+      "revision": "0b996a57b7e329c14c300a8fb13661da128a9ddc",
+      "download_url": "https://codeload.github.com/ygan/Spider-Syn/zip/0b996a57b7e329c14c300a8fb13661da128a9ddc",
+      "verification_status": "VERIFIED_CURRENT"
+    },
+    {
+      "id": "spider_realistic",
+      "path": "offical_data/spider/Spider Realistic",
+      "publisher_url": "https://zenodo.org/records/5205322",
+      "version": "Latest author Zenodo record 5205322, version 0.0; 2021-08-16; all 5 published MD5 values match",
+      "license_file": "license",
+      "verification_status": "VERIFIED_CURRENT"
+    },
+    {
+      "id": "spider_dk",
+      "path": "offical_data/spider/Spider-DK",
+      "publisher_url": "https://github.com/ygan/Spider-DK",
+      "version": "Author current HEAD 5e16fa1f8cdbb401f3b55d2afb5a7c7435360590; all 10 files byte-identical",
+      "license_file": "LICENSE",
+      "revision": "5e16fa1f8cdbb401f3b55d2afb5a7c7435360590",
+      "download_url": "https://codeload.github.com/ygan/Spider-DK/zip/5e16fa1f8cdbb401f3b55d2afb5a7c7435360590",
+      "verification_status": "VERIFIED_CURRENT"
+    },
+    {
+      "id": "bird_minidev",
+      "path": "offical_data/bird/minidev_20261028",
+      "publisher_url": "https://huggingface.co/datasets/birdsql/bird_mini_dev",
+      "download_url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/tree/5b256b5a9c17478f06ed6912612e9a14d17065c8",
+      "current_publisher_dataset_url": "https://huggingface.co/datasets/birdsql/bird_mini_dev",
+      "version": "2026 update announced 2026-10-28; manifest release Mini-Dev 1024; revision colleague_review_fixes_20261025",
+      "license_status": "CC BY-SA 4.0 in the publisher dataset card",
+      "publisher_readme_checked_on": "2026-10-31",
+      "revision": "5b256b5a9c17478f06ed6912612e9a14d17065c8",
+      "notes": "Original JSONL retained without conversion. IDs 0-499 differ from old Arcwise/Plat IDs. No correction overlay applied.",
+      "database_lock": "bird_minidev.lock.json",
+      "database_layout": "databases/sqlite/<db_id>/<db_id>.sqlite; databases/{mysql,postgresql}/<db_id>/seed.sql.gz",
+      "database_origin": "Local databases/ layout created by this project, not a directory in Hugging Face. Original opt/dii/seed.* files extracted byte-for-byte from official Harbor minidev1024 r1 per-database image layers linked in official HF README. No containers executed.",
+      "verification_status": "VERIFIED_CURRENT",
+      "repository_scope": "All 15 files in the official Hugging Face repository at pinned revision, excluding archive/; includes baseline_inference/schemas, prompt inputs, template and validator.",
+      "repository_file_lock": "bird_minidev.lock.json#huggingface_files",
+      "database_download_urls": {
+        "sqlite": "https://hub.docker.com/r/3036197201/bird-mini-dev-sqlite/tags",
+        "mysql": "https://hub.docker.com/r/3036197201/bird-mini-dev-mysql/tags",
+        "postgresql": "https://hub.docker.com/r/3036197201/bird-mini-dev-postgresql/tags"
+      }
+    },
+    {
+      "id": "ts_sql",
+      "path": "Independent_teams_corrected_data/ts_sql",
+      "publisher_url": "https://github.com/prosperhitfz/TS-SQL",
+      "download_url": "https://codeload.github.com/prosperhitfz/TS-SQL/zip/7d3508bfa57f9fd72f1c1f1833033e9eb813c506",
+      "version": "Publisher current HEAD 7d3508bfa57f9fd72f1c1f1833033e9eb813c506; 2 retained data/license files byte-identical to downloaded pinned archive",
+      "license_file": "LICENSE",
+      "notes": "1034 lines; row and db_id alignment checked against Spider dev; not applied to CSpider or variants",
+      "revision": "7d3508bfa57f9fd72f1c1f1833033e9eb813c506",
+      "checked_on": "2026-10-31",
+      "verification_status": "VERIFIED_CURRENT",
+      "verified_file_count": 2,
+      "verification_scope": "Retained correction data and LICENSE, not full author repository; no semantic adjudication.",
+      "license_status": "Apache-2.0 in verified publisher LICENSE"
+    }
+  ],
+  "limits": [
+    "Gold SQL semantics and third-party correction validity have not been adjudicated.",
+    "MySQL and PostgreSQL original seed dumps are retained, not imported into servers.",
+    "Old correction IDs are not compatible with MINIDEV 2026 question IDs; no mapping is applied.",
+    "Latest official Spider main archive verification is blocked by publisher download quota; source readiness remains partial."
+  ],
+  "official_data_policy": "Use latest publisher release as of verification time. Unverified sources block full readiness; never substitute a third-party revision or silently claim latest.",
+  "scope": "Publisher sources and historical release identity for the PROVE benchmarks"
+}

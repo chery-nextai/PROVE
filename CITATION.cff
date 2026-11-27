@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite PROVE; manuscript publication metadata will be added after confirmation."
+title: "PROVE: Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Weifeng
+version: 1.0.0

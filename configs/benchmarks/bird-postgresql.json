@@ -1,0 +1,10 @@
+{
+  "dataset": "bird-postgresql",
+  "family": "bird",
+  "dialect": "postgresql",
+  "tasks": "data/bird-postgresql/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/bird-postgresql.jsonl",
+  "db_root": "data/bird-postgresql/database",
+  "gold": "evaluation/gold_sql/official_sql/bird-postgresql.jsonl",
+  "manifest": "data/manifests/bird-postgresql.json"
+}

@@ -1,0 +1,75 @@
+{
+  "dataset": "spider-dk",
+  "family": "spider",
+  "dialect": "sqlite",
+  "count": 535,
+  "annotation_source": "data/offical_data/spider/Spider-DK/Spider-DK.json",
+  "annotation_sha256": "f8590106c56e0850c2e1412179a78fdcf86f02226ab9f81a4c367d1ae8575397",
+  "candidate_source": "benchmark/candidates/reproduced/dail_sql/spider-dk/27b/full_20261105/candidates.jsonl",
+  "candidate_sha256": "c43d1ba5449bc351d0d6e6efd18e3325d23efbcb1b123fa6a2f7e73867ff84e3",
+  "tasks_sha256": "c5d965604d3c5e7ff7435583315f701c13e627bf9cb2399b14ba42a7d3e5c2d3",
+  "normalized_candidates_sha256": "e25825fbc6dbee7dfe9ae03c60b77b65d0240f5a7379de6aead13f6b099a0279",
+  "databases": {
+    "car_1": {
+      "file": "car_1/car_1.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/car_1/car_1.sqlite",
+      "sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+      "bytes": 65536
+    },
+    "cre_Doc_Template_Mgt": {
+      "file": "cre_Doc_Template_Mgt/cre_Doc_Template_Mgt.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/cre_Doc_Template_Mgt/cre_Doc_Template_Mgt.sqlite",
+      "sha256": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5",
+      "bytes": 24576
+    },
+    "dog_kennels": {
+      "file": "dog_kennels/dog_kennels.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/dog_kennels/dog_kennels.sqlite",
+      "sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+      "bytes": 49152
+    },
+    "flight_2": {
+      "file": "flight_2/flight_2.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/flight_2/flight_2.sqlite",
+      "sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+      "bytes": 77824
+    },
+    "new_concert_singer": {
+      "file": "new_concert_singer/new_concert_singer.sqlite",
+      "source_path": "offical_data/spider/Spider-DK/database/new_concert_singer/new_concert_singer.sqlite",
+      "sha256": "3640db4739de19f1cb81fa6f5abe938f22beebd51889036f4a51ecb43135eaa0",
+      "bytes": 36864
+    },
+    "new_orchestra": {
+      "file": "new_orchestra/new_orchestra.sqlite",
+      "source_path": "offical_data/spider/Spider-DK/database/new_orchestra/new_orchestra.sqlite",
+      "sha256": "8e452adcb335fad523a54d5ba4ebb8d9b0ad85e30e849fcc40ac5f0d956831a9",
+      "bytes": 32768
+    },
+    "new_pets_1": {
+      "file": "new_pets_1/new_pets_1.sqlite",
+      "source_path": "offical_data/spider/Spider-DK/database/new_pets_1/new_pets_1.sqlite",
+      "sha256": "270d319add83d7ced59db0119c71f3ab101ced02a77a5a4e58ac88fdaeadb13d",
+      "bytes": 16384
+    },
+    "singer": {
+      "file": "singer/singer.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/singer/singer.sqlite",
+      "sha256": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a",
+      "bytes": 20480
+    },
+    "student_transcripts_tracking": {
+      "file": "student_transcripts_tracking/student_transcripts_tracking.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/student_transcripts_tracking/student_transcripts_tracking.sqlite",
+      "sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+      "bytes": 49152
+    },
+    "wta_1": {
+      "file": "wta_1/wta_1.sqlite",
+      "source_path": "offical_data/spider/spider_data/database/wta_1/wta_1.sqlite",
+      "sha256": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+      "bytes": 104738816
+    }
+  },
+  "database_hash_status": "Canonical source SHA256SUMS; import/check --deep rehashes actual bytes"
+}

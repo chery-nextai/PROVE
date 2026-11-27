@@ -1,0 +1,158 @@
+[
+  {
+    "source": "evaluation/official.py",
+    "sha256": "12a435f045348db0c6c2b6bf1fa7e2edd050b300455418a0312e511bb6f48118",
+    "target": "src/prove/evaluation/official.py",
+    "operation": "namespace adaptation"
+  },
+  {
+    "source": "evaluation/inputs.py",
+    "sha256": "bedde6fb85c4ddfcbaccea16241946a94efb8f4d888445f75d368da99693980b",
+    "target": "src/prove/evaluation/inputs.py",
+    "operation": "namespace adaptation"
+  },
+  {
+    "source": "evaluation/summary.py",
+    "sha256": "63d09a204ab485d1f2da33b22fbff0f9355efb1198438b6d1459c7114d68d898",
+    "target": "src/prove/evaluation/summary.py",
+    "operation": "namespace adaptation"
+  },
+  {
+    "source": "evaluation/vendor/.DS_Store",
+    "sha256": "0878aa8aaa0af6ff338c7d439235f2f48b28dd87835b92162acf76b73cca3498",
+    "target": "src/prove/evaluation/vendor/.DS_Store",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "target": "src/prove/evaluation/vendor/LICENSE",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "src/prove/evaluation/vendor/__init__.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/README.md",
+    "sha256": "73219012980aa500a4081528790ca0683aa92bcdad7de40c81a401919887068b",
+    "target": "src/prove/evaluation/vendor/README.md",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider_metrics.py",
+    "sha256": "743351f08eaaa8afcd3f8da8709cffc4cb9f07aecbfee5ce45faaa90fd431464",
+    "target": "src/prove/evaluation/vendor/spider_metrics.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/bird/source.json",
+    "sha256": "a7772d7a49fec79c088bf287dbad02c0af770ed8df2c97d01556f4e8b6e3ca04",
+    "target": "src/prove/evaluation/vendor/bird/source.json",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/bird/evaluation_utils.py",
+    "sha256": "f6943d249caac5aeaef9bce21d43dbf29dcef85a0c965a76df032a9542f308bf",
+    "target": "src/prove/evaluation/vendor/bird/evaluation_utils.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/bird/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "src/prove/evaluation/vendor/bird/__init__.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/bird/evaluation_ex.py",
+    "sha256": "da1bbcd4530be83692d7c650c814ea9704bb710d0c953eb75d02ccb38233cf89",
+    "target": "src/prove/evaluation/vendor/bird/evaluation_ex.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/bird/README.md",
+    "sha256": "be1a4505f52b063d8097b347d8ac663fa57b378b069c100dda17a7933360125d",
+    "target": "src/prove/evaluation/vendor/bird/README.md",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "target": "src/prove/evaluation/vendor/spider/LICENSE",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider/source.json",
+    "sha256": "bae871d73e899425d2018d0b78baaafb042213c3e52c015ac70a5aed89f32e60",
+    "target": "src/prove/evaluation/vendor/spider/source.json",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "src/prove/evaluation/vendor/spider/__init__.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider/README.md",
+    "sha256": "6ab584a7ac58718d037a2f858920d919b9d76c29ff24da52882adf5f734d12ff",
+    "target": "src/prove/evaluation/vendor/spider/README.md",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider/exec_eval.py",
+    "sha256": "29d034db28904490c28037537a14fbb0150b6e86cef0049076c0511d6b6b77f7",
+    "target": "src/prove/evaluation/vendor/spider/exec_eval.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "evaluation/vendor/spider/parse.py",
+    "sha256": "ef04211a6e1c1e142571157f5c1999613e3451084c044083b2de1977f1f622c5",
+    "target": "src/prove/evaluation/vendor/spider/parse.py",
+    "operation": "verbatim"
+  },
+  {
+    "source": "data/Independent_teams_corrected_data/ts_sql/dev_gold_modified.sql",
+    "sha256": "6e81832b21ff4033ac3a8aeb4073cd76b289591704db6f404874ea11c6f6fd1e",
+    "target": "evaluation/gold/spider.ts.sql",
+    "operation": "verbatim"
+  },
+  {
+    "source": "data/Independent_teams_corrected_data/ts_sql/dev_gold_modified.sql",
+    "sha256": "6e81832b21ff4033ac3a8aeb4073cd76b289591704db6f404874ea11c6f6fd1e",
+    "target": "evaluation/gold/cspider.ts.sql",
+    "operation": "verbatim"
+  },
+  {
+    "source": "data/Independent_teams_corrected_data/ts_sql/spider syn/spider_syn_gold.sql",
+    "sha256": "9f64b753339dd78d4046f2fb08359f3cc1e7b07475504e718211432d10b3a65f",
+    "target": "evaluation/gold/spider-syn.ts.sql",
+    "operation": "verbatim"
+  },
+  {
+    "source": "data/Independent_teams_corrected_data/ts_sql/spider realistic/spider_realistic_gold.sql",
+    "sha256": "084f8c21a5fc3a285d0894bf55df318fcb6679a088d9b511f9fbbd6b4400f51f",
+    "target": "evaluation/gold/spider-realistic.ts.sql",
+    "operation": "verbatim"
+  },
+  {
+    "source": "data/Independent_teams_corrected_data/ts_sql/spider dk/spider_dk_gold.sql",
+    "sha256": "2243a229699636ad5f3a8d747ca5ad48182e080ec0978765f0a0650413bf0521",
+    "target": "evaluation/gold/spider-dk.ts.sql",
+    "operation": "verbatim"
+  },
+  {
+    "source": "benchmark/candidates/official/dail_sql/LICENSE.txt",
+    "sha256": "d0371cedce7e3bc0c43a2d0675d29e16e9101f9dc4b9bf6756582c39cbce6e74",
+    "target": "candidates/licenses/dail-sql-LICENSE.txt",
+    "operation": "verbatim"
+  },
+  {
+    "source": "benchmark/candidates/official/deepeye_sql/LICENSE",
+    "sha256": "186200b318b414116f013969b8115e58ededd664cfb7ef33f46529c08c974e7c",
+    "target": "candidates/licenses/deepeye-sql-LICENSE",
+    "operation": "verbatim"
+  }
+]

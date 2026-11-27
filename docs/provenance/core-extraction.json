@@ -1,0 +1,291 @@
+[
+  {
+    "source": "COVER/method/records.py",
+    "sha256": "1abb654d9579682e3194be9e9d98b25b591833ec9628cce58ae862b2dee87807",
+    "target": "PROVE/src/prove/records.py",
+    "symbols": [
+      "DBExecRecord",
+      "DiagnosisReport",
+      "ExecRecord",
+      "FORBIDDEN_CONTEXT",
+      "GateRecord",
+      "ProbeRecord",
+      "ReasoningState"
+    ],
+    "target_sha256": "5d9ffbfc3e4bb44cbc4d01083f5935b25a0fce4c007269c21502aa1ade60a709"
+  },
+  {
+    "source": "COVER/method/schema.py",
+    "sha256": "26e6d83e1fc724f5f61d832d35716ee4327cabc43442e69eabcda46445938015",
+    "target": "PROVE/src/prove/schema.py",
+    "symbols": [
+      "Column",
+      "Schema",
+      "Table",
+      "_tables"
+    ],
+    "target_sha256": "ff07af26c5ba5179a074562e0013b985a8837ff2f6d6618a521fc1ca6f8fe5c0",
+    "post_extraction_changes": [
+      "Reject unresolved implicit foreign-key parent primary keys with SchemaMetadataUnavailable. Historical source indexed missing target_pk and leaked IndexError. Valid declared metadata unchanged."
+    ]
+  },
+  {
+    "source": "COVER/method/database.py",
+    "sha256": "cccb4bd71e53dc03e46b16b8cf3eb3e04f7032337bef79935a42ad3bffd92977",
+    "target": "PROVE/src/prove/database.py",
+    "symbols": [
+      "Database",
+      "auto_limit",
+      "public_result",
+      "query"
+    ],
+    "target_sha256": "2bec4fef5ae7a1f5b2799ad1ad221ebd1165ddcd0cc2ae2672abeabe0c92f815",
+    "post_extraction_changes": [
+      "Optional max_evidence_bytes=None preserves default paper behavior. Positive explicit limit budgets UTF-8 JSON execution samples; over-limit observation returns evidence_byte_limit, evidence_complete=false, no rows, empty sample and is cached as refusal. This bounds prompt/artifact sample size, not driver fetch memory.",
+      "Validate optional evidence-byte budget for SQLite and native database constructors."
+    ]
+  },
+  {
+    "source": "COVER/adapters/native.py",
+    "sha256": "f7e6d57be11ae19a7346931362acead97e01c7a97384d4e283173cad9ea516be",
+    "target": "PROVE/src/prove/database.py",
+    "symbols": [
+      "NativeDatabase",
+      "inspect_database"
+    ],
+    "target_sha256": "2bec4fef5ae7a1f5b2799ad1ad221ebd1165ddcd0cc2ae2672abeabe0c92f815",
+    "post_extraction_changes": [
+      "Optional max_evidence_bytes=None preserves default paper behavior. Positive explicit limit budgets UTF-8 JSON execution samples; over-limit observation returns evidence_byte_limit, evidence_complete=false, no rows, empty sample and is cached as refusal. This bounds prompt/artifact sample size, not driver fetch memory.",
+      "Validate optional evidence-byte budget for SQLite and native database constructors."
+    ]
+  },
+  {
+    "source": "COVER/scripts/trans/execute.py",
+    "sha256": "a7f8b07bd4aa3575127b658bcde98181267ee24d32594d66af13596778023042",
+    "target": "PROVE/src/prove/native_execute.py",
+    "symbols": [
+      "DIALECTS",
+      "FORBIDDEN_FUNCTIONS",
+      "connect",
+      "error_text",
+      "execute",
+      "read_query"
+    ],
+    "target_sha256": "5e31edfe6d22e558491406a7c43055049b3e1bd3896f062c7f5f24c8271da1e8"
+  },
+  {
+    "source": "COVER/adapters/dialect.py",
+    "sha256": "aaf023d8ae5f68bc2dd5c0612f497a3929336f9479a3438be2d3fd13be9ee4f8",
+    "target": "PROVE/src/prove/dialect.py",
+    "symbols": [
+      "dialect_system"
+    ],
+    "target_sha256": "82a3f157d6d7ae571442ed14c7575df92a9affe79024f978e30b94bf7c15bcef"
+  },
+  {
+    "source": "COVER/method/changes.py",
+    "sha256": "0067af75c06ec50a8b34c08220b829c18319b4b3addef7cd50c1bea42274e793",
+    "target": "PROVE/src/prove/sql.py",
+    "symbols": [
+      "change_facts"
+    ],
+    "target_sha256": "b657aadaec65bd49f450028c410ea70ba8f418f65365da4d5e649a5e9d29db20"
+  },
+  {
+    "source": "COVER/experiments/llm.py",
+    "sha256": "8cf7c4d21e531f89e806397510528890ac0f8d1a8806eb5f866720739463cd5a",
+    "target": "PROVE/src/prove/models.py",
+    "symbols": [
+      "Client",
+      "InvalidJSONResponse",
+      "ModelBudgetExceeded",
+      "ModelRequestFailed",
+      "OutputTruncated",
+      "_strict_objects",
+      "_validation_feedback"
+    ],
+    "target_sha256": "0363170ed24278b905c50141d330d048916031afd32eb8ae788d15160fc34563"
+  },
+  {
+    "source": "COVER/method/model.py",
+    "sha256": "82b9904c6102da38c60420d1b470fb1fc23db3d93a7b05b65d465477f2b40316",
+    "target": "PROVE/src/prove/models.py",
+    "symbols": [
+      "structured"
+    ],
+    "target_sha256": "0363170ed24278b905c50141d330d048916031afd32eb8ae788d15160fc34563"
+  },
+  {
+    "source": "COVER/method/review.py",
+    "sha256": "4120abb647c42b94c85c232bd4a6775c463b777311c145aa50c99e4643685e95",
+    "target": "PROVE/src/prove/contracts.py",
+    "symbols": [
+      "Contract",
+      "Requirement"
+    ],
+    "target_sha256": "6da25e653c952e761890e9199240ffa56dcb8f17d3eb6cfde2fc864ddf272c06"
+  },
+  {
+    "source": "COVER/experiments/e1_interventions.py",
+    "sha256": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+    "target": "PROVE/src/prove/contracts.py",
+    "symbols": [
+      "Action",
+      "Check",
+      "FinishAction",
+      "InspectAction",
+      "Judgment",
+      "Probe",
+      "ProposeAction",
+      "Requirements",
+      "Review",
+      "Unit",
+      "action_contract",
+      "action_wire_contract",
+      "review_contract"
+    ],
+    "target_sha256": "6da25e653c952e761890e9199240ffa56dcb8f17d3eb6cfde2fc864ddf272c06"
+  },
+  {
+    "source": "COVER/method/evidence.py",
+    "sha256": "821b38acf61d3e4d4d54612c0f6672b718732eabdca03192a80d769a6a234712",
+    "target": "PROVE/src/prove/evidence.py",
+    "symbols": [
+      "anchored",
+      "probe_issue",
+      "probe_shape"
+    ],
+    "target_sha256": "db9f17d2ebc63a1c77b0ab3f3aea616e7cc7eeba081c0f85e595d58aa3825efa"
+  },
+  {
+    "source": "COVER/experiments/e1_interventions.py",
+    "sha256": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+    "target": "PROVE/src/prove/evidence.py",
+    "symbols": [
+      "fact_identity",
+      "observe"
+    ],
+    "target_sha256": "db9f17d2ebc63a1c77b0ab3f3aea616e7cc7eeba081c0f85e595d58aa3825efa"
+  },
+  {
+    "source": "COVER/experiments/e1_interventions.py",
+    "sha256": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+    "target": "PROVE/src/prove/stages.py",
+    "symbols": [
+      "delta_facts",
+      "review_unit"
+    ],
+    "target_sha256": "8b8081e4506b7ad44ad276dc057982874b3b8daf4e37419417730cf555b44306"
+  },
+  {
+    "source": "COVER/experiments/e1_interventions.py",
+    "sha256": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+    "target": "PROVE/src/prove/pipeline.py",
+    "symbols": [
+      "ARMS",
+      "VERSION",
+      "repair"
+    ],
+    "target_sha256": "8b91ed2b7a86b973d206ce90ef05756d24e562dfb04fbad012b6118829abee02",
+    "post_extraction_changes": [
+      "Catch sqlglot.errors.SqlglotError as structured sql_parse_error; preserve original or accepted checkpoint. Historical source leaked ParseError on malformed checkpoint normalization.",
+      "Catch SchemaMetadataUnavailable as schema_metadata_unavailable/database_error without model calls or guessed metadata."
+    ]
+  },
+  {
+    "source": "COVER/experiments/e1_interventions.py",
+    "sha256": "c42d52271fe35b5557c53507d6a9afeaf791e2b999c3748609203a20549ff860",
+    "target": "PROVE/src/prove/prompts.py",
+    "symbols": [
+      "ACTION_SYSTEM",
+      "REQUIRE_SYSTEM",
+      "REVIEW_SYSTEM"
+    ],
+    "target_sha256": "268a542688262e68fbe23f8710043d33a50b043e91fd867e12c0d192a0f700ef"
+  },
+  {
+    "source": "COVER/method/execution.py",
+    "sha256": "99603891961b1f646a3b4b887554554b73c89e3b96de4dc80bcd13e7ab20e55f",
+    "target": "PROVE/src/prove/diagnostics/execution.py",
+    "symbols": [
+      "_COLUMN_RE",
+      "_FUNCTION_RE",
+      "_NUMERIC_RE",
+      "_TABLE_RE",
+      "_alias_map",
+      "_cast_sites",
+      "_column_error_column",
+      "_column_is_numeric_stored",
+      "_find_column_match",
+      "_fix_missing_column",
+      "_fix_missing_table",
+      "_resolve_column",
+      "gate_execute",
+      "repair_execution_failure",
+      "repair_text_numeric_cast"
+    ],
+    "target_sha256": "08cb56f7cbf90f738c0f9f8a7fc3aea6b3c8301afd9bed7185545ba79be52601"
+  },
+  {
+    "source": "COVER/method/empty.py",
+    "sha256": "d0e7fd425bc11032a2ffcbc5a63709c9044c80e1527b0533bc8fa2b5c68fc008",
+    "target": "PROVE/src/prove/diagnostics/empty.py",
+    "symbols": [
+      "_AGG_RE",
+      "_IDENT_RE",
+      "_classify",
+      "_find_db_value",
+      "_join_direction_probe",
+      "_log_db",
+      "_relax_where_probe",
+      "_replace_literal",
+      "_trim_predicate_rewrite",
+      "_value_fix",
+      "gate_empty",
+      "is_effectively_empty"
+    ],
+    "target_sha256": "5e0a5457eafacbef994c860cf92a7fc9c7b275bd32aa8ca34c1b7b4f6ded32c6"
+  },
+  {
+    "source": "COVER/method/quality.py",
+    "sha256": "9c11dcbb945feb0249acc125cc803cba7a6c9a9cfacb195895a57856a943d19c",
+    "target": "PROVE/src/prove/diagnostics/quality.py",
+    "symbols": [
+      "_columns_of",
+      "_referenced_tables",
+      "gate_quality"
+    ],
+    "target_sha256": "d045ceafa3537a7b06d31316f8df051ef7deaeb080fe232f683b7ce6efc71b7b"
+  },
+  {
+    "source": "COVER/method/probes.py",
+    "sha256": "e4db87fccd2ef6ef8c9cab6e6e9d362a36f5b1659ecffac673371b4afd2e0789",
+    "target": "PROVE/src/prove/diagnostics/probes.py",
+    "symbols": [
+      "_join_inflation_evidence",
+      "_literal_membership_evidence"
+    ],
+    "target_sha256": "8aae147c1fbc4633bfae858216d6821ee9763f524f88c62ae80b57d0e37ee2dd"
+  },
+  {
+    "source": "COVER/experiments/dispute_repair.py",
+    "sha256": "ab2d100d8964b68e36881ef1bdd81bc7dc07669c05cdf9c3d36734fe12e92ca8",
+    "target": "PROVE/src/prove/diagnostics/__init__.py",
+    "symbols": [],
+    "target_sha256": "78d30e82209e3e996dea62af6a39832b357ec67009137580025cd7770c400548"
+  },
+  {
+    "source": "COVER/experiments/storage.py",
+    "sha256": "7afc4aa2360ceb15f642edf129fde6dbdce4961091febce10310cde1ea0633fa",
+    "target": "PROVE/src/prove/runtime/storage.py",
+    "symbols": [
+      "freeze_manifest",
+      "native_value",
+      "read_jsonl",
+      "write_json",
+      "write_jsonl",
+      "write_text"
+    ],
+    "target_sha256": "4866f88961b0f284d5376742258d9d8b4f096b5b4f85fbc1b28ae0989cf06188"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "dataset": "bird-sqlite",
+  "family": "bird",
+  "dialect": "sqlite",
+  "tasks": "data/bird-sqlite/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/bird-sqlite.jsonl",
+  "db_root": "data/bird-sqlite/database",
+  "gold": "evaluation/gold_sql/official_sql/bird-sqlite.jsonl",
+  "manifest": "data/manifests/bird-sqlite.json"
+}

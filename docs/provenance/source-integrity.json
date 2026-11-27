@@ -1,0 +1,10 @@
+{
+  "scope": "Recorded COVER source-file baseline and Git status; not a whole-disk snapshot",
+  "checked_files": 352,
+  "changed_files": [
+    "README.md"
+  ],
+  "git_status_unchanged": true,
+  "source_moves_performed": 0,
+  "note": "README.md differs from the initial baseline; cause not established. No restoration attempted. All other 351 recorded files match; Git status matches."
+}

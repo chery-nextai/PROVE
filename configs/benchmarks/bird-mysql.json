@@ -1,0 +1,10 @@
+{
+  "dataset": "bird-mysql",
+  "family": "bird",
+  "dialect": "mysql",
+  "tasks": "data/bird-mysql/tasks.jsonl",
+  "candidates": "evaluation/candidate_sql/bird-mysql.jsonl",
+  "db_root": "data/bird-mysql/database",
+  "gold": "evaluation/gold_sql/official_sql/bird-mysql.jsonl",
+  "manifest": "data/manifests/bird-mysql.json"
+}

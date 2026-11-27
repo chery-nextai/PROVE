@@ -1,0 +1,120 @@
+{
+  "schema": "light.project_structure.governance.v1",
+  "mode": "intake",
+  "project": {
+    "selected_profile": "python-research",
+    "profile_reason": {
+      "artifact_types": [
+        "python",
+        "data"
+      ],
+      "artifact_evidence": [
+        {
+          "artifact_type": "python",
+          "locator": "pyproject.toml",
+          "source": "observed"
+        },
+        {
+          "artifact_type": "data",
+          "locator": "data/manifests/spider.json",
+          "source": "observed"
+        }
+      ],
+      "team_scale": "small-team",
+      "why_minimal": "Standalone Python SQL repair package with separate benchmark assets",
+      "reason_source": "observed-and-declared-signatures",
+      "rejected_profiles": [
+        "r-research",
+        "paper-only"
+      ],
+      "profile_recommendation": {
+        "recommended_profile": "python-research",
+        "selected_matches": true,
+        "override_reason": null
+      },
+      "fixed_tree_imposed": false
+    }
+  },
+  "existing_project": {
+    "present": true,
+    "inventory_read_only": true,
+    "source_unchanged": false,
+    "untracked_preserved": true,
+    "light_preserved": true
+  },
+  "template": {
+    "used": false,
+    "residual_scan": {
+      "performed": true,
+      "findings": []
+    }
+  },
+  "secret_scan": {
+    "performed": true,
+    "raw_values_in_report": false,
+    "findings": [
+      {
+        "file": ".env.example",
+        "kind": "credential_url",
+        "fingerprint": "ee723ffcf70a5b61c420b3893c9fb1e4ec3adc24c8a6c7c7c1eef9c7bb166922",
+        "status": "ACCEPTED_NON_SECRET",
+        "reason": "Reviewed literal documentation/error-message placeholder; not a real credential"
+      },
+      {
+        "file": ".env.example",
+        "kind": "credential_url",
+        "fingerprint": "a2783d27362dce06c1a37bf82d3cf7c3bc3f1e65fadab05fadc1b8cac48dad5a",
+        "status": "ACCEPTED_NON_SECRET",
+        "reason": "Reviewed literal documentation/error-message placeholder; not a real credential"
+      },
+      {
+        "file": "docs/native-databases.md",
+        "kind": "credential_url",
+        "fingerprint": "ee723ffcf70a5b61c420b3893c9fb1e4ec3adc24c8a6c7c7c1eef9c7bb166922",
+        "status": "ACCEPTED_NON_SECRET",
+        "reason": "Reviewed literal documentation/error-message placeholder; not a real credential"
+      },
+      {
+        "file": "src/prove/native_execute.py",
+        "kind": "credential_url",
+        "fingerprint": "a503e2773cfb9efd1f38cd7db935a5b466bc56c597ac7ace26d4a535e22349f5",
+        "status": "ACCEPTED_NON_SECRET",
+        "reason": "Reviewed literal documentation/error-message placeholder; not a real credential"
+      },
+      {
+        "file": "src/prove/native_execute.py",
+        "kind": "credential_url",
+        "fingerprint": "6f5829cfb5915965c1461d457105d33f395622dd791bcfa9646bf660fecdd872",
+        "status": "ACCEPTED_NON_SECRET",
+        "reason": "Reviewed literal documentation/error-message placeholder; not a real credential"
+      }
+    ]
+  },
+  "environment_doctor": {
+    "schema": "light.project_structure.environment_doctor.v1",
+    "required_tools": [
+      "python",
+      "git"
+    ],
+    "checks": {
+      "python": {
+        "status": "AVAILABLE",
+        "path": ".venv/bin/python",
+        "required": true,
+        "path_normalized": true
+      },
+      "git": {
+        "status": "AVAILABLE",
+        "path": "/opt/homebrew/bin/git",
+        "required": true
+      }
+    },
+    "honesty": "工具可执行仅证明当前机器能找到入口，不证明项目环境已完整可复现。"
+  },
+  "plan": {
+    "plan_sha256": "457ec89b2a4db989816fa52496a584d1ab422abc9993ce17931e0e0ea79937c2",
+    "force": false,
+    "actions": []
+  },
+  "scope": "Read-only source integrity intake after user-authorized extraction into a separate root; no source moves or move-authorization claim"
+}

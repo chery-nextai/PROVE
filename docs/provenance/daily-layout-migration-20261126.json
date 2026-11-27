@@ -1,0 +1,122 @@
+[
+  {
+    "old": "trajectories/spider/Qwen38-27B/20261126-191951/.lock",
+    "new": "trajectories/spider/Qwen38-27B/2026-11-26/.lock",
+    "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "old": "trajectories/spider/Qwen38-27B/20261126-191951/usage.json",
+    "new": "trajectories/spider/Qwen38-27B/2026-11-26/usage.json",
+    "before_sha256": "0ebfc1df8a5875dfc32c7a9f3a4b57baf5c1365c2324c116a244f4345ffadf58",
+    "after_sha256": "0ebfc1df8a5875dfc32c7a9f3a4b57baf5c1365c2324c116a244f4345ffadf58"
+  },
+  {
+    "old": "trajectories/spider/Qwen38-27B/20261126-191951/cases.jsonl",
+    "new": "trajectories/spider/Qwen38-27B/2026-11-26/cases.jsonl",
+    "before_sha256": "fae8229665d717060c6b46ca4a7f22fa58bbe791ff5e3af484f5676823f31069",
+    "after_sha256": "fae8229665d717060c6b46ca4a7f22fa58bbe791ff5e3af484f5676823f31069"
+  },
+  {
+    "old": "trajectories/spider/Qwen38-27B/20261126-191951/manifest.json",
+    "new": "trajectories/spider/Qwen38-27B/2026-11-26/manifest.json",
+    "before_sha256": "47db2eab489a34b12507fd11cb77f513097c247a15c571d55f2bc62172229914",
+    "after_sha256": "47db2eab489a34b12507fd11cb77f513097c247a15c571d55f2bc62172229914"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/.lock",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/.lock",
+    "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/summary.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/summary.json",
+    "before_sha256": "9a9bd02b68b22056cbdd42cdc998f35fcc5e3524cdfa407e9d124695f59a4c0e",
+    "after_sha256": "1eaac38a2f06f140d725d1906bacaf153ec82b1270f3c458f3c38cbc2f407496"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/report.md",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/report.md",
+    "before_sha256": "c8a5e9c082aab4be63fd21779dc94d30c7ccd1f7d00b15e8ec27269099113ac0",
+    "after_sha256": "a97a77bbbe5ad1d8f0bf91643388d36d9f2b1dfa884f395cbb65698d0b5ea038"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/pipeline.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/pipeline.json",
+    "before_sha256": "987095b8a5b1e0cd74fb9761d08f869ce52bd36294ba4a0b17839d536be962fe",
+    "after_sha256": "38af970a25fc4ed5f123296cc7ad04bd5f76a682430778c43e33a53ed5234306"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/official/summary.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/official/summary.json",
+    "before_sha256": "4205e1894af87f8ee897142754050333c8a8b166bd9fabc358e759d8d4c0b907",
+    "after_sha256": "4205e1894af87f8ee897142754050333c8a8b166bd9fabc358e759d8d4c0b907"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/official/report.md",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/official/report.md",
+    "before_sha256": "1cf879abacfd994517f628ad80ec9fb8e8bc2f2bd0bdef13dfe2c50e829e5b69",
+    "after_sha256": "1cf879abacfd994517f628ad80ec9fb8e8bc2f2bd0bdef13dfe2c50e829e5b69"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/official/manifest.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/official/manifest.json",
+    "before_sha256": "832b5cfbd401ff726bdc5010639d6a89ecd6c4533fde49d2e9dbea2b193816bf",
+    "after_sha256": "9b538a92ad48f11b30a6fa11d93b698606a47460024a488de497bc612340fb9d"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/official/evaluation.jsonl",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/official/evaluation.jsonl",
+    "before_sha256": "d1e62a66f6ff69c689628d475753cb3592f2a8e706b7f658f725f42ba3840dcb",
+    "after_sha256": "d1e62a66f6ff69c689628d475753cb3592f2a8e706b7f658f725f42ba3840dcb"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/chery/summary.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/chery/summary.json",
+    "before_sha256": "4205e1894af87f8ee897142754050333c8a8b166bd9fabc358e759d8d4c0b907",
+    "after_sha256": "4205e1894af87f8ee897142754050333c8a8b166bd9fabc358e759d8d4c0b907"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/chery/report.md",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/chery/report.md",
+    "before_sha256": "1cf879abacfd994517f628ad80ec9fb8e8bc2f2bd0bdef13dfe2c50e829e5b69",
+    "after_sha256": "1cf879abacfd994517f628ad80ec9fb8e8bc2f2bd0bdef13dfe2c50e829e5b69"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/chery/manifest.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/chery/manifest.json",
+    "before_sha256": "5e892bc2e344936583914ed38e49844963bb9ba017f826ad5cc806c8bc895da6",
+    "after_sha256": "1bb9d35cf112352a4470efbbc7b450d7112e4e1cdde23f193e5fbedb224375f9"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/chery/evaluation.jsonl",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/chery/evaluation.jsonl",
+    "before_sha256": "1a3e7ee6772cbe70f3c01b84bf34d2de5ef322a5387f9db2174693092dc31aaf",
+    "after_sha256": "1a3e7ee6772cbe70f3c01b84bf34d2de5ef322a5387f9db2174693092dc31aaf"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/ts/summary.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/ts/summary.json",
+    "before_sha256": "4205e1894af87f8ee897142754050333c8a8b166bd9fabc358e759d8d4c0b907",
+    "after_sha256": "4205e1894af87f8ee897142754050333c8a8b166bd9fabc358e759d8d4c0b907"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/ts/report.md",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/ts/report.md",
+    "before_sha256": "1cf879abacfd994517f628ad80ec9fb8e8bc2f2bd0bdef13dfe2c50e829e5b69",
+    "after_sha256": "1cf879abacfd994517f628ad80ec9fb8e8bc2f2bd0bdef13dfe2c50e829e5b69"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/ts/manifest.json",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/ts/manifest.json",
+    "before_sha256": "76731cb7a49625ec19ed72b373bc98fb6368ab4c6850ae17c948bb374a71dbab",
+    "after_sha256": "372ba82e4c376bac8f355b938ebd1bc94d9b29bbdff935a28eda3b9ffa10e080"
+  },
+  {
+    "old": "experiments/comparison/spider/Qwen38-27B/20261126-191951/ts/evaluation.jsonl",
+    "new": "experiments/comparison/spider/Qwen38-27B/2026-11-26/ts/evaluation.jsonl",
+    "before_sha256": "184c27cd694a907ee95345bc615ce0d7c1356c4c4ad8a4ddbad5be7a1832c469",
+    "after_sha256": "184c27cd694a907ee95345bc615ce0d7c1356c4c4ad8a4ddbad5be7a1832c469"
+  }
+]

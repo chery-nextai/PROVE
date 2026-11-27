@@ -1,0 +1,60 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md CITATION.cff requirements-reproduction.txt .env.example .gitignore
+recursive-include configs *.json
+recursive-include data *.json *.jsonl *.md
+recursive-include evaluation *.json *.jsonl *.md *LICENSE*
+recursive-include experiments *.py *.json *.md
+recursive-include trajectories *.json *.md
+recursive-include docs *.json *.md
+recursive-include scripts *.py *.md
+recursive-include tests *.py *.md
+recursive-include topline *.py *.json *.md *.txt *LICENSE*
+prune topline/outputs
+prune topline/.cache
+global-exclude __pycache__ *.py[cod] .DS_Store
+
+prune temp_cover
+
+prune trajectories/spider
+prune trajectories/bird-sqlite
+prune experiments/comparison/spider
+prune experiments/comparison/bird-sqlite
+
+prune trajectories/cspider
+prune experiments/comparison/cspider
+prune trajectories/spider-dk
+prune experiments/comparison/spider-dk
+prune trajectories/spider-realistic
+prune experiments/comparison/spider-realistic
+prune trajectories/spider-syn
+prune experiments/comparison/spider-syn
+prune trajectories/bird-mysql
+prune experiments/comparison/bird-mysql
+prune trajectories/bird-postgresql
+prune experiments/comparison/bird-postgresql
+
+prune experiments/generalization/datasets/spider-dk
+prune experiments/generalization/datasets/spider-realistic
+prune experiments/generalization/datasets/spider-syn
+prune experiments/generalization/languages/cspider
+prune experiments/generalization/sql_dialects/bird-mysql
+prune experiments/generalization/sql_dialects/bird-postgresql
+prune experiments/generalization/model_scales/spider
+prune experiments/generalization/model_scales/cspider
+prune experiments/generalization/model_scales/spider-dk
+prune experiments/generalization/model_scales/spider-realistic
+prune experiments/generalization/model_scales/spider-syn
+prune experiments/generalization/model_scales/bird-sqlite
+prune experiments/generalization/model_scales/bird-mysql
+prune experiments/generalization/model_scales/bird-postgresql
+
+prune experiments/ablation/spider
+prune experiments/ablation/bird-sqlite
+
+prune experiments/efficiency/resources
+prune experiments/efficiency/budget
+prune experiments/efficiency/interactions
+prune trajectories/efficiency
+
+prune docs/Salesflow
+prune docs/paper
+include docs/paper/README.md

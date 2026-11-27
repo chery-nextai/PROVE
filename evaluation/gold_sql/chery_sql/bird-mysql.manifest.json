@@ -1,0 +1,14 @@
+{
+  "source": "gold_review_mysql.xlsx",
+  "sha256": "ee46211478390054e6bef36344d8f1398ea1951f1b45eb790f5a61c3fe4c6779",
+  "count": 500,
+  "statuses": {
+    "selected_by_review_decision": 405,
+    "unreviewed_official_fallback": 95
+  },
+  "decisions": {
+    "official": 401,
+    "UNREVIEWED": 95,
+    "final": 4
+  }
+}

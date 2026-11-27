@@ -1,0 +1,72 @@
+{
+  "model": "BAAI/bge-small-en",
+  "revision": "2275a7bdee235e9b4f01fa73aa60d3311983cfea",
+  "source_url": "https://huggingface.co/api/models/BAAI/bge-small-en/tree/2275a7bdee235e9b4f01fa73aa60d3311983cfea?recursive=true",
+  "files": {
+    ".gitattributes": {
+      "size": 1519,
+      "algorithm": "git_blob_sha1",
+      "digest": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+    },
+    "1_Pooling/config.json": {
+      "size": 190,
+      "algorithm": "git_blob_sha1",
+      "digest": "1da070f0993788c8851a652170ff013aa54dd519"
+    },
+    "README.md": {
+      "size": 90797,
+      "algorithm": "git_blob_sha1",
+      "digest": "b2908b969bfbb8f7f2ba7ae0aaa7cfb8cd336ffe"
+    },
+    "config.json": {
+      "size": 684,
+      "algorithm": "git_blob_sha1",
+      "digest": "e610cfadfe462add405a5495e10c55a6a11e15f4"
+    },
+    "config_sentence_transformers.json": {
+      "size": 124,
+      "algorithm": "git_blob_sha1",
+      "digest": "dcb0c0d97d09b930d13600b1a773ddb27e441aab"
+    },
+    "model.safetensors": {
+      "size": 133466304,
+      "algorithm": "sha256",
+      "digest": "e3f93baaef0f082d01814223d65942241664d215849a5b76a95f9d390da379b6"
+    },
+    "modules.json": {
+      "size": 349,
+      "algorithm": "git_blob_sha1",
+      "digest": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    "pytorch_model.bin": {
+      "size": 133508397,
+      "algorithm": "sha256",
+      "digest": "662afbeea6d658f743f3fc11b0e710a0a092837b220eaa7ca0bde604df562153"
+    },
+    "sentence_bert_config.json": {
+      "size": 52,
+      "algorithm": "git_blob_sha1",
+      "digest": "ea85692bff64b0d1917833c31ddbca8ab10f5455"
+    },
+    "special_tokens_map.json": {
+      "size": 125,
+      "algorithm": "git_blob_sha1",
+      "digest": "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+    },
+    "tokenizer.json": {
+      "size": 711396,
+      "algorithm": "git_blob_sha1",
+      "digest": "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+    },
+    "tokenizer_config.json": {
+      "size": 366,
+      "algorithm": "git_blob_sha1",
+      "digest": "37fca74771bc76a8e01178ce3a6055a0995f8093"
+    },
+    "vocab.txt": {
+      "size": 231508,
+      "algorithm": "git_blob_sha1",
+      "digest": "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+    }
+  }
+}

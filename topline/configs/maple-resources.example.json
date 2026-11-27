@@ -1,0 +1,7 @@
+{
+  "path": "topline/.cache/maple-spider-qdrant-v2",
+  "model_cache": "topline/.cache/fastembed-reexport-v2",
+  "embedding_model": "BAAI/bge-small-en",
+  "setup_row_limit": 1000000,
+  "setup_timeout": 30
+}

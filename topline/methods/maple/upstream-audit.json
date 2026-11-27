@@ -1,0 +1,89 @@
+{
+  "upstream_revision": "3f6d891b43268b23d5782603e19504177097e743",
+  "verification": {
+    "api": "GitHub API curl returned HTTP 403; not used as evidence",
+    "archive_url": "https://codeload.github.com/JaviS-Rei/NL2SQL_Error_Empirical/tar.gz/3f6d891b43268b23d5782603e19504177097e743",
+    "revision_evidence": "GitHub codeload tar global PAX comment; fixed-SHA archive re-downloaded and all file payload hashes equal moving-master archive",
+    "archive_sha256": "f56e49dcb9310691d97158aa1005232195db49e6f86cc77528460c1634f729bb",
+    "all_python_files_audited": 43,
+    "license_files_found": []
+  },
+  "official_source_sha256": {
+    "MapleRepair/Customized_Exception.py": "fc6221c76b40e56a6a1f743c2f8062bb26affce1ebe10358b510aeaf9e61d0c5",
+    "MapleRepair/Database.py": "f8f2aa520cc17210ecb131f4a52d8b52b5f8c0f4eebe47bdf96f35efe3df5971",
+    "MapleRepair/LLM.py": "f3bc276324a05f1ada4e73a9bbe2ebdb786753311f1a755558c61532666b3b96",
+    "MapleRepair/MapleRepair.py": "8e78563db5ab19370fedb5f617f80318a84354ef011e4e462771c84406ae68c6",
+    "MapleRepair/SQL.py": "239a121ea665093f766fb3f0ff0022745403bf3866cb18041038b511f51813c0",
+    "MapleRepair/__init__.py": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "MapleRepair/config.py": "87d0064d99b31221c882fe3207d6a44f91666ee60df962c0fb6dadfcd3ab9a53",
+    "MapleRepair/const.py": "b2b5673613e2e5809e51abf626527b80ee28c3efc272ffb283663f871efccf0f",
+    "MapleRepair/convention/Comparison_Misuse.py": "38707a067e3b1e5a570ea65afac2bf1a6bd62c906cbea6d629b630f712f4b8fd",
+    "MapleRepair/convention/Inconsistent_Cond.py": "b579ad1d56b7e473ad29010a676e35ba346cfa2a3517b9f3a6dd57971562ed63",
+    "MapleRepair/convention/Inconsistent_IN.py": "c31c5e807a1bdbb4b80cb8c1a7e6d390a5f3d279f472cbdb0f2df4458a13e3fe",
+    "MapleRepair/convention/Inconsistent_Join.py": "6f4bb600502f2805c02d93c071c08ee0f8275713da7816f6e78d2089fc3ab0c3",
+    "MapleRepair/convention/__init__.py": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "MapleRepair/convention/date_time_format.py": "a6efaa5e935199d2c7329f45cee3916f0baeac780ab20a574f7251588eb26678",
+    "MapleRepair/dataset_utils/bird.py": "7f3c6343a05bd7a3130981bb40007ce5ca0eb9eaf07c372a9e14bdc0f6140548",
+    "MapleRepair/dataset_utils/science_benchmark.py": "54c6322cc1d2967426eeb7f9b9683d2e40a22901bb22bc2820b938b0953af5cd",
+    "MapleRepair/dataset_utils/spider.py": "a8d1a45419915fb8d6fdbc606a0f1d00825e7df698267d3d0aca9b5668fb2c1d",
+    "MapleRepair/logic/Cast.py": "c96c79fade77a08124425b5995beab7c08141589d0e3311acbd82f0c0ae4cfe4",
+    "MapleRepair/logic/__init__.py": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "MapleRepair/logic/check_equal.py": "d08ec40ecc85c77963ca223a596cac04d92942a0a33eb47b9f64286be6af90cd",
+    "MapleRepair/logic/null_exclude.py": "3c12419aaecc73bcc349f9ea4c5f3259a62f2586433dae29bd3d4dc2e1ad507a",
+    "MapleRepair/order_check.py": "778673fbebe379165f2d8fefe46371bc9fe6fb91368e780deebea873a22c2e80",
+    "MapleRepair/output_aligner/Order_Select.py": "4acf17e90411899d97c35a6e35fee3acba26a658aba7af472aaf24ac96cad7b8",
+    "MapleRepair/output_aligner/Output_Format_Hallucination.py": "c23c6b832eb9f91f4ff2e7c40be8dfd07ca9eb9811adb731e483437898d6bef4",
+    "MapleRepair/output_aligner/Subquery_MINMAX.py": "495dcfea7e17a2cc2b64077ebacf32c56a5f5e5923c82c0278f14a111d787f89",
+    "MapleRepair/repairer_base.py": "c8da9eb4f689f87dbd10b5b1967aecc05cb06efee72a453b21ba28bb7a09d3f0",
+    "MapleRepair/repairer_prompt.py": "4a3ed9b5afaf1be9b32d4040fc150163da91674549191593f4f1f25bb66e6284",
+    "MapleRepair/semantic/suspicious.py": "09b3afb3a9d3831934e42c199a6a47f72ec9d59522eaa0492c1e2ab3eb450a6d",
+    "MapleRepair/syntax/Arith_ops.py": "9e0ba192db1ae0ae6b6f01bf2b59919ff1567226fbb5b628bac6e5f607997718",
+    "MapleRepair/syntax/__init__.py": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "MapleRepair/syntax/function_hallucination.py": "1533af3ad7dc5428d1d316c12a0503b4ac358cbea3918a14b1e8ba3984c5f8c5",
+    "MapleRepair/syntax/misc.py": "f85ccae8a17458cc36a5ff83fc756412326d364c8d4f193f8d859f38598e00c8",
+    "MapleRepair/syntax/no_such_column.py": "2d2b51e40c6ae4fadc9641ee7659284dda78b6203afdcb2be2066784169ddb5d",
+    "MapleRepair/utils/__init__.py": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "MapleRepair/utils/ds.py": "64774e564d4ed529a8c836ae44b64b03c1aaf5bb24281e9fcdb0739f9820bd59",
+    "MapleRepair/utils/edit_distance.py": "d293be515d945c3c70d47ad7d587677506e48ddf11b1b5a35e6c4b925805c5bf",
+    "MapleRepair/utils/format.py": "76ca80ac58d5883ea8a3db068043c60bb6f1fbd856f6c737814c7363b0de7ee6",
+    "MapleRepair/utils/llm_api.py": "69c5337e3afd14e5718d78934b1e2f6208708ea415bbc86c5ac8136d08ad6653",
+    "MapleRepair/utils/nlp.py": "268e9782dec0fdcaac2f0732aa62651a1ec2ac5cb07ba27d8552587d23145ed4",
+    "MapleRepair/utils/persistence.py": "622baf2b5b7622ce7becabe705db233c80063ef3b9560d9d29970626793eee3e",
+    "MapleRepair/utils/pkfk.py": "5a4eb1d47e49ba50e367914ee5643c5941d4c961fc36694d8869d7be471c6573",
+    "MapleRepair/utils/sqlite_dialect.py": "2f899c02e4246caf35274de6ce6c98b0857e1bef40229c78504f8de71f84537e",
+    "MapleRepair/utils/table_column_extract.py": "19f9cc3bd25c4e2c01820f6eb0dd611779d31a8773a24ac48640f2b855d7d6a6"
+  },
+  "local_artifact_patches": [
+    {
+      "file": "MapleRepair/Database.py",
+      "change": "vector construction disabled; missing collections return []",
+      "port_status": "removed: strict provider and preflight; explicit separate prepare"
+    },
+    {
+      "file": "MapleRepair/config.py",
+      "change": "global multiprocessing start method forced fork",
+      "port_status": "not imported or retained"
+    },
+    {
+      "file": "MapleRepair/output_aligner/Order_Select.py",
+      "change": "support Literal as well as Column in ORDER BY alias detection",
+      "port_status": "retained compatibility change; may trigger a hint where upstream raises"
+    },
+    {
+      "file": "MapleRepair/utils/nlp.py",
+      "change": "spaCy en_core_web_sm NER replaced by regular expressions",
+      "port_status": "removed: official spaCy en_core_web_sm NER labels restored; strict lazy loader and check_nlp_resources block missing dependency/model. Tests explicitly inject classifier only."
+    }
+  ],
+  "rule_audit": {
+    "stage_order": "matches official MapleRepair.py: syntax4, optional LLM, executability fallback, logic3, convention5, suspicious1, output3, optional LLM; no final semantic controller",
+    "llm_messages": "official utils/llm_api.py: one user message containing complete prompt, no system; now ask_text sends exactly this; retains official fenced-SQL extractor without fence fabrication",
+    "base_prompt_literals": "base_prompt/cot_prompt/sql_result_prompt/hint byte-equivalent string values",
+    "prompt_classes": "active default hints retain original wording. Unused attempt_repair_sql branches/unused prompt classes omitted in earlier port; no attempt-enabled runtime call. Not a byte-identical copy of repairer_prompt.py",
+    "condition_date_guard": "official checks absence of date/time keys; port initializes keys to None and therefore tests non-None values instead, preserving unknown-format eligibility",
+    "column_hallucination": "official error_dispatch returns False before COLUMN_HALLUCINATION assignment; full column-vector repair unreachable. Port raises in unreachable helper instead of retaining unused vector code",
+    "unalias_check": "audit found old port omitted final No_Such_Column_Repairer.repair _unalias_check; restored to official flow",
+    "other_adaptations": "bounded execution instead of EXPLAIN, schema metadata rendering, independent setup, isolated per-case state, sqlglot version, gold bookkeeping removed, Equal rule cache/patch cleanup; see provenance.json"
+  },
+  "qualification": "Source revision verified; official NLP classification restored. Budgeted adaptation only; native end-to-end parity not established. Alias compatibility and documented schema/budget adaptations remain."
+}

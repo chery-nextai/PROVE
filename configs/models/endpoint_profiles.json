@@ -1,0 +1,26 @@
+{
+  "27b": {
+    "model": "Qwen38-27B",
+    "environment": {
+      "PROVE_MODEL": "VLLM_QWEN38_27B_MODEL_NAME",
+      "PROVE_BASE_URL": "VLLM_QWEN38_27B_MODEL_URL",
+      "PROVE_API_KEY": "VLLM_QWEN38_27B_MODEL_API_KEY"
+    }
+  },
+  "14b": {
+    "model": "Qwen3-14B",
+    "environment": {
+      "PROVE_MODEL": "VLLM_QWEN3_14B_MODEL_NAME",
+      "PROVE_BASE_URL": "VLLM_QWEN3_14B_MODEL_URL",
+      "PROVE_API_KEY": "VLLM_QWEN3_14B_MODEL_API_KEY"
+    }
+  },
+  "9b": {
+    "model": "Qwen35-9B",
+    "environment": {
+      "PROVE_MODEL": "VLLM_QWEN35_9B_MODEL_NAME",
+      "PROVE_BASE_URL": "VLLM_QWEN35_9B_MODEL_URL",
+      "PROVE_API_KEY": "VLLM_QWEN35_9B_MODEL_API_KEY"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Direct dependency versions used for migration validation; see provenance for historical environments.
+sqlglot==30.18.0
+pydantic==2.13.3
+sqlparse==0.6.0
+tqdm==4.67.3
+func-timeout==4.3.5

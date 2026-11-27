@@ -1,0 +1,120 @@
+[
+  {
+    "requirements": [
+      {
+        "quote": "names of the high schoolers",
+        "meaning": "Output the name attribute for each individual identified as a high schooler.",
+        "aspect": "output",
+        "ambiguous": false
+      },
+      {
+        "quote": "how many friends does each have",
+        "meaning": "Output the count of friends associated with each high schooler.",
+        "aspect": "output",
+        "ambiguous": false
+      },
+      {
+        "quote": "high schoolers",
+        "meaning": "Restrict the result set to individuals who are high schoolers.",
+        "aspect": "filter",
+        "ambiguous": false
+      },
+      {
+        "quote": "each",
+        "meaning": "The result grain is one row per high schooler.",
+        "aspect": "grain",
+        "ambiguous": false
+      },
+      {
+        "quote": "how many friends",
+        "meaning": "Aggregate the number of friends for each high schooler.",
+        "aspect": "aggregation",
+        "ambiguous": false
+      }
+    ]
+  },
+  {
+    "action": {
+      "kind": "inspect",
+      "probes": [
+        {
+          "sql": "SELECT COUNT(*) FROM Highschooler",
+          "role": "original_defect",
+          "predicate": "positive_count",
+          "meaning": "Total high schoolers; compare with 14 rows to see if INNER JOIN excludes zero-friend students."
+        },
+        {
+          "sql": "SELECT T1.name, COUNT(T2.student_id) FROM Highschooler AS T1 LEFT JOIN Friend AS T2 ON T1.ID = T2.student_id GROUP BY T1.ID, T1.name",
+          "role": "data_context",
+          "predicate": "sample",
+          "meaning": "Show names and friend counts including zero-friend high schoolers."
+        }
+      ]
+    }
+  },
+  {
+    "action": {
+      "kind": "propose",
+      "probes": [],
+      "unit": {
+        "sql": "SELECT T1.name, COUNT(T2.student_id) FROM Highschooler AS T1 LEFT JOIN Friend AS T2 ON T1.ID = T2.student_id GROUP BY T1.ID, T1.name",
+        "requirement_quote": "What are the names of the high schoolers and how many friends does each have?",
+        "original_defect": "INNER JOIN excludes high schoolers with zero friends, so the result has 14 rows instead of all 16 high schoolers.",
+        "dependency": "The LEFT JOIN and COUNT(T2.student_id) are mutually dependent: the join change is required to include zero-friend rows, and the count expression must count non-NULL friend rows to ",
+        "preserve": [
+          "one row per high schooler",
+          "name output",
+          "friend count aggregation"
+        ]
+      }
+    }
+  },
+  {
+    "original_defect": "supported",
+    "coverage": "supported",
+    "preservation": "supported",
+    "checks": [
+      {
+        "aspect": "output",
+        "verdict": "supported",
+        "basis": "task",
+        "references": [
+          "obs1"
+        ],
+        "reason": "After returns name and friend count; obs1 shows names and counts including zero-friend rows."
+      },
+      {
+        "aspect": "relations",
+        "verdict": "supported",
+        "basis": "schema",
+        "references": [
+          "obs0",
+          "obs1"
+        ],
+        "reason": "LEFT JOIN on Friend.student_id preserves all Highschooler rows; obs0 shows 16 high schoolers and obs1 returns 16 rows."
+      },
+      {
+        "aspect": "grain",
+        "verdict": "supported",
+        "basis": "schema",
+        "references": [
+          "obs1"
+        ],
+        "reason": "GROUP BY T1.ID, T1.name yields one row per high schooler; obs1 row_count is 16 matching obs0."
+      },
+      {
+        "aspect": "aggregation",
+        "verdict": "supported",
+        "basis": "schema",
+        "references": [
+          "obs1"
+        ],
+        "reason": "COUNT(T2.student_id) counts non-NULL friend rows, so zero-friend students get 0; obs1 shows John with 0."
+      }
+    ],
+    "complete": true,
+    "reason": "The revision fixes the missing zero-friend high schoolers by using LEFT JOIN and COUNT(T2.student_id), while preserving name output, one-row-per-student grain, and friend count aggregation.",
+    "probes": [],
+    "sql_id": "3f4bdabfa62e57b0"
+  }
+]

@@ -1,0 +1,1678 @@
+{
+  "scope": "Fresh one-question live run per combination; not full benchmark results",
+  "results": [
+    {
+      "group": "datasets",
+      "dataset": "spider-dk",
+      "profile": "27b",
+      "success": true,
+      "report": {
+        "dataset": "spider-dk",
+        "model": "Qwen38-27B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-dk/prove/Qwen38-27B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 1974,
+            "completion_tokens": 125
+          },
+          "seconds": 12.200251542031765,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/datasets/spider-dk/prove/Qwen38-27B/2026-11-26"
+      }
+    },
+    {
+      "group": "datasets",
+      "dataset": "spider-realistic",
+      "profile": "27b",
+      "success": true,
+      "report": {
+        "dataset": "spider-realistic",
+        "model": "Qwen38-27B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-realistic/prove/Qwen38-27B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2102,
+            "completion_tokens": 180
+          },
+          "seconds": 11.951936167199165,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/datasets/spider-realistic/prove/Qwen38-27B/2026-11-26"
+      }
+    },
+    {
+      "group": "datasets",
+      "dataset": "spider-syn",
+      "profile": "27b",
+      "success": true,
+      "report": {
+        "dataset": "spider-syn",
+        "model": "Qwen38-27B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-syn/prove/Qwen38-27B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 3,
+          "db_calls": 2,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 4049,
+            "completion_tokens": 357
+          },
+          "seconds": 28.018843666184694,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/datasets/spider-syn/prove/Qwen38-27B/2026-11-26"
+      }
+    },
+    {
+      "group": "languages",
+      "dataset": "cspider",
+      "profile": "27b",
+      "success": true,
+      "report": {
+        "dataset": "cspider",
+        "model": "Qwen38-27B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/cspider/prove/Qwen38-27B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 1935,
+            "completion_tokens": 78
+          },
+          "seconds": 6.862742290832102,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/languages/cspider/prove/Qwen38-27B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "spider",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 1939,
+            "completion_tokens": 72
+          },
+          "seconds": 1.5402282918803394,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "ts": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "cspider",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "cspider",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/cspider/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 1928,
+            "completion_tokens": 64
+          },
+          "seconds": 1.4262257078662515,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/cspider/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider-dk",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "spider-dk",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-dk/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 1941,
+            "completion_tokens": 72
+          },
+          "seconds": 1.447985790669918,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider-dk/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider-realistic",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "spider-realistic",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-realistic/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2092,
+            "completion_tokens": 145
+          },
+          "seconds": 2.644130750093609,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider-realistic/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider-syn",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "spider-syn",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-syn/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 1943,
+            "completion_tokens": 73
+          },
+          "seconds": 1.5850974577479064,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider-syn/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "bird-sqlite",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "bird-sqlite",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-sqlite/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3050,
+            "completion_tokens": 237
+          },
+          "seconds": 4.157556333113462,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/bird-sqlite/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "spider",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2097,
+            "completion_tokens": 287
+          },
+          "seconds": 3.479065583087504,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "ts": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "cspider",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "cspider",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/cspider/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2023,
+            "completion_tokens": 192
+          },
+          "seconds": 2.4540073750540614,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/cspider/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider-dk",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "spider-dk",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-dk/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2098,
+            "completion_tokens": 287
+          },
+          "seconds": 3.5629710839129984,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider-dk/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider-realistic",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "spider-realistic",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-realistic/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2108,
+            "completion_tokens": 185
+          },
+          "seconds": 2.4000472077168524,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider-realistic/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "spider-syn",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "spider-syn",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/spider-syn/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 2109,
+            "completion_tokens": 298
+          },
+          "seconds": 3.5951563753187656,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 1,
+            "final_correct": 1,
+            "candidate_accuracy": 1.0,
+            "final_accuracy": 1.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 1.0,
+            "final_accuracy_all_lower_bound": 1.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 1,
+            "both_wrong": 0
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/spider-syn/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "bird-sqlite",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "bird-sqlite",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-sqlite/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3123,
+            "completion_tokens": 354
+          },
+          "seconds": 4.293938625138253,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/bird-sqlite/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "sql_dialects",
+      "dataset": "bird-mysql",
+      "profile": "27b",
+      "success": true,
+      "report": {
+        "dataset": "bird-mysql",
+        "model": "Qwen38-27B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-mysql/prove/Qwen38-27B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3137,
+            "completion_tokens": 304
+          },
+          "seconds": 25.57392887491733,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/sql_dialects/bird-mysql/prove/Qwen38-27B/2026-11-26"
+      }
+    },
+    {
+      "group": "sql_dialects",
+      "dataset": "bird-postgresql",
+      "profile": "27b",
+      "success": true,
+      "report": {
+        "dataset": "bird-postgresql",
+        "model": "Qwen38-27B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-postgresql/prove/Qwen38-27B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3071,
+            "completion_tokens": 304
+          },
+          "seconds": 25.982098792213947,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/sql_dialects/bird-postgresql/prove/Qwen38-27B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "bird-mysql",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "bird-mysql",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-mysql/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3103,
+            "completion_tokens": 237
+          },
+          "seconds": 4.0900301658548415,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/bird-mysql/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "bird-postgresql",
+      "profile": "14b",
+      "success": true,
+      "report": {
+        "dataset": "bird-postgresql",
+        "model": "Qwen3-14B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-postgresql/prove/Qwen3-14B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3036,
+            "completion_tokens": 237
+          },
+          "seconds": 4.081947207916528,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/bird-postgresql/prove/Qwen3-14B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "bird-mysql",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "bird-mysql",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-mysql/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3175,
+            "completion_tokens": 354
+          },
+          "seconds": 4.337020041421056,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/bird-mysql/prove/Qwen35-9B/2026-11-26"
+      }
+    },
+    {
+      "group": "model_scales",
+      "dataset": "bird-postgresql",
+      "profile": "9b",
+      "success": true,
+      "report": {
+        "dataset": "bird-postgresql",
+        "model": "Qwen35-9B",
+        "date": "2026-11-26",
+        "questions": 1,
+        "trajectory_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/trajectories/bird-postgresql/prove/Qwen35-9B/2026-11-26",
+        "repair_usage": {
+          "completed": 1,
+          "expected": 1,
+          "stopped": false,
+          "model_calls": 2,
+          "db_calls": 1,
+          "usage_missing_calls": 0,
+          "tokens": {
+            "prompt_tokens": 3107,
+            "completion_tokens": 354
+          },
+          "seconds": 4.3116668332368135,
+          "failure_type": null
+        },
+        "health": {
+          "technical_smoke_pass": true,
+          "statuses": {
+            "abstained": 1
+          },
+          "failures": []
+        },
+        "scores": {
+          "official": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          },
+          "chery": {
+            "valid": true,
+            "total": 1,
+            "scoreable": 1,
+            "unscoreable": 0,
+            "candidate_correct": 0,
+            "final_correct": 0,
+            "candidate_accuracy": 0.0,
+            "final_accuracy": 0.0,
+            "improvement_pp": 0.0,
+            "candidate_accuracy_all_lower_bound": 0.0,
+            "final_accuracy_all_lower_bound": 0.0,
+            "fixes": 0,
+            "regressions": 0,
+            "net_fixes": 0,
+            "both_correct": 0,
+            "both_wrong": 1
+          }
+        },
+        "note": "Smoke tests validate the pipeline, not benchmark accuracy.",
+        "score_path": "/Users/chery-not-23982/work/T14-text2sql-v1/PROVE/experiments/generalization/model_scales/bird-postgresql/prove/Qwen35-9B/2026-11-26"
+      }
+    }
+  ],
+  "verification": {
+    "combinations": 22,
+    "passed": 22,
+    "score_manifests_input_hashes_verified": 46,
+    "regression_tests_passed": 134,
+    "native_credentials_absent": true,
+    "cover_source_hashes_unchanged": true,
+    "native_integrity": "Each native repair and evaluation completed pre/post database snapshot verification"
+  }
+}

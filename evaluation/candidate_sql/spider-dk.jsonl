@@ -1,0 +1,535 @@
+{"qid": 0, "db_id": "new_concert_singer", "candidate_sql": "SELECT count(*) FROM singer"}
+{"qid": 1, "db_id": "new_concert_singer", "candidate_sql": "SELECT COUNT(*) FROM singer"}
+{"qid": 2, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Country FROM singer ORDER BY Birthday ASC"}
+{"qid": 3, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Country FROM singer ORDER BY Birthday ASC"}
+{"qid": 4, "db_id": "new_concert_singer", "candidate_sql": "SELECT avg(Singer_ID) ,  min(Singer_ID) ,  max(Singer_ID) FROM singer WHERE Country  =  'France'"}
+{"qid": 5, "db_id": "new_concert_singer", "candidate_sql": "SELECT avg(Singer_ID) ,  min(Singer_ID) ,  max(Singer_ID) FROM singer WHERE Country  =  'France'"}
+{"qid": 6, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Song_release_year FROM singer ORDER BY Birthday DESC LIMIT 1"}
+{"qid": 7, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Song_release_year FROM singer ORDER BY Birthday DESC LIMIT 1"}
+{"qid": 8, "db_id": "new_concert_singer", "candidate_sql": "SELECT DISTINCT Country FROM singer WHERE Song_release_year = '2001'"}
+{"qid": 9, "db_id": "new_concert_singer", "candidate_sql": "SELECT DISTINCT Country FROM singer WHERE Song_release_year = '2001'"}
+{"qid": 10, "db_id": "new_concert_singer", "candidate_sql": "SELECT Country ,  COUNT(*) FROM singer GROUP BY Country"}
+{"qid": 11, "db_id": "new_concert_singer", "candidate_sql": "SELECT Country ,  COUNT(*) FROM singer GROUP BY Country"}
+{"qid": 12, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Song_Name FROM singer AS T1 WHERE (SELECT AVG(julianday('now') - julianday(Birthday)) / 365.25 FROM singer) < (julianday('now') - julianday(T1.Birthday)) / 365.25"}
+{"qid": 13, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Song_Name FROM singer AS T1 WHERE T1.Birthday < (SELECT avg(Birthday) FROM singer)"}
+{"qid": 14, "db_id": "new_concert_singer", "candidate_sql": "SELECT Location, Name FROM stadium WHERE Capacity BETWEEN 5000 AND 10000"}
+{"qid": 15, "db_id": "new_concert_singer", "candidate_sql": "SELECT Location, Name FROM stadium WHERE Capacity BETWEEN 5000 AND 10000"}
+{"qid": 16, "db_id": "new_concert_singer", "candidate_sql": "SELECT avg(Capacity) ,  max(Capacity) FROM stadium"}
+{"qid": 17, "db_id": "new_concert_singer", "candidate_sql": "SELECT avg(Capacity) ,  max(Capacity) FROM stadium"}
+{"qid": 18, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Capacity FROM stadium ORDER BY Average DESC LIMIT 1"}
+{"qid": 19, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Capacity FROM stadium ORDER BY Average DESC LIMIT 1"}
+{"qid": 20, "db_id": "new_concert_singer", "candidate_sql": "SELECT count(*) FROM concert WHERE Year >= '2014'"}
+{"qid": 21, "db_id": "new_concert_singer", "candidate_sql": "SELECT count(*) FROM concert WHERE Year >= '2014'"}
+{"qid": 22, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name ,  COUNT(*) FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID  =  T2.Stadium_ID GROUP BY T1.Stadium_ID"}
+{"qid": 23, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name ,  COUNT(*) FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID  =  T2.Stadium_ID GROUP BY T1.Stadium_ID"}
+{"qid": 24, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name, T1.Capacity FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Year >= '2014' GROUP BY T1.Stadium_ID ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 25, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name, T1.Highest FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Year > '2013' GROUP BY T1.Stadium_ID ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 26, "db_id": "new_concert_singer", "candidate_sql": "SELECT concert_Name FROM concert ORDER BY Year ASC LIMIT 1"}
+{"qid": 27, "db_id": "new_concert_singer", "candidate_sql": "SELECT concert_Name FROM concert ORDER BY Year LIMIT 1"}
+{"qid": 28, "db_id": "new_concert_singer", "candidate_sql": "SELECT max(Capacity) FROM stadium"}
+{"qid": 29, "db_id": "new_concert_singer", "candidate_sql": "SELECT Lowest FROM stadium WHERE Stadium_ID NOT IN (SELECT Stadium_ID FROM concert)"}
+{"qid": 30, "db_id": "new_concert_singer", "candidate_sql": "SELECT Country FROM singer WHERE Song_release_year = '1981' OR Song_release_year = '1991'"}
+{"qid": 31, "db_id": "new_concert_singer", "candidate_sql": "SELECT Average FROM stadium WHERE Stadium_ID NOT IN (SELECT Stadium_ID FROM concert WHERE Year = '2014')"}
+{"qid": 32, "db_id": "new_concert_singer", "candidate_sql": "SELECT Lowest FROM stadium WHERE Stadium_ID NOT IN (SELECT Stadium_ID FROM concert WHERE Year = '2014')"}
+{"qid": 33, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.concert_Name ,  T1.Theme ,  COUNT(*) FROM concert AS T1 JOIN singer_in_concert AS T2 ON T1.concert_ID  =  T2.concert_ID GROUP BY T1.concert_ID"}
+{"qid": 34, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.concert_Name ,  T1.Theme ,  COUNT(*) FROM concert AS T1 JOIN singer_in_concert AS T2 ON T1.concert_ID  =  T2.concert_ID GROUP BY T1.concert_ID"}
+{"qid": 35, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name ,  COUNT(*) FROM singer AS T1 JOIN singer_in_concert AS T2 ON T1.Singer_ID  =  T2.Singer_ID GROUP BY T1.Singer_ID"}
+{"qid": 36, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name ,  COUNT(*) FROM singer AS T1 JOIN singer_in_concert AS T2 ON T1.Singer_ID  =  T2.Singer_ID GROUP BY T1.Singer_ID"}
+{"qid": 37, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name FROM singer AS T1 JOIN singer_in_concert AS T2 ON T1.Singer_ID = T2.Singer_ID JOIN concert AS T3 ON T2.concert_ID = T3.concert_ID WHERE T3.Year >= '2014'"}
+{"qid": 38, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Name FROM singer AS T1 JOIN singer_in_concert AS T2 ON T1.Singer_ID = T2.Singer_ID JOIN concert AS T3 ON T2.concert_ID = T3.concert_ID WHERE T3.Year <= '2014'"}
+{"qid": 39, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Country FROM singer WHERE Song_Name LIKE '%Hey%'"}
+{"qid": 40, "db_id": "new_concert_singer", "candidate_sql": "SELECT Name, Country FROM singer WHERE Song_Name LIKE '%Hey%'"}
+{"qid": 41, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Lowest, T1.Highest FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Year = '2014' INTERSECT SELECT T1.Lowest, T1.Highest FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Year = '2015'"}
+{"qid": 42, "db_id": "new_concert_singer", "candidate_sql": "SELECT T1.Lowest, T1.Highest FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Year = '2014' INTERSECT SELECT T1.Lowest, T1.Highest FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Year = '2015'"}
+{"qid": 43, "db_id": "new_concert_singer", "candidate_sql": "SELECT count(*) FROM concert AS T1 JOIN stadium AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Capacity = (SELECT max(Capacity) FROM stadium)"}
+{"qid": 44, "db_id": "new_concert_singer", "candidate_sql": "SELECT count(*) FROM concert AS T1 JOIN stadium AS T2 ON T1.Stadium_ID = T2.Stadium_ID WHERE T2.Capacity = (SELECT max(Capacity) FROM stadium)"}
+{"qid": 45, "db_id": "new_pets_1", "candidate_sql": "SELECT count(*) FROM Pets WHERE weight > 10"}
+{"qid": 46, "db_id": "new_pets_1", "candidate_sql": "SELECT count(*) FROM Pets WHERE weight > 10"}
+{"qid": 47, "db_id": "new_pets_1", "candidate_sql": "SELECT weight FROM Pets WHERE PetType = 'Dog' ORDER BY birthdate DESC LIMIT 1"}
+{"qid": 48, "db_id": "new_pets_1", "candidate_sql": "SELECT T2.weight FROM Has_Pet AS T1 JOIN Pets AS T2 ON T1.PetID = T2.PetID WHERE T2.PetType = 'Dog' ORDER BY T2.birthdate DESC LIMIT 1"}
+{"qid": 49, "db_id": "new_pets_1", "candidate_sql": "SELECT max(weight) ,  PetType FROM Pets GROUP BY PetType"}
+{"qid": 50, "db_id": "new_pets_1", "candidate_sql": "SELECT PetType, max(weight) FROM Pets GROUP BY PetType"}
+{"qid": 51, "db_id": "new_pets_1", "candidate_sql": "SELECT COUNT(*) FROM Has_Pet AS T1 JOIN Student AS T2 ON T1.StuID = T2.StuID WHERE T2.Age > 20"}
+{"qid": 52, "db_id": "new_pets_1", "candidate_sql": "SELECT count(*) FROM Has_Pet AS T1 JOIN Student AS T2 ON T1.StuID = T2.StuID WHERE T2.Age > 20"}
+{"qid": 53, "db_id": "new_pets_1", "candidate_sql": "SELECT count(*) FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T1.Sex = 'F' AND T3.PetType = 'puppy'"}
+{"qid": 54, "db_id": "new_pets_1", "candidate_sql": "SELECT count(*) FROM Has_Pet AS T1 JOIN Student AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T1.PetID = T3.PetID WHERE T3.PetType = 'puppy' AND T2.Sex = 'F'"}
+{"qid": 55, "db_id": "new_pets_1", "candidate_sql": "SELECT count(DISTINCT PetType) FROM Pets"}
+{"qid": 56, "db_id": "new_pets_1", "candidate_sql": "SELECT COUNT(DISTINCT PetType) FROM Pets"}
+{"qid": 57, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'kitten' OR T3.PetType = 'puppy'"}
+{"qid": 58, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'kitten' OR T3.PetType = 'puppy'"}
+{"qid": 59, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'Kitten' INTERSECT SELECT T1.Fname FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'puppy'"}
+{"qid": 60, "db_id": "new_pets_1", "candidate_sql": "SELECT Fname FROM Student WHERE StuID IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'Kitten')) AND StuID IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'Puppy'))"}
+{"qid": 61, "db_id": "new_pets_1", "candidate_sql": "SELECT Major, Age FROM Student WHERE StuID NOT IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'kitten'))"}
+{"qid": 62, "db_id": "new_pets_1", "candidate_sql": "SELECT Major, Age FROM Student WHERE StuID NOT IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'Kitten'))"}
+{"qid": 63, "db_id": "new_pets_1", "candidate_sql": "SELECT StuID FROM Student WHERE StuID NOT IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'kitten'))"}
+{"qid": 64, "db_id": "new_pets_1", "candidate_sql": "SELECT StuID FROM Student EXCEPT SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'Kitten')"}
+{"qid": 65, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname, T1.Age FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'Dog' AND T1.StuID NOT IN (SELECT T4.StuID FROM Has_Pet AS T4 JOIN Pets AS T5 ON T4.PetID = T5.PetID WHERE T5.PetType = 'Puppy')"}
+{"qid": 66, "db_id": "new_pets_1", "candidate_sql": "SELECT Fname FROM Student WHERE StuID IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'puppy')) AND StuID NOT IN (SELECT StuID FROM Has_Pet WHERE PetID IN (SELECT PetID FROM Pets WHERE PetType = 'kitten'))"}
+{"qid": 67, "db_id": "new_pets_1", "candidate_sql": "SELECT PetType, weight FROM Pets ORDER BY birthdate DESC LIMIT 1"}
+{"qid": 68, "db_id": "new_pets_1", "candidate_sql": "SELECT PetType, weight FROM Pets ORDER BY birthdate DESC LIMIT 1"}
+{"qid": 69, "db_id": "new_pets_1", "candidate_sql": "SELECT PetID, weight FROM Pets WHERE birthdate > '2020-12-31'"}
+{"qid": 70, "db_id": "new_pets_1", "candidate_sql": "SELECT PetID, weight FROM Pets WHERE birthdate < '2020-01-01'"}
+{"qid": 71, "db_id": "new_pets_1", "candidate_sql": "SELECT avg(PetID) ,  max(PetID) ,  PetType FROM Pets GROUP BY PetType"}
+{"qid": 72, "db_id": "new_pets_1", "candidate_sql": "SELECT avg(PetID) ,  max(PetID) ,  PetType FROM Pets GROUP BY PetType"}
+{"qid": 73, "db_id": "new_pets_1", "candidate_sql": "SELECT PetType, AVG(PetID), MAX(PetID) FROM Pets GROUP BY PetType"}
+{"qid": 74, "db_id": "new_pets_1", "candidate_sql": "SELECT PetType ,  AVG(weight) FROM Pets GROUP BY PetType"}
+{"qid": 75, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname, T1.Age FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID"}
+{"qid": 76, "db_id": "new_pets_1", "candidate_sql": "SELECT DISTINCT T1.Fname, T1.Age FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID"}
+{"qid": 77, "db_id": "new_pets_1", "candidate_sql": "SELECT T2.PetID FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID WHERE T1.LName = 'Smith'"}
+{"qid": 78, "db_id": "new_pets_1", "candidate_sql": "SELECT T2.PetID FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID WHERE T1.LName = 'Smith'"}
+{"qid": 79, "db_id": "new_pets_1", "candidate_sql": "SELECT StuID, COUNT(*) FROM Has_Pet GROUP BY StuID"}
+{"qid": 80, "db_id": "new_pets_1", "candidate_sql": "SELECT StuID, count(*) FROM Has_Pet GROUP BY StuID"}
+{"qid": 81, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname, T1.Sex FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID GROUP BY T1.StuID HAVING COUNT(*) > 1"}
+{"qid": 82, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.Fname, T1.Sex FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID GROUP BY T1.StuID HAVING COUNT(*) > 1"}
+{"qid": 83, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.LName FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'Cat' AND strftime('%Y', T3.birthdate) = '2001'"}
+{"qid": 84, "db_id": "new_pets_1", "candidate_sql": "SELECT T1.LName FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'cat' AND STRFTIME('%Y', T3.birthdate) = '2001'"}
+{"qid": 85, "db_id": "new_pets_1", "candidate_sql": "SELECT avg(Age) FROM Student WHERE StuID NOT IN (SELECT StuID FROM Has_Pet)"}
+{"qid": 86, "db_id": "new_pets_1", "candidate_sql": "SELECT avg(Age) FROM Student WHERE StuID NOT IN (SELECT StuID FROM Has_Pet)"}
+{"qid": 87, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM continents"}
+{"qid": 88, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM continents"}
+{"qid": 89, "db_id": "car_1", "candidate_sql": "SELECT T1.ContId, T1.Continent, COUNT(*) FROM continents AS T1 JOIN countries AS T2 ON T1.ContId = T2.Continent GROUP BY T1.ContId"}
+{"qid": 90, "db_id": "car_1", "candidate_sql": "SELECT T1.ContId, T1.Continent, COUNT(T2.CountryId) FROM continents AS T1 JOIN countries AS T2 ON T1.ContId = T2.Continent GROUP BY T1.ContId"}
+{"qid": 91, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM countries"}
+{"qid": 92, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM countries"}
+{"qid": 93, "db_id": "car_1", "candidate_sql": "SELECT T1.FullName, T1.Id, COUNT(*) FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker GROUP BY T1.Id"}
+{"qid": 94, "db_id": "car_1", "candidate_sql": "SELECT T1.FullName, T1.Id, COUNT(T2.ModelId) FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker GROUP BY T1.Id"}
+{"qid": 95, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM model_list AS T1 JOIN cars_data AS T2 ON T1.ModelId = T2.Id ORDER BY T2.Horsepower ASC LIMIT 1"}
+{"qid": 96, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id ORDER BY T3.Horsepower ASC LIMIT 1"}
+{"qid": 97, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM car_names AS T1 JOIN cars_data AS T2 ON T1.MakeId = T2.Id WHERE T2.Weight < (SELECT AVG(Weight) FROM cars_data)"}
+{"qid": 98, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM model_list AS T1 JOIN cars_data AS T2 ON T1.ModelId = T2.Id WHERE T2.Weight < (SELECT avg(Weight) FROM cars_data)"}
+{"qid": 99, "db_id": "car_1", "candidate_sql": "SELECT T1.Maker FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker JOIN car_names AS T3 ON T2.Model = T3.Model JOIN cars_data AS T4 ON T3.MakeId = T4.Id WHERE T4.Year >= (SELECT MAX(Year) FROM cars_data) - 2"}
+{"qid": 100, "db_id": "car_1", "candidate_sql": "SELECT T1.Maker FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker JOIN car_names AS T3 ON T2.Model = T3.Model JOIN cars_data AS T4 ON T3.MakeId = T4.Id WHERE T4.Year >= (SELECT MAX(Year) FROM cars_data) - 2"}
+{"qid": 101, "db_id": "car_1", "candidate_sql": "SELECT T1.Make, T2.Year FROM car_names AS T1 JOIN cars_data AS T2 ON T1.MakeId = T2.Id ORDER BY T2.Year ASC LIMIT 1"}
+{"qid": 102, "db_id": "car_1", "candidate_sql": "SELECT T1.Maker, T2.Year FROM car_names AS T1 JOIN cars_data AS T2 ON T1.MakeId = T2.Id ORDER BY T2.Year ASC LIMIT 1"}
+{"qid": 103, "db_id": "car_1", "candidate_sql": "SELECT DISTINCT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id WHERE T3.Year <= 1980"}
+{"qid": 104, "db_id": "car_1", "candidate_sql": "SELECT DISTINCT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id WHERE T3.Year <= 1980"}
+{"qid": 105, "db_id": "car_1", "candidate_sql": "SELECT T1.Continent, COUNT(*) FROM continents AS T1 JOIN countries AS T2 ON T1.ContId = T2.Continent JOIN car_makers AS T3 ON T2.CountryId = T3.Country GROUP BY T1.Continent"}
+{"qid": 106, "db_id": "car_1", "candidate_sql": "SELECT T1.Continent, COUNT(*) FROM continents AS T1 JOIN countries AS T2 ON T1.ContId = T2.Continent JOIN car_makers AS T3 ON T2.CountryId = T3.Country GROUP BY T1.Continent"}
+{"qid": 107, "db_id": "car_1", "candidate_sql": "SELECT T2.CountryName FROM car_makers AS T1 JOIN countries AS T2 ON T1.Country = T2.CountryId GROUP BY T2.CountryName ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 108, "db_id": "car_1", "candidate_sql": "SELECT T1.CountryName FROM countries AS T1 JOIN car_makers AS T2 ON T1.CountryId = T2.Country GROUP BY T1.CountryId ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 109, "db_id": "car_1", "candidate_sql": "SELECT COUNT(*), T2.FullName FROM model_list AS T1 JOIN car_makers AS T2 ON T1.Maker = T2.Id GROUP BY T1.Maker"}
+{"qid": 110, "db_id": "car_1", "candidate_sql": "SELECT T1.Id, T1.FullName, COUNT(*) FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker GROUP BY T1.Id"}
+{"qid": 111, "db_id": "car_1", "candidate_sql": "SELECT T1.Accelerate FROM cars_data AS T1 JOIN car_names AS T2 ON T1.Id = T2.MakeId WHERE T2.Make = \"amc hornet sportabout (sw)\""}
+{"qid": 112, "db_id": "car_1", "candidate_sql": "SELECT T1.Accelerate FROM cars_data AS T1 JOIN car_names AS T2 ON T1.Id = T2.MakeId WHERE T2.Make = \"amc hornet sportabout (sw)\""}
+{"qid": 113, "db_id": "car_1", "candidate_sql": "SELECT COUNT(*) FROM car_makers cm JOIN countries c ON cm.Country = c.CountryId WHERE c.CountryName = 'Japan';"}
+{"qid": 114, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM car_makers AS T1 JOIN countries AS T2 ON T1.Country = T2.CountryId WHERE T2.CountryName = 'Japan'"}
+{"qid": 115, "db_id": "car_1", "candidate_sql": "SELECT COUNT(*) FROM model_list ml JOIN car_makers cm ON ml.Maker = cm.Id JOIN countries c ON cm.Country = c.CountryId JOIN continents ct ON c.Continent = ct.ContId WHERE ct.Continent = 'America'"}
+{"qid": 116, "db_id": "car_1", "candidate_sql": "SELECT COUNT(*) FROM car_makers WHERE Country = (SELECT CountryId FROM countries WHERE CountryName = 'United States')"}
+{"qid": 117, "db_id": "car_1", "candidate_sql": "SELECT avg(MPG) FROM cars_data WHERE Cylinders = 4"}
+{"qid": 118, "db_id": "car_1", "candidate_sql": "SELECT avg(MPG) FROM cars_data WHERE Cylinders = 4"}
+{"qid": 119, "db_id": "car_1", "candidate_sql": "SELECT min(Weight) FROM cars_data WHERE Cylinders = 8 AND Year = 1974"}
+{"qid": 120, "db_id": "car_1", "candidate_sql": "SELECT min(Weight) FROM cars_data WHERE Cylinders = 8 AND Year = 1974"}
+{"qid": 121, "db_id": "car_1", "candidate_sql": "SELECT Maker, Model FROM model_list"}
+{"qid": 122, "db_id": "car_1", "candidate_sql": "SELECT Maker, Model FROM model_list"}
+{"qid": 123, "db_id": "car_1", "candidate_sql": "SELECT T1.CountryName, T1.CountryId FROM countries AS T1 JOIN car_makers AS T2 ON T1.CountryId = T2.Country GROUP BY T1.CountryId HAVING COUNT(*) >= 1"}
+{"qid": 124, "db_id": "car_1", "candidate_sql": "SELECT T1.CountryName, T1.CountryId FROM countries AS T1 JOIN car_makers AS T2 ON T1.CountryId = T2.Country"}
+{"qid": 125, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Horsepower > 150"}
+{"qid": 126, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Horsepower > 150"}
+{"qid": 127, "db_id": "car_1", "candidate_sql": "SELECT Year ,  avg(Weight) FROM cars_data GROUP BY Year"}
+{"qid": 128, "db_id": "car_1", "candidate_sql": "SELECT Year, AVG(Weight) FROM cars_data GROUP BY Year"}
+{"qid": 129, "db_id": "car_1", "candidate_sql": "SELECT T2.CountryName FROM car_makers AS T1 JOIN countries AS T2 ON T1.Country = T2.CountryId JOIN continents AS T3 ON T2.Continent = T3.ContId WHERE T3.Continent = 'Europe' GROUP BY T2.CountryId HAVING COUNT(*) >= 3"}
+{"qid": 130, "db_id": "car_1", "candidate_sql": "SELECT T2.CountryName FROM countries AS T2 JOIN car_makers AS T3 ON T2.CountryId = T3.Country JOIN continents AS T1 ON T2.Continent = T1.ContId WHERE T1.Continent = 'Europe' GROUP BY T2.CountryId HAVING COUNT(*) >= 3"}
+{"qid": 131, "db_id": "car_1", "candidate_sql": "SELECT max(T1.Horsepower) ,  T2.Make FROM cars_data AS T1 JOIN car_names AS T2 ON T1.Id  =  T2.MakeId WHERE T1.Cylinders  =  3"}
+{"qid": 132, "db_id": "car_1", "candidate_sql": "SELECT T1.Horsepower, T3.Make FROM cars_data AS T1 JOIN car_names AS T3 ON T1.Id = T3.MakeId WHERE T1.Cylinders = 3 ORDER BY T1.Horsepower DESC LIMIT 1"}
+{"qid": 133, "db_id": "car_1", "candidate_sql": "SELECT t1.Model FROM model_list AS t1 JOIN car_names AS t2 ON t1.Model = t2.Model JOIN cars_data AS t3 ON t2.MakeId = t3.Id ORDER BY t3.MPG DESC LIMIT 1"}
+{"qid": 134, "db_id": "car_1", "candidate_sql": "SELECT Model FROM car_names ORDER BY MPG DESC LIMIT 1"}
+{"qid": 135, "db_id": "car_1", "candidate_sql": "SELECT AVG(CAST(Horsepower AS REAL)) FROM cars_data WHERE Year <= 1980"}
+{"qid": 136, "db_id": "car_1", "candidate_sql": "SELECT avg(Horsepower) FROM cars_data WHERE Year <= 1980"}
+{"qid": 137, "db_id": "car_1", "candidate_sql": "SELECT AVG(T2.Edispl) FROM model_list AS T1 JOIN car_names AS T3 ON T1.Model = T3.Model JOIN cars_data AS T2 ON T3.MakeId = T2.Id WHERE T1.Model = 'tesla'"}
+{"qid": 138, "db_id": "car_1", "candidate_sql": "SELECT avg(T1.Edispl) FROM cars_data AS T1 JOIN car_names AS T2 ON T1.Id = T2.MakeId WHERE T2.Make = 'Tesla'"}
+{"qid": 139, "db_id": "car_1", "candidate_sql": "SELECT max(Accelerate) ,  Cylinders FROM cars_data GROUP BY Cylinders"}
+{"qid": 140, "db_id": "car_1", "candidate_sql": "SELECT max(Accelerate) FROM cars_data GROUP BY Cylinders"}
+{"qid": 141, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model GROUP BY T1.Model ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 142, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model GROUP BY T1.Model ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 143, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Cylinders > 4"}
+{"qid": 144, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Cylinders > 4"}
+{"qid": 145, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Year >= (SELECT max(Year) - 1 FROM cars_data)"}
+{"qid": 146, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Year >= (SELECT max(Year) FROM cars_data) - 2"}
+{"qid": 147, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM model_list AS T1 JOIN car_makers AS T2 ON T1.Maker = T2.Id WHERE T2.Maker = 'American Motor'"}
+{"qid": 148, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM model_list AS T1 JOIN car_makers AS T2 ON T1.Maker = T2.Id WHERE T2.Maker = 'American Motor'"}
+{"qid": 149, "db_id": "car_1", "candidate_sql": "SELECT T1.FullName, T1.Id FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker GROUP BY T1.Id HAVING COUNT(*) > 3"}
+{"qid": 150, "db_id": "car_1", "candidate_sql": "SELECT T1.Maker, T1.Id FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker GROUP BY T1.Id HAVING COUNT(*) > 3"}
+{"qid": 151, "db_id": "car_1", "candidate_sql": "SELECT DISTINCT T1.Model FROM model_list AS T1 JOIN car_makers AS T2 ON T1.Maker = T2.Id JOIN car_names AS T3 ON T1.Model = T3.Model JOIN cars_data AS T4 ON T3.MakeId = T4.Id WHERE T2.FullName = 'General Motors' OR T4.Weight > 3500"}
+{"qid": 152, "db_id": "car_1", "candidate_sql": "SELECT DISTINCT T3.Model FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker JOIN car_names AS T3 ON T2.Model = T3.Model JOIN cars_data AS T4 ON T3.MakeId = T4.Id WHERE T1.Maker = 'General Motors' OR T4.Weight > 3500"}
+{"qid": 153, "db_id": "car_1", "candidate_sql": "SELECT DISTINCT Year FROM cars_data WHERE Weight >= 3000 AND Weight <= 4000"}
+{"qid": 154, "db_id": "car_1", "candidate_sql": "SELECT Year FROM cars_data WHERE Weight < 4000 INTERSECT SELECT Year FROM cars_data WHERE Weight > 3000"}
+{"qid": 155, "db_id": "car_1", "candidate_sql": "SELECT Horsepower FROM cars_data ORDER BY Accelerate DESC LIMIT 1"}
+{"qid": 156, "db_id": "car_1", "candidate_sql": "SELECT Horsepower FROM cars_data ORDER BY Accelerate DESC LIMIT 1"}
+{"qid": 157, "db_id": "car_1", "candidate_sql": "SELECT T3.Cylinders FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id WHERE T1.Model = 'tesla' ORDER BY T3.Accelerate ASC LIMIT 1"}
+{"qid": 158, "db_id": "car_1", "candidate_sql": "SELECT T4.Cylinders FROM car_names AS T1 JOIN model_list AS T2 ON T1.Model = T2.Model JOIN car_makers AS T3 ON T2.Maker = T3.Id JOIN cars_data AS T4 ON T1.MakeId = T4.Id WHERE T3.Maker = 'Tesla' ORDER BY T4.Accelerate ASC LIMIT 1"}
+{"qid": 159, "db_id": "car_1", "candidate_sql": "SELECT COUNT(*) FROM cars_data WHERE Accelerate > (SELECT MAX(CAST(Horsepower AS REAL)) FROM cars_data)"}
+{"qid": 160, "db_id": "car_1", "candidate_sql": "SELECT COUNT(*) FROM cars_data WHERE Accelerate > (SELECT Accelerate FROM cars_data ORDER BY Horsepower DESC LIMIT 1)"}
+{"qid": 161, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM (SELECT Country FROM car_makers GROUP BY Country HAVING count(*) > 2)"}
+{"qid": 162, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM (SELECT Country FROM car_makers GROUP BY Country HAVING count(*) > 2)"}
+{"qid": 163, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Cylinders > 6"}
+{"qid": 164, "db_id": "car_1", "candidate_sql": "SELECT count(*) FROM cars_data WHERE Cylinders > 6"}
+{"qid": 165, "db_id": "car_1", "candidate_sql": "SELECT T3.Model FROM cars_data AS T1 JOIN car_names AS T2 ON T1.Id = T2.MakeId JOIN model_list AS T3 ON T2.Model = T3.Model WHERE T1.Cylinders = 4 ORDER BY T1.Horsepower DESC LIMIT 1"}
+{"qid": 166, "db_id": "car_1", "candidate_sql": "SELECT T1.Model, MAX(T3.Horsepower) FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id WHERE T3.Cylinders = 4 GROUP BY T1.Model ORDER BY MAX(T3.Horsepower) DESC LIMIT 1"}
+{"qid": 167, "db_id": "car_1", "candidate_sql": "SELECT cn.MakeId, cn.Make FROM car_names cn JOIN cars_data cd ON cn.MakeId = cd.Id WHERE cd.Horsepower > (SELECT MIN(CAST(Horsepower AS REAL)) FROM cars_data) AND cd.Cylinders <= 3"}
+{"qid": 168, "db_id": "car_1", "candidate_sql": "SELECT T1.MakeId, T1.Make FROM car_names AS T1 JOIN cars_data AS T2 ON T1.MakeId = T2.Id WHERE T2.Cylinders < 4 AND T2.Horsepower > (SELECT MIN(Horsepower) FROM cars_data)"}
+{"qid": 169, "db_id": "car_1", "candidate_sql": "SELECT max(MPG) FROM cars_data WHERE Cylinders = 8 OR Year <= 1980"}
+{"qid": 170, "db_id": "car_1", "candidate_sql": "SELECT max(MPG) FROM cars_data WHERE Cylinders = 8 OR Year <= 1980"}
+{"qid": 171, "db_id": "car_1", "candidate_sql": "SELECT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id JOIN car_makers AS T4 ON T1.Maker = T4.Id WHERE T3.Weight < 3500 AND T4.FullName != 'Ford Motor'"}
+{"qid": 172, "db_id": "car_1", "candidate_sql": "SELECT DISTINCT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.Model = T2.Model JOIN cars_data AS T3 ON T2.MakeId = T3.Id JOIN car_makers AS T4 ON T1.Maker = T4.Id WHERE T3.Weight < 3500 AND T4.FullName != 'Ford Motor Company'"}
+{"qid": 173, "db_id": "car_1", "candidate_sql": "SELECT T1.CountryName FROM countries AS T1 LEFT JOIN car_makers AS T2 ON T1.CountryId = T2.Country WHERE T2.Id IS NULL"}
+{"qid": 174, "db_id": "car_1", "candidate_sql": "SELECT CountryName FROM countries WHERE CountryId NOT IN (SELECT Country FROM car_makers)"}
+{"qid": 175, "db_id": "car_1", "candidate_sql": "SELECT T1.Id, T1.Maker FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker JOIN car_names AS T3 ON T2.Model = T3.Model GROUP BY T1.Id HAVING COUNT(DISTINCT T2.Model) >= 2 AND COUNT(DISTINCT T3.Make) > 3"}
+{"qid": 176, "db_id": "car_1", "candidate_sql": "SELECT T1.Id, T1.Maker FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Id = T2.Maker JOIN car_names AS T3 ON T2.Model = T3.Model JOIN cars_data AS T4 ON T3.MakeId = T4.Id GROUP BY T1.Id HAVING COUNT(DISTINCT T2.Model) >= 2 AND COUNT(T4.Id) > 3"}
+{"qid": 177, "db_id": "car_1", "candidate_sql": "SELECT T1.CountryId, T1.CountryName FROM countries AS T1 JOIN car_makers AS T2 ON T1.CountryId = T2.Country WHERE T1.CountryId IN (SELECT Country FROM car_makers GROUP BY Country HAVING COUNT(*) > 3) OR T1.CountryId IN (SELECT T3.Country FROM car_makers AS T3 JOIN model_list AS T4 ON T3.Id = T4.Maker WHERE T4.Model = 'tesla')"}
+{"qid": 178, "db_id": "car_1", "candidate_sql": "SELECT T1.CountryId, T1.CountryName FROM countries AS T1 LEFT JOIN car_makers AS T2 ON T1.CountryId = T2.Country LEFT JOIN model_list AS T3 ON T2.Id = T3.Maker WHERE T3.Model = 'tesla' OR T1.CountryId IN (SELECT Country FROM car_makers GROUP BY Country HAVING COUNT(*) > 3)"}
+{"qid": 179, "db_id": "flight_2", "candidate_sql": "SELECT Country FROM airlines WHERE Airline = 'JetBlue'"}
+{"qid": 180, "db_id": "flight_2", "candidate_sql": "SELECT Country FROM airlines WHERE Airline = \"Jetblue\";"}
+{"qid": 181, "db_id": "flight_2", "candidate_sql": "SELECT Abbreviation FROM airlines WHERE Airline = 'JetBlue'"}
+{"qid": 182, "db_id": "flight_2", "candidate_sql": "SELECT Abbreviation FROM airlines WHERE Airline = 'JetBlue'"}
+{"qid": 183, "db_id": "flight_2", "candidate_sql": "SELECT Airline, Abbreviation FROM airlines WHERE Country = 'USA'"}
+{"qid": 184, "db_id": "flight_2", "candidate_sql": "SELECT Airline, Abbreviation FROM airlines WHERE Country = 'USA'"}
+{"qid": 185, "db_id": "flight_2", "candidate_sql": "SELECT AirportCode, AirportName FROM airports WHERE City = 'Jackson'"}
+{"qid": 186, "db_id": "flight_2", "candidate_sql": "SELECT AirportCode, AirportName FROM airports WHERE City = 'Syracuse'"}
+{"qid": 187, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM airlines"}
+{"qid": 188, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM airlines"}
+{"qid": 189, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM airports"}
+{"qid": 190, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM airports"}
+{"qid": 191, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights"}
+{"qid": 192, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights"}
+{"qid": 193, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM airlines WHERE Abbreviation = 'UAL'"}
+{"qid": 194, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM airlines WHERE Abbreviation = 'UAL'"}
+{"qid": 195, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM airlines WHERE Country = 'America'"}
+{"qid": 196, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM airlines WHERE Country = 'America'"}
+{"qid": 197, "db_id": "flight_2", "candidate_sql": "SELECT City, Country FROM airports WHERE AirportName = 'Alton'"}
+{"qid": 198, "db_id": "flight_2", "candidate_sql": "SELECT City, Country FROM airports WHERE AirportName = 'Alton'"}
+{"qid": 199, "db_id": "flight_2", "candidate_sql": "SELECT AirportName FROM airports WHERE AirportCode = 'AKO'"}
+{"qid": 200, "db_id": "flight_2", "candidate_sql": "SELECT AirportName FROM airports WHERE AirportCode = 'AKO'"}
+{"qid": 201, "db_id": "flight_2", "candidate_sql": "SELECT AirportName FROM airports WHERE City = 'Jackson'"}
+{"qid": 202, "db_id": "flight_2", "candidate_sql": "SELECT AirportName FROM airports WHERE City = 'Jackson'"}
+{"qid": 203, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE SourceAirport = 'APG'"}
+{"qid": 204, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE SourceAirport = 'APG'"}
+{"qid": 205, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE DestAirport = 'ATO'"}
+{"qid": 206, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE DestAirport = 'ATO'"}
+{"qid": 207, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airports AS T2 ON T1.SourceAirport = T2.AirportCode WHERE T2.City = 'Jackson'"}
+{"qid": 208, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airports AS T2 ON T1.SourceAirport = T2.AirportCode WHERE T2.City = 'Jackson'"}
+{"qid": 209, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airports AS T2 ON T1.DestAirport = T2.AirportCode WHERE T2.City = \"Jackson\""}
+{"qid": 210, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE DestAirport IN (SELECT AirportCode FROM airports WHERE City = 'Jackson')"}
+{"qid": 211, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airports AS T2 ON T1.SourceAirport = T2.AirportCode JOIN airports AS T3 ON T1.DestAirport = T3.AirportCode WHERE T2.City = 'Syracuse' AND T3.City = 'Ashley'"}
+{"qid": 212, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airports AS T2 ON T1.SourceAirport = T2.AirportCode JOIN airports AS T3 ON T1.DestAirport = T3.AirportCode WHERE T2.City = 'Syracuse' AND T3.City = 'Ashley'"}
+{"qid": 213, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = 'JetBlue'"}
+{"qid": 214, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = 'JetBlue'"}
+{"qid": 215, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = 'JetBlue' AND T1.DestAirport = 'ASY'"}
+{"qid": 216, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = 'JetBlue' AND T1.DestAirport = 'ASY'"}
+{"qid": 217, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = 'JetBlue' AND T1.SourceAirport = 'AHD'"}
+{"qid": 218, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = 'JetBlue' AND T1.SourceAirport = 'AHD'"}
+{"qid": 219, "db_id": "flight_2", "candidate_sql": "SELECT COUNT(*) FROM flights f JOIN airlines a ON f.Airline = a.uid JOIN airports dest ON f.DestAirport = dest.AirportCode WHERE a.Airline = 'JetBlue' AND dest.City = 'Aberdeen';"}
+{"qid": 220, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid JOIN airports AS T3 ON T1.DestAirport = T3.AirportCode WHERE T2.Airline = 'JetBlue' AND T3.City = 'Aberdeen'"}
+{"qid": 221, "db_id": "flight_2", "candidate_sql": "SELECT T1.City FROM airports AS T1 JOIN flights AS T2 ON T1.AirportCode = T2.DestAirport GROUP BY T1.City ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 222, "db_id": "flight_2", "candidate_sql": "SELECT T1.City FROM airports AS T1 JOIN flights AS T2 ON T1.AirportCode = T2.DestAirport GROUP BY T1.City ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 223, "db_id": "flight_2", "candidate_sql": "SELECT T1.City FROM airports AS T1 JOIN flights AS T2 ON T1.AirportCode = T2.SourceAirport GROUP BY T1.City ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 224, "db_id": "flight_2", "candidate_sql": "SELECT T1.City FROM airports AS T1 JOIN flights AS T2 ON T1.AirportCode = T2.SourceAirport GROUP BY T1.City ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 225, "db_id": "flight_2", "candidate_sql": "SELECT T1.AirportCode FROM airports AS T1 JOIN flights AS T2 ON T1.AirportCode = T2.SourceAirport GROUP BY T1.AirportCode ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 226, "db_id": "flight_2", "candidate_sql": "SELECT AirportCode FROM airports ORDER BY (SELECT COUNT(*) FROM flights WHERE SourceAirport = airports.AirportCode) DESC, (SELECT COUNT(*) FROM flights WHERE DestAirport = airports.AirportCode) DESC LIMIT 1"}
+{"qid": 227, "db_id": "flight_2", "candidate_sql": "SELECT AirportCode FROM airports ORDER BY (SELECT COUNT(*) FROM flights WHERE SourceAirport = airports.AirportCode OR DestAirport = airports.AirportCode) ASC LIMIT 1"}
+{"qid": 228, "db_id": "flight_2", "candidate_sql": "SELECT DestAirport FROM flights GROUP BY DestAirport ORDER BY count(*) ASC LIMIT 1"}
+{"qid": 229, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM airlines JOIN flights ON airlines.uid = flights.Airline GROUP BY airlines.Airline ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 230, "db_id": "flight_2", "candidate_sql": "SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline GROUP BY T1.Airline ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 231, "db_id": "flight_2", "candidate_sql": "SELECT T1.Abbreviation, T1.Country FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline GROUP BY T1.uid ORDER BY COUNT(*) ASC LIMIT 1"}
+{"qid": 232, "db_id": "flight_2", "candidate_sql": "SELECT T1.Abbreviation, T1.Country FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline GROUP BY T1.uid ORDER BY count(*) ASC LIMIT 1"}
+{"qid": 233, "db_id": "flight_2", "candidate_sql": "SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'AHD'"}
+{"qid": 234, "db_id": "flight_2", "candidate_sql": "SELECT DISTINCT t1.Airline FROM airlines AS t1 JOIN flights AS t2 ON t1.uid = t2.Airline WHERE t2.SourceAirport = 'AHD'"}
+{"qid": 235, "db_id": "flight_2", "candidate_sql": "SELECT DISTINCT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.DestAirport = 'AHD'"}
+{"qid": 236, "db_id": "flight_2", "candidate_sql": "SELECT DISTINCT t1.Airline FROM airlines AS t1 JOIN flights AS t2 ON t1.uid = t2.Airline WHERE t2.DestAirport = 'AHD'"}
+{"qid": 237, "db_id": "flight_2", "candidate_sql": "SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'APG' INTERSECT SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'CVO'"}
+{"qid": 238, "db_id": "flight_2", "candidate_sql": "SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'APG' INTERSECT SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'CVO'"}
+{"qid": 239, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM airlines WHERE uid IN (SELECT Airline FROM flights WHERE SourceAirport = 'CVO') AND uid NOT IN (SELECT Airline FROM flights WHERE SourceAirport = 'APG')"}
+{"qid": 240, "db_id": "flight_2", "candidate_sql": "SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'CVO' EXCEPT SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline WHERE T2.SourceAirport = 'APG'"}
+{"qid": 241, "db_id": "flight_2", "candidate_sql": "SELECT T1.Airline FROM airlines AS T1 JOIN flights AS T2 ON T1.uid = T2.Airline GROUP BY T1.Airline HAVING COUNT(*) >= 10"}
+{"qid": 242, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM airlines WHERE uid IN (SELECT Airline FROM flights GROUP BY Airline HAVING count(*) >= 10)"}
+{"qid": 243, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM flights GROUP BY Airline HAVING COUNT(*) < 200"}
+{"qid": 244, "db_id": "flight_2", "candidate_sql": "SELECT Airline FROM airlines WHERE uid IN (SELECT Airline FROM flights GROUP BY Airline HAVING count(*) < 200)"}
+{"qid": 245, "db_id": "flight_2", "candidate_sql": "SELECT T1.FlightNo FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = \"JetBlue\""}
+{"qid": 246, "db_id": "flight_2", "candidate_sql": "SELECT T1.FlightNo FROM flights AS T1 JOIN airlines AS T2 ON T1.Airline = T2.uid WHERE T2.Airline = \"JetBlue\""}
+{"qid": 247, "db_id": "flight_2", "candidate_sql": "SELECT FlightNo FROM flights WHERE SourceAirport = \"APG\""}
+{"qid": 248, "db_id": "flight_2", "candidate_sql": "SELECT FlightNo FROM flights WHERE SourceAirport = 'APG'"}
+{"qid": 249, "db_id": "flight_2", "candidate_sql": "SELECT FlightNo FROM flights WHERE DestAirport = \"APG\""}
+{"qid": 250, "db_id": "flight_2", "candidate_sql": "SELECT FlightNo FROM flights WHERE DestAirport = 'APG'"}
+{"qid": 251, "db_id": "flight_2", "candidate_sql": "SELECT T1.FlightNo FROM flights AS T1 JOIN airports AS T2 ON T1.SourceAirport = T2.AirportCode WHERE T2.City = 'Jackson'"}
+{"qid": 252, "db_id": "flight_2", "candidate_sql": "SELECT T1.FlightNo FROM flights AS T1 JOIN airports AS T2 ON T1.SourceAirport = T2.AirportCode WHERE T2.City = 'Jackson'"}
+{"qid": 253, "db_id": "flight_2", "candidate_sql": "SELECT FlightNo FROM flights WHERE DestAirport = (SELECT AirportCode FROM airports WHERE City = 'Jackson')"}
+{"qid": 254, "db_id": "flight_2", "candidate_sql": "SELECT FlightNo FROM flights WHERE DestAirport IN (SELECT AirportCode FROM airports WHERE City = 'Jackson')"}
+{"qid": 255, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE DestAirport IN (SELECT AirportCode FROM airports WHERE City = 'Syracuse' OR City = 'Jackson')"}
+{"qid": 256, "db_id": "flight_2", "candidate_sql": "SELECT count(*) FROM flights WHERE DestAirport IN (SELECT AirportCode FROM airports WHERE City = 'Syracuse' OR City = 'Jackson')"}
+{"qid": 257, "db_id": "flight_2", "candidate_sql": "SELECT AirportName FROM airports WHERE AirportCode NOT IN (SELECT SourceAirport FROM flights) AND AirportCode NOT IN (SELECT DestAirport FROM flights)"}
+{"qid": 258, "db_id": "flight_2", "candidate_sql": "SELECT AirportCode FROM airports WHERE AirportCode NOT IN (SELECT SourceAirport FROM flights) AND AirportCode NOT IN (SELECT DestAirport FROM flights)"}
+{"qid": 259, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT count(*) FROM Documents"}
+{"qid": 260, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT count(*) FROM Documents"}
+{"qid": 261, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Document_ID, Document_Name, Document_Description FROM Documents"}
+{"qid": 262, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Document_ID, Document_Name, Document_Description FROM Documents"}
+{"qid": 263, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Document_Name, Template_ID FROM Documents WHERE Document_Description LIKE '%w%'"}
+{"qid": 264, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Document_Name, Document_ID, Template_ID FROM Documents WHERE Document_Description LIKE \"%w%\""}
+{"qid": 265, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Documents.Document_Name, Documents.Document_ID, Templates.Template_ID, Ref_Template_Types.Template_Type_Description FROM Documents JOIN Templates ON Documents.Template_ID = Templates.Template_ID JOIN Ref_Template_Types ON Templates.Template_Type_Code = Ref_Template_Types.Template_Type_Code WHERE Documents.Document_Name = 'Robbin CV';"}
+{"qid": 266, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Document_Description, T1.Document_ID, T1.Template_ID FROM Documents AS T1 WHERE T1.Document_Name = 'Robbin CV'"}
+{"qid": 267, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT COUNT(DISTINCT Template_ID) FROM Documents"}
+{"qid": 268, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT COUNT(DISTINCT Template_ID) FROM Documents"}
+{"qid": 269, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT count(*) FROM Documents AS d JOIN Templates AS t ON d.Template_ID = t.Template_ID JOIN Ref_Template_Types AS r ON t.Template_Type_Code = r.Template_Type_Code WHERE r.Template_Type_Description = 'PPT'"}
+{"qid": 270, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT count(*) FROM Documents AS T1 JOIN Templates AS T2 ON T1.Template_ID = T2.Template_ID WHERE T2.Template_Type_Code = 'PPT'"}
+{"qid": 271, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_ID, COUNT(*) FROM Documents GROUP BY Template_ID"}
+{"qid": 272, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_ID, COUNT(*) FROM Documents GROUP BY Template_ID"}
+{"qid": 273, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT t1.Date_Effective_From, t1.Date_Effective_To FROM Templates AS t1 JOIN Documents AS t2 ON t1.Template_ID = t2.Template_ID GROUP BY t1.Template_ID ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 274, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT t1.Date_Effective_From, t1.Date_Effective_To FROM Templates AS t1 JOIN Documents AS t2 ON t1.Template_ID = t2.Template_ID GROUP BY t1.Template_ID ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 275, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_ID FROM Documents GROUP BY Template_ID HAVING COUNT(*) > 1"}
+{"qid": 276, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_ID FROM Documents GROUP BY Template_ID HAVING COUNT(*) > 1"}
+{"qid": 277, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_ID FROM Templates EXCEPT SELECT Template_ID FROM Documents"}
+{"qid": 278, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_ID FROM Templates EXCEPT SELECT Template_ID FROM Documents"}
+{"qid": 279, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT count(*) FROM Templates"}
+{"qid": 280, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT count(*) FROM Templates"}
+{"qid": 281, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To, Template_Type_Code FROM Templates"}
+{"qid": 282, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To, Template_Type_Code FROM Templates"}
+{"qid": 283, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates"}
+{"qid": 284, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates"}
+{"qid": 285, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates WHERE Template_Type_Code IN ('PP', 'PPT')"}
+{"qid": 286, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates WHERE Template_Type_Code IN ('PP', 'PPT')"}
+{"qid": 287, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 WHERE T1.Template_Type_Code = 'CV'"}
+{"qid": 288, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Ref_Template_Types AS T2 ON T1.Template_Type_Code = T2.Template_Type_Code WHERE T2.Template_Type_Description = 'CV'"}
+{"qid": 289, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To, Template_Type_Code FROM Templates WHERE Version_Number > 5"}
+{"qid": 290, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To, Template_Type_Code FROM Templates WHERE Version_Number > 5"}
+{"qid": 291, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To, COUNT(*) FROM Templates GROUP BY Date_Effective_From, Date_Effective_To"}
+{"qid": 292, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To, count(*) FROM Templates GROUP BY Date_Effective_From, Date_Effective_To"}
+{"qid": 293, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates GROUP BY Date_Effective_From, Date_Effective_To ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 294, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates GROUP BY Date_Effective_From, Date_Effective_To ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 295, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates GROUP BY Date_Effective_From, Date_Effective_To HAVING COUNT(*) < 3"}
+{"qid": 296, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates GROUP BY Date_Effective_From, Date_Effective_To HAVING count(*) < 3"}
+{"qid": 297, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Version_Number, Date_Effective_From, Date_Effective_To FROM Templates ORDER BY Version_Number ASC LIMIT 1"}
+{"qid": 298, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT MIN(Version_Number), Date_Effective_From, Date_Effective_To FROM Templates"}
+{"qid": 299, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID WHERE T2.Document_Name = \"Data base\""}
+{"qid": 300, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID WHERE T2.Document_Name = 'Data base'"}
+{"qid": 301, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Document_Name, T1.Document_ID, T1.Template_ID FROM Documents AS T1 JOIN Templates AS T2 ON T1.Template_ID = T2.Template_ID WHERE T2.Template_Type_Code = 'BK'"}
+{"qid": 302, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Document_Name FROM Documents AS T1 JOIN Templates AS T2 ON T1.Template_ID = T2.Template_ID WHERE T2.Template_Type_Code = 'BK'"}
+{"qid": 303, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To, COUNT(T2.Document_ID) FROM Templates AS T1 JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID GROUP BY T1.Date_Effective_From, T1.Date_Effective_To"}
+{"qid": 304, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To, COUNT(T2.Document_ID) FROM Templates AS T1 JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID GROUP BY T1.Date_Effective_From, T1.Date_Effective_To"}
+{"qid": 305, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT t1.Date_Effective_From, t1.Date_Effective_To FROM Templates AS t1 JOIN Documents AS t2 ON t1.Template_ID = t2.Template_ID GROUP BY t1.Date_Effective_From, t1.Date_Effective_To ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 306, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID GROUP BY T1.Date_Effective_From, T1.Date_Effective_To ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 307, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 LEFT JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID WHERE T2.Document_ID IS NULL"}
+{"qid": 308, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Date_Effective_From, Date_Effective_To FROM Templates EXCEPT SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Documents AS T2 ON T1.Template_ID = T2.Template_ID"}
+{"qid": 309, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_Type_Code, Template_Type_Description FROM Ref_Template_Types"}
+{"qid": 310, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_Type_Code, Template_Type_Description FROM Ref_Template_Types"}
+{"qid": 311, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_Type_Description FROM Ref_Template_Types WHERE Template_Type_Code = 'AD'"}
+{"qid": 312, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_Type_Description FROM Ref_Template_Types WHERE Template_Type_Code = 'AD'"}
+{"qid": 313, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_Type_Code FROM Ref_Template_Types WHERE Template_Type_Description = 'Book'"}
+{"qid": 314, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT Template_Type_Code FROM Ref_Template_Types WHERE Template_Type_Description = 'Book'"}
+{"qid": 315, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT DISTINCT T2.Template_Type_Description FROM Templates AS T1 JOIN Ref_Template_Types AS T2 ON T1.Template_Type_Code = T2.Template_Type_Code WHERE T1.Template_ID IN (SELECT Template_ID FROM Documents)"}
+{"qid": 316, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT DISTINCT T2.Template_Type_Description FROM Templates AS T1 JOIN Ref_Template_Types AS T2 ON T1.Template_Type_Code = T2.Template_Type_Code JOIN Documents AS T3 ON T1.Template_ID = T3.Template_ID"}
+{"qid": 317, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Ref_Template_Types AS T2 ON T1.Template_Type_Code = T2.Template_Type_Code WHERE T2.Template_Type_Description = \"Presentation\""}
+{"qid": 318, "db_id": "cre_Doc_Template_Mgt", "candidate_sql": "SELECT T1.Date_Effective_From, T1.Date_Effective_To FROM Templates AS T1 JOIN Ref_Template_Types AS T2 ON T1.Template_Type_Code = T2.Template_Type_Code WHERE T2.Template_Type_Description = 'Presentation'"}
+{"qid": 319, "db_id": "wta_1", "candidate_sql": "SELECT T1.winner_name, T1.loser_name FROM matches AS T1"}
+{"qid": 320, "db_id": "wta_1", "candidate_sql": "SELECT T1.winner_name, T1.loser_name FROM matches AS T1"}
+{"qid": 321, "db_id": "wta_1", "candidate_sql": "SELECT winner_age, loser_age FROM matches"}
+{"qid": 322, "db_id": "wta_1", "candidate_sql": "SELECT winner_age, loser_age FROM matches"}
+{"qid": 323, "db_id": "wta_1", "candidate_sql": "SELECT first_name, birth_date FROM players WHERE country_code = 'USA'"}
+{"qid": 324, "db_id": "wta_1", "candidate_sql": "SELECT first_name, birth_date FROM players WHERE country_code = 'USA'"}
+{"qid": 325, "db_id": "wta_1", "candidate_sql": "SELECT avg(loser_age) ,  avg(winner_age) FROM matches"}
+{"qid": 326, "db_id": "wta_1", "candidate_sql": "SELECT avg(loser_age) ,  avg(winner_age) FROM matches"}
+{"qid": 327, "db_id": "wta_1", "candidate_sql": "SELECT avg(winner_rank) FROM matches"}
+{"qid": 328, "db_id": "wta_1", "candidate_sql": "WITH all_ranks AS (     SELECT winner_rank AS rank FROM matches     UNION ALL     SELECT loser_rank AS rank FROM matches ) SELECT AVG(rank) FROM all_ranks"}
+{"qid": 329, "db_id": "wta_1", "candidate_sql": "SELECT max(winner_rank) FROM matches"}
+{"qid": 330, "db_id": "wta_1", "candidate_sql": "SELECT MIN(rank) FROM (SELECT winner_rank AS rank FROM matches UNION ALL SELECT loser_rank AS rank FROM matches)"}
+{"qid": 331, "db_id": "wta_1", "candidate_sql": "SELECT COUNT(DISTINCT country_code) FROM players"}
+{"qid": 332, "db_id": "wta_1", "candidate_sql": "SELECT COUNT(DISTINCT country_code) FROM players"}
+{"qid": 333, "db_id": "wta_1", "candidate_sql": "SELECT COUNT(DISTINCT loser_name) FROM matches"}
+{"qid": 334, "db_id": "wta_1", "candidate_sql": "SELECT count(DISTINCT loser_name) FROM matches"}
+{"qid": 335, "db_id": "wta_1", "candidate_sql": "SELECT tourney_name FROM matches GROUP BY tourney_name HAVING count(*) > 10"}
+{"qid": 336, "db_id": "wta_1", "candidate_sql": "SELECT tourney_name FROM matches GROUP BY tourney_name HAVING COUNT(*) > 10"}
+{"qid": 337, "db_id": "wta_1", "candidate_sql": "WITH match_players AS (     SELECT winner_id AS player_id, year FROM matches     UNION     SELECT loser_id AS player_id, year FROM matches ) SELECT DISTINCT p.first_name, p.last_name FROM players p JOIN match_players mp ON p.player_id = mp.player_id WHERE mp.year IN (2013, 2016) GROUP BY p.player_id HAVING COUNT(DISTINCT mp.year) = 2"}
+{"qid": 338, "db_id": "wta_1", "candidate_sql": "WITH players_2013 AS (     SELECT winner_id AS player_id FROM matches WHERE year = 2013     UNION     SELECT loser_id AS player_id FROM matches WHERE year = 2013 ), players_2016 AS (     SELECT winner_id AS player_id FROM matches WHERE year = 2016     UNION     SELECT loser_id AS player_id FROM matches WHERE year = 2016 ) SELECT p.first_name, p.last_name FROM players p JOIN players_2013 p13 ON p.player_id = p13.player_id JOIN players_2016 p16 ON p.player_id = p16.player_id"}
+{"qid": 339, "db_id": "wta_1", "candidate_sql": "SELECT DISTINCT T1.winner_name FROM matches AS T1 WHERE T1.year IN (2013, 2016) UNION SELECT DISTINCT T1.loser_name FROM matches AS T1 WHERE T1.year IN (2013, 2016)"}
+{"qid": 340, "db_id": "wta_1", "candidate_sql": "SELECT DISTINCT T1.winner_name FROM matches AS T1 WHERE T1.year IN (2013, 2016) UNION SELECT DISTINCT T1.loser_name FROM matches AS T1 WHERE T1.year IN (2013, 2016)"}
+{"qid": 341, "db_id": "wta_1", "candidate_sql": "SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'WTA Championships' INTERSECT SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'Australian Open'"}
+{"qid": 342, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.country_code FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'WTA Championships' INTERSECT SELECT T1.first_name, T1.country_code FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'Australian Open'"}
+{"qid": 343, "db_id": "wta_1", "candidate_sql": "SELECT first_name, country_code FROM players ORDER BY birth_date ASC LIMIT 1"}
+{"qid": 344, "db_id": "wta_1", "candidate_sql": "SELECT first_name, country_code FROM players ORDER BY birth_date ASC LIMIT 1"}
+{"qid": 345, "db_id": "wta_1", "candidate_sql": "SELECT first_name, last_name FROM players ORDER BY birth_date ASC"}
+{"qid": 346, "db_id": "wta_1", "candidate_sql": "SELECT first_name || ' ' || last_name AS full_name FROM players ORDER BY birth_date ASC"}
+{"qid": 347, "db_id": "wta_1", "candidate_sql": "SELECT first_name, last_name FROM players WHERE hand = 'L' ORDER BY birth_date ASC"}
+{"qid": 348, "db_id": "wta_1", "candidate_sql": "SELECT first_name ,  last_name FROM players WHERE hand  =  'L' ORDER BY birth_date DESC"}
+{"qid": 349, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.country_code FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_id GROUP BY T1.player_id ORDER BY SUM(T2.tours) DESC LIMIT 1"}
+{"qid": 350, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.country_code FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_id GROUP BY T1.player_id ORDER BY SUM(T2.tours) DESC LIMIT 1"}
+{"qid": 351, "db_id": "wta_1", "candidate_sql": "SELECT year FROM matches GROUP BY year ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 352, "db_id": "wta_1", "candidate_sql": "SELECT year FROM matches GROUP BY year ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 353, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.winner_rank_points FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id GROUP BY T2.winner_id ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 354, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.ranking_points FROM players AS T1 JOIN matches AS T3 ON T1.player_id = T3.winner_id JOIN rankings AS T2 ON T1.player_id = T2.player_id GROUP BY T1.player_id ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 355, "db_id": "wta_1", "candidate_sql": "SELECT T1.winner_name FROM matches AS T1 WHERE T1.tourney_name = 'Australian Open' AND T1.winner_rank_points = (SELECT MAX(winner_rank_points) FROM matches WHERE tourney_name = 'Australian Open') UNION SELECT T1.loser_name FROM matches AS T1 WHERE T1.tourney_name = 'Australian Open' AND T1.winner_rank_points = (SELECT MAX(winner_rank_points) FROM matches WHERE tourney_name = 'Australian Open')"}
+{"qid": 356, "db_id": "wta_1", "candidate_sql": "SELECT winner_name, loser_name FROM matches WHERE tourney_name = 'Australian Open' ORDER BY winner_rank_points DESC"}
+{"qid": 357, "db_id": "wta_1", "candidate_sql": "SELECT t1.winner_name, t1.loser_name FROM matches AS t1 ORDER BY t1.minutes DESC LIMIT 1"}
+{"qid": 358, "db_id": "wta_1", "candidate_sql": "SELECT T1.winner_name, T1.loser_name FROM matches AS T1 ORDER BY T1.minutes DESC LIMIT 1"}
+{"qid": 359, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, AVG(T2.ranking) FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_id GROUP BY T1.player_id"}
+{"qid": 360, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name ,  avg(T2.ranking) FROM players AS T1 JOIN rankings AS T2 ON T1.player_id  =  T2.player_id GROUP BY T1.player_id"}
+{"qid": 361, "db_id": "wta_1", "candidate_sql": "SELECT sum(T1.ranking_points) ,  T2.first_name ,  T2.last_name FROM rankings AS T1 JOIN players AS T2 ON T1.player_id  =  T2.player_id GROUP BY T1.player_id"}
+{"qid": 362, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.last_name, SUM(T2.ranking_points) FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_id GROUP BY T1.player_id"}
+{"qid": 363, "db_id": "wta_1", "candidate_sql": "SELECT country_code, COUNT(*) FROM players GROUP BY country_code"}
+{"qid": 364, "db_id": "wta_1", "candidate_sql": "SELECT country_code, COUNT(*) FROM players GROUP BY country_code"}
+{"qid": 365, "db_id": "wta_1", "candidate_sql": "SELECT country_code FROM players GROUP BY country_code ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 366, "db_id": "wta_1", "candidate_sql": "SELECT country_code FROM players GROUP BY country_code ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 367, "db_id": "wta_1", "candidate_sql": "SELECT country_code FROM players GROUP BY country_code HAVING count(*) > 50"}
+{"qid": 368, "db_id": "wta_1", "candidate_sql": "SELECT country_code FROM players GROUP BY country_code HAVING COUNT(*) > 50"}
+{"qid": 369, "db_id": "wta_1", "candidate_sql": "SELECT sum(tours), ranking_date FROM rankings GROUP BY ranking_date"}
+{"qid": 370, "db_id": "wta_1", "candidate_sql": "SELECT sum(tours) ,  ranking_date FROM rankings GROUP BY ranking_date"}
+{"qid": 371, "db_id": "wta_1", "candidate_sql": "SELECT year, COUNT(*) FROM matches GROUP BY year"}
+{"qid": 372, "db_id": "wta_1", "candidate_sql": "SELECT year, COUNT(*) FROM matches GROUP BY year"}
+{"qid": 373, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.winner_rank FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id ORDER BY T2.winner_age ASC LIMIT 3"}
+{"qid": 374, "db_id": "wta_1", "candidate_sql": "SELECT t1.first_name, t1.last_name, t2.winner_rank FROM players AS t1 JOIN matches AS t2 ON t1.player_id = t2.winner_id ORDER BY t2.winner_age ASC LIMIT 3"}
+{"qid": 375, "db_id": "wta_1", "candidate_sql": "SELECT COUNT(DISTINCT T1.winner_id) FROM matches AS T1 JOIN players AS T2 ON T1.winner_id = T2.player_id WHERE T1.tourney_name = 'WTA Championships' AND T2.hand = 'L';"}
+{"qid": 376, "db_id": "wta_1", "candidate_sql": "SELECT count(*) FROM matches WHERE winner_hand = 'L' AND tourney_name = 'WTA Championships'"}
+{"qid": 377, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.birth_date FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id ORDER BY T2.winner_rank_points DESC LIMIT 1"}
+{"qid": 378, "db_id": "wta_1", "candidate_sql": "SELECT T1.first_name, T1.last_name, T1.birth_date FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id GROUP BY T1.player_id ORDER BY SUM(T2.winner_rank_points) DESC LIMIT 1"}
+{"qid": 379, "db_id": "wta_1", "candidate_sql": "SELECT hand, COUNT(*) FROM players GROUP BY hand"}
+{"qid": 380, "db_id": "wta_1", "candidate_sql": "SELECT hand, count(*) FROM players GROUP BY hand"}
+{"qid": 381, "db_id": "student_transcripts_tracking", "candidate_sql": "SELECT line_1, line_2, line_3 FROM Addresses"}
+{"qid": 382, "db_id": "student_transcripts_tracking", "candidate_sql": "SELECT line_1, line_2, line_3 FROM Addresses"}
+{"qid": 383, "db_id": "new_orchestra", "candidate_sql": "SELECT count(*) FROM show WHERE If_first_show = 1"}
+{"qid": 384, "db_id": "new_orchestra", "candidate_sql": "SELECT count(*) FROM show WHERE If_first_show = 1"}
+{"qid": 385, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor ORDER BY birthday DESC"}
+{"qid": 386, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor ORDER BY birthday"}
+{"qid": 387, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor WHERE Nationality = 'American'"}
+{"qid": 388, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor WHERE Nationality = 'American'"}
+{"qid": 389, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded ASC"}
+{"qid": 390, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded ASC"}
+{"qid": 391, "db_id": "new_orchestra", "candidate_sql": "SELECT AVG(Attendance) FROM show WHERE If_first_show = 0"}
+{"qid": 392, "db_id": "new_orchestra", "candidate_sql": "SELECT AVG(Attendance) FROM show WHERE If_first_show = 0"}
+{"qid": 393, "db_id": "new_orchestra", "candidate_sql": "SELECT max(Share) ,  min(Share) FROM performance WHERE Type  !=  'Live final'"}
+{"qid": 394, "db_id": "new_orchestra", "candidate_sql": "SELECT max(Share) ,  min(Share) FROM performance WHERE Type != \"Live final\""}
+{"qid": 395, "db_id": "new_orchestra", "candidate_sql": "SELECT COUNT(DISTINCT Nationality) FROM conductor"}
+{"qid": 396, "db_id": "new_orchestra", "candidate_sql": "SELECT count(DISTINCT Nationality) FROM conductor"}
+{"qid": 397, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor ORDER BY birthday DESC"}
+{"qid": 398, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor ORDER BY birthday ASC"}
+{"qid": 399, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor ORDER BY Year_of_Work ASC LIMIT 1"}
+{"qid": 400, "db_id": "new_orchestra", "candidate_sql": "SELECT Name FROM conductor ORDER BY Year_of_Work ASC LIMIT 1"}
+{"qid": 401, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name ,  T2.Orchestra FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID  =  T2.Conductor_ID"}
+{"qid": 402, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name ,  T2.Orchestra FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID  =  T2.Conductor_ID"}
+{"qid": 403, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID = T2.Conductor_ID GROUP BY T1.Conductor_ID HAVING COUNT(*) > 1"}
+{"qid": 404, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID = T2.Conductor_ID GROUP BY T1.Conductor_ID HAVING COUNT(*) > 1"}
+{"qid": 405, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID = T2.Conductor_ID GROUP BY T1.Conductor_ID ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 406, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID = T2.Conductor_ID GROUP BY T1.Conductor_ID ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 407, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID = T2.Conductor_ID WHERE T2.Year_of_Founded = (SELECT MIN(Year_of_Founded) FROM orchestra)"}
+{"qid": 408, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Name FROM conductor AS T1 JOIN orchestra AS T2 ON T1.Conductor_ID = T2.Conductor_ID WHERE T2.Year_of_Founded = (SELECT MAX(Year_of_Founded) FROM orchestra)"}
+{"qid": 409, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company, COUNT(*) FROM orchestra GROUP BY Record_Company"}
+{"qid": 410, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company, COUNT(*) FROM orchestra GROUP BY Record_Company"}
+{"qid": 411, "db_id": "new_orchestra", "candidate_sql": "SELECT Major_Record_Format FROM orchestra ORDER BY Year_of_Founded DESC"}
+{"qid": 412, "db_id": "new_orchestra", "candidate_sql": "SELECT Major_Record_Format, Year_of_Founded FROM orchestra ORDER BY Year_of_Founded"}
+{"qid": 413, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded ASC LIMIT 1"}
+{"qid": 414, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded DESC LIMIT 1"}
+{"qid": 415, "db_id": "new_orchestra", "candidate_sql": "SELECT Orchestra FROM orchestra WHERE Orchestra_ID NOT IN (SELECT Orchestra_ID FROM performance)"}
+{"qid": 416, "db_id": "new_orchestra", "candidate_sql": "SELECT Orchestra FROM orchestra WHERE Orchestra_ID NOT IN (SELECT Orchestra_ID FROM performance)"}
+{"qid": 417, "db_id": "new_orchestra", "candidate_sql": "SELECT DISTINCT Record_Company FROM orchestra WHERE Year_of_Founded <= 2003"}
+{"qid": 418, "db_id": "new_orchestra", "candidate_sql": "SELECT Record_Company FROM orchestra WHERE Year_of_Founded >= 2003"}
+{"qid": 419, "db_id": "new_orchestra", "candidate_sql": "SELECT count(*) FROM show AS T1 JOIN performance AS T2 ON T1.Performance_ID = T2.Performance_ID JOIN orchestra AS T3 ON T2.Orchestra_ID = T3.Orchestra_ID WHERE T3.Orchestra = \"Glebe Park\" AND T1.If_first_show = 1"}
+{"qid": 420, "db_id": "new_orchestra", "candidate_sql": "SELECT count(*) FROM show AS T1 JOIN performance AS T2 ON T1.Performance_ID = T2.Performance_ID JOIN orchestra AS T3 ON T2.Orchestra_ID = T3.Orchestra_ID WHERE T1.If_first_show = 1 AND T3.Orchestra = 'Glebe Park'"}
+{"qid": 421, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Type FROM performance AS T1 JOIN show AS T2 ON T1.Performance_ID = T2.Performance_ID WHERE T2.If_first_show = 0 GROUP BY T1.Type HAVING COUNT(*) > 1"}
+{"qid": 422, "db_id": "new_orchestra", "candidate_sql": "SELECT T1.Type FROM performance AS T1 JOIN show AS T2 ON T1.Performance_ID = T2.Performance_ID WHERE T2.If_first_show = 0 GROUP BY T1.Type HAVING COUNT(*) > 1"}
+{"qid": 423, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.state FROM Owners AS T1 JOIN Professionals AS T2 ON T1.state = T2.state"}
+{"qid": 424, "db_id": "dog_kennels", "candidate_sql": "SELECT state FROM Owners INTERSECT SELECT state FROM Professionals"}
+{"qid": 425, "db_id": "dog_kennels", "candidate_sql": "SELECT avg(age) FROM Dogs WHERE dog_id IN (SELECT dog_id FROM Treatments)"}
+{"qid": 426, "db_id": "dog_kennels", "candidate_sql": "SELECT avg(age) FROM Dogs WHERE dog_id IN (SELECT dog_id FROM Treatments)"}
+{"qid": 427, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.professional_id, T1.last_name, T1.cell_number FROM Professionals AS T1 WHERE T1.state = 'Indiana' OR T1.professional_id IN (SELECT T2.professional_id FROM Treatments AS T2 GROUP BY T2.professional_id HAVING COUNT(*) > 2)"}
+{"qid": 428, "db_id": "dog_kennels", "candidate_sql": "SELECT professional_id, last_name, cell_number FROM Professionals WHERE state = 'Indiana' OR professional_id IN (SELECT professional_id FROM Treatments GROUP BY professional_id HAVING COUNT(*) > 2)"}
+{"qid": 429, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.name FROM Dogs AS T1 LEFT JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T2.cost_of_treatment IS NULL OR T2.cost_of_treatment <= 1000"}
+{"qid": 430, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.name FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T2.cost_of_treatment > 1000"}
+{"qid": 431, "db_id": "dog_kennels", "candidate_sql": "SELECT first_name FROM Professionals UNION SELECT first_name FROM Owners EXCEPT SELECT name FROM Dogs"}
+{"qid": 432, "db_id": "dog_kennels", "candidate_sql": "SELECT first_name FROM Professionals UNION SELECT first_name FROM Owners EXCEPT SELECT name FROM Dogs"}
+{"qid": 433, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.professional_id, T1.first_name, T1.last_name FROM Professionals AS T1 LEFT JOIN Treatments AS T2 ON T1.professional_id = T2.professional_id WHERE T2.treatment_id IS NULL"}
+{"qid": 434, "db_id": "dog_kennels", "candidate_sql": "SELECT professional_id, first_name FROM Professionals WHERE professional_id NOT IN (SELECT professional_id FROM Treatments)"}
+{"qid": 435, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.owner_id ,  T2.first_name ,  T2.last_name FROM Dogs AS T1 JOIN Owners AS T2 ON T1.owner_id  =  T2.owner_id GROUP BY T1.owner_id ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 436, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.owner_id ,  T1.first_name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id  =  T2.owner_id GROUP BY T1.owner_id ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 437, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.professional_id, T1.home_phone FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id = T2.professional_id GROUP BY T1.professional_id HAVING COUNT(*) >= 2"}
+{"qid": 438, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.professional_id, T1.home_phone, T1.cell_number FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id = T2.professional_id GROUP BY T1.professional_id HAVING COUNT(*) >= 2"}
+{"qid": 439, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.breed_name FROM Breeds AS T1 JOIN Dogs AS T2 ON T1.breed_code = T2.breed_code WHERE T2.abandoned_yn = 'Y' GROUP BY T1.breed_name ORDER BY count(*) DESC LIMIT 1"}
+{"qid": 440, "db_id": "dog_kennels", "candidate_sql": "SELECT T2.breed_name FROM Dogs AS T1 JOIN Breeds AS T2 ON T1.breed_code = T2.breed_code WHERE T1.abandoned_yn = 'Y' GROUP BY T1.breed_code ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 441, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.owner_id, T1.last_name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id JOIN Treatments AS T3 ON T2.dog_id = T3.dog_id GROUP BY T1.owner_id ORDER BY SUM(T3.cost_of_treatment) DESC LIMIT 1"}
+{"qid": 442, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.owner_id, T1.last_name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id JOIN Treatments AS T3 ON T2.dog_id = T3.dog_id GROUP BY T1.owner_id ORDER BY SUM(T3.cost_of_treatment) DESC LIMIT 1"}
+{"qid": 443, "db_id": "dog_kennels", "candidate_sql": "WITH TotalCosts AS (     SELECT         t.treatment_type_code,         SUM(t.cost_of_treatment) AS total_cost     FROM Treatments t     GROUP BY t.treatment_type_code ) SELECT     tt.treatment_type_description FROM TotalCosts tc JOIN Treatment_Types tt ON tc.treatment_type_code = tt.treatment_type_code ORDER BY tc.total_cost ASC LIMIT 1"}
+{"qid": 444, "db_id": "dog_kennels", "candidate_sql": "SELECT T2.treatment_type_description FROM Treatments AS T1 JOIN Treatment_Types AS T2 ON T1.treatment_type_code = T2.treatment_type_code GROUP BY T1.treatment_type_code ORDER BY sum(T1.cost_of_treatment) ASC LIMIT 1"}
+{"qid": 445, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.owner_id ,  T1.zip_code FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id  =  T2.owner_id JOIN Treatments AS T3 ON T2.dog_id  =  T3.dog_id GROUP BY T1.owner_id ORDER BY sum(T3.cost_of_treatment) DESC LIMIT 1"}
+{"qid": 446, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.owner_id, T1.zip_code FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id JOIN Treatments AS T3 ON T2.dog_id = T3.dog_id GROUP BY T1.owner_id ORDER BY SUM(T3.cost_of_treatment) DESC LIMIT 1"}
+{"qid": 447, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.professional_id ,  T1.first_name FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id  =  T2.professional_id GROUP BY T1.professional_id HAVING COUNT(DISTINCT T2.treatment_type_code)  >=  2"}
+{"qid": 448, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.professional_id ,  T1.home_phone FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id  =  T2.professional_id GROUP BY T1.professional_id HAVING COUNT(DISTINCT T2.treatment_type_code)  >=  2"}
+{"qid": 449, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id = T2.professional_id WHERE T2.cost_of_treatment < (SELECT avg(cost_of_treatment) FROM Treatments)"}
+{"qid": 450, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T1.last_name FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id = T2.professional_id WHERE T2.cost_of_treatment < (SELECT AVG(cost_of_treatment) FROM Treatments)"}
+{"qid": 451, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.date_of_treatment, T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id = T2.professional_id"}
+{"qid": 452, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.date_of_treatment, T2.first_name, T2.last_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id = T2.professional_id"}
+{"qid": 453, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.cost_of_treatment, T2.treatment_type_description FROM Treatments AS T1 JOIN Treatment_Types AS T2 ON T1.treatment_type_code = T2.treatment_type_code"}
+{"qid": 454, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.cost_of_treatment, T2.treatment_type_description FROM Treatments AS T1 JOIN Treatment_Types AS T2 ON T1.treatment_type_code = T2.treatment_type_code"}
+{"qid": 455, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.size_description FROM Owners AS T1 JOIN Dogs AS T3 ON T1.owner_id = T3.owner_id JOIN Sizes AS T2 ON T3.size_code = T2.size_code"}
+{"qid": 456, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.size_description FROM Owners AS T1 JOIN Dogs AS T3 ON T1.owner_id = T3.owner_id JOIN Sizes AS T2 ON T3.size_code = T2.size_code"}
+{"qid": 457, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id"}
+{"qid": 458, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T1.last_name, T2.name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id"}
+{"qid": 459, "db_id": "dog_kennels", "candidate_sql": "WITH RarestBreed AS (     SELECT breed_code     FROM Dogs     GROUP BY breed_code     ORDER BY COUNT(*) ASC     LIMIT 1 ) SELECT T1.name, T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.breed_code = (SELECT breed_code FROM RarestBreed)"}
+{"qid": 460, "db_id": "dog_kennels", "candidate_sql": "WITH BreedCounts AS (     SELECT          d.breed_code,         COUNT(*) AS breed_count     FROM Dogs d     GROUP BY d.breed_code ), RarestBreed AS (     SELECT          breed_code     FROM BreedCounts     ORDER BY breed_count ASC     LIMIT 1 ) SELECT      d.name,     t.date_of_treatment FROM Dogs d JOIN Treatments t ON d.dog_id = t.dog_id JOIN RarestBreed rb ON d.breed_code = rb.breed_code"}
+{"qid": 461, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T2.name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id WHERE T1.state = 'VA'"}
+{"qid": 462, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name ,  T2.name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id  =  T2.owner_id WHERE T1.state  =  'VA'"}
+{"qid": 463, "db_id": "dog_kennels", "candidate_sql": "SELECT date_of_treatment FROM Treatments"}
+{"qid": 464, "db_id": "dog_kennels", "candidate_sql": "SELECT date_arrived, date_departed FROM Dogs"}
+{"qid": 465, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.last_name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id ORDER BY T2.date_of_birth DESC LIMIT 1"}
+{"qid": 466, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.last_name FROM Owners AS T1 JOIN Dogs AS T2 ON T1.owner_id = T2.owner_id ORDER BY T2.date_of_birth DESC LIMIT 1"}
+{"qid": 467, "db_id": "dog_kennels", "candidate_sql": "SELECT email_address FROM Professionals WHERE state = 'HI' OR state = 'WI'"}
+{"qid": 468, "db_id": "dog_kennels", "candidate_sql": "SELECT email_address FROM Professionals WHERE state = 'HI' OR state = 'WI'"}
+{"qid": 469, "db_id": "dog_kennels", "candidate_sql": "SELECT date_arrived, date_departed FROM Dogs WHERE abandoned_yn = 'Y'"}
+{"qid": 470, "db_id": "dog_kennels", "candidate_sql": "SELECT date_arrived, date_departed FROM Dogs WHERE abandoned_yn = 'Y'"}
+{"qid": 471, "db_id": "dog_kennels", "candidate_sql": "SELECT COUNT(DISTINCT dog_id) FROM Treatments"}
+{"qid": 472, "db_id": "dog_kennels", "candidate_sql": "SELECT count(DISTINCT dog_id) FROM Treatments"}
+{"qid": 473, "db_id": "dog_kennels", "candidate_sql": "SELECT count(DISTINCT professional_id) FROM Treatments"}
+{"qid": 474, "db_id": "dog_kennels", "candidate_sql": "SELECT count(DISTINCT professional_id) FROM Treatments"}
+{"qid": 475, "db_id": "dog_kennels", "candidate_sql": "SELECT first_name ,  last_name FROM Professionals WHERE city LIKE '%West%'"}
+{"qid": 476, "db_id": "dog_kennels", "candidate_sql": "SELECT first_name FROM Professionals WHERE city LIKE '%West%'"}
+{"qid": 477, "db_id": "dog_kennels", "candidate_sql": "SELECT first_name, last_name FROM Owners WHERE state LIKE '%North%'"}
+{"qid": 478, "db_id": "dog_kennels", "candidate_sql": "SELECT first_name FROM Owners WHERE state LIKE '%North%'"}
+{"qid": 479, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Dogs WHERE abandoned_yn = 'Y' AND age < (SELECT avg(age) FROM Dogs)"}
+{"qid": 480, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Dogs WHERE abandoned_yn = 'Y' AND age < (SELECT avg(age) FROM Dogs)"}
+{"qid": 481, "db_id": "dog_kennels", "candidate_sql": "SELECT cost_of_treatment FROM Treatments ORDER BY date_of_treatment DESC LIMIT 1"}
+{"qid": 482, "db_id": "dog_kennels", "candidate_sql": "SELECT cost_of_treatment FROM Treatments ORDER BY date_of_treatment DESC LIMIT 1"}
+{"qid": 483, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Dogs WHERE abandoned_yn = 'Y' AND dog_id NOT IN (SELECT dog_id FROM Treatments)"}
+{"qid": 484, "db_id": "dog_kennels", "candidate_sql": "SELECT COUNT(DISTINCT dog_id) FROM Treatments"}
+{"qid": 485, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Owners WHERE owner_id NOT IN (SELECT owner_id FROM Dogs WHERE abandoned_yn = 'Y')"}
+{"qid": 486, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Owners WHERE owner_id NOT IN (SELECT owner_id FROM Dogs WHERE abandoned_yn = 'Y')"}
+{"qid": 487, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Professionals WHERE professional_id NOT IN (SELECT professional_id FROM Treatments)"}
+{"qid": 488, "db_id": "dog_kennels", "candidate_sql": "SELECT count(*) FROM Professionals WHERE professional_id NOT IN (SELECT professional_id FROM Treatments)"}
+{"qid": 489, "db_id": "dog_kennels", "candidate_sql": "SELECT name, age, weight FROM Dogs WHERE abandoned_yn = '1'"}
+{"qid": 490, "db_id": "dog_kennels", "candidate_sql": "SELECT name, age, weight FROM Dogs WHERE abandoned_yn = '1'"}
+{"qid": 491, "db_id": "dog_kennels", "candidate_sql": "SELECT avg(age) FROM Dogs WHERE abandoned_yn = 'Y'"}
+{"qid": 492, "db_id": "dog_kennels", "candidate_sql": "SELECT avg(age) FROM Dogs WHERE abandoned_yn = 'Y'"}
+{"qid": 493, "db_id": "dog_kennels", "candidate_sql": "SELECT age FROM Dogs ORDER BY date_of_birth ASC LIMIT 1"}
+{"qid": 494, "db_id": "dog_kennels", "candidate_sql": "SELECT age FROM Dogs ORDER BY date_of_birth LIMIT 1"}
+{"qid": 495, "db_id": "dog_kennels", "candidate_sql": "SELECT charge_type, charge_amount FROM Charges"}
+{"qid": 496, "db_id": "dog_kennels", "candidate_sql": "SELECT charge_type, charge_amount FROM Charges"}
+{"qid": 497, "db_id": "dog_kennels", "candidate_sql": "SELECT max(charge_amount) FROM Charges"}
+{"qid": 498, "db_id": "dog_kennels", "candidate_sql": "SELECT charge_amount FROM Charges ORDER BY charge_amount DESC LIMIT 1"}
+{"qid": 499, "db_id": "dog_kennels", "candidate_sql": "SELECT email_address ,  first_name ,  last_name FROM Professionals"}
+{"qid": 500, "db_id": "dog_kennels", "candidate_sql": "SELECT email_address , first_name , last_name FROM Professionals"}
+{"qid": 501, "db_id": "dog_kennels", "candidate_sql": "SELECT DISTINCT b.breed_name, s.size_description FROM Breeds b CROSS JOIN Sizes s"}
+{"qid": 502, "db_id": "dog_kennels", "candidate_sql": "SELECT DISTINCT b.breed_name, s.size_description FROM Dogs d JOIN Breeds b ON d.breed_code = b.breed_code JOIN Sizes s ON d.size_code = s.size_code"}
+{"qid": 503, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T2.treatment_type_description FROM Professionals AS T1 JOIN Treatments AS T3 ON T1.professional_id = T3.professional_id JOIN Treatment_Types AS T2 ON T3.treatment_type_code = T2.treatment_type_code"}
+{"qid": 504, "db_id": "dog_kennels", "candidate_sql": "SELECT T1.first_name, T1.last_name, T3.treatment_type_description FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id = T2.professional_id JOIN Treatment_Types AS T3 ON T2.treatment_type_code = T3.treatment_type_code"}
+{"qid": 505, "db_id": "singer", "candidate_sql": "SELECT COUNT(*) FROM singer"}
+{"qid": 506, "db_id": "singer", "candidate_sql": "SELECT COUNT(*) FROM singer"}
+{"qid": 507, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer ORDER BY Birth_Year ASC"}
+{"qid": 508, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer ORDER BY Birth_Year DESC"}
+{"qid": 509, "db_id": "singer", "candidate_sql": "SELECT Birth_Year, Citizenship FROM singer"}
+{"qid": 510, "db_id": "singer", "candidate_sql": "SELECT Birth_Year, Citizenship FROM singer"}
+{"qid": 511, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer WHERE Citizenship != 'French'"}
+{"qid": 512, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer WHERE Citizenship != 'French'"}
+{"qid": 513, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer WHERE Birth_Year <= 1948"}
+{"qid": 514, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer WHERE Birth_Year <= 1948"}
+{"qid": 515, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer ORDER BY Birth_Year DESC LIMIT 1"}
+{"qid": 516, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer ORDER BY Birth_Year DESC LIMIT 1"}
+{"qid": 517, "db_id": "singer", "candidate_sql": "SELECT Citizenship ,  COUNT(*) FROM singer GROUP BY Citizenship"}
+{"qid": 518, "db_id": "singer", "candidate_sql": "SELECT Citizenship ,  COUNT(*) FROM singer GROUP BY Citizenship"}
+{"qid": 519, "db_id": "singer", "candidate_sql": "SELECT Citizenship FROM singer GROUP BY Citizenship ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 520, "db_id": "singer", "candidate_sql": "SELECT Citizenship FROM singer GROUP BY Citizenship ORDER BY COUNT(*) DESC LIMIT 1"}
+{"qid": 521, "db_id": "singer", "candidate_sql": "SELECT Citizenship ,  MAX(Net_Worth_Millions) FROM singer GROUP BY Citizenship"}
+{"qid": 522, "db_id": "singer", "candidate_sql": "SELECT Citizenship ,  max(Net_Worth_Millions) FROM singer GROUP BY Citizenship"}
+{"qid": 523, "db_id": "singer", "candidate_sql": "SELECT T1.Name FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID = T2.Singer_ID ORDER BY T2.Sales DESC LIMIT 1"}
+{"qid": 524, "db_id": "singer", "candidate_sql": "SELECT T1.Name FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID = T2.Singer_ID ORDER BY T2.Sales DESC LIMIT 1"}
+{"qid": 525, "db_id": "singer", "candidate_sql": "SELECT DISTINCT T1.Name FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID = T2.Singer_ID WHERE T2.Sales > 300000"}
+{"qid": 526, "db_id": "singer", "candidate_sql": "SELECT DISTINCT T1.Name FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID = T2.Singer_ID WHERE T2.Sales > 300000"}
+{"qid": 527, "db_id": "singer", "candidate_sql": "SELECT T1.Name FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID = T2.Singer_ID GROUP BY T1.Singer_ID HAVING COUNT(*) > 1"}
+{"qid": 528, "db_id": "singer", "candidate_sql": "SELECT T1.Name FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID = T2.Singer_ID GROUP BY T1.Singer_ID HAVING COUNT(*) > 1"}
+{"qid": 529, "db_id": "singer", "candidate_sql": "SELECT T1.Name ,  max(T2.Highest_Position) FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID  =  T2.Singer_ID GROUP BY T1.Singer_ID"}
+{"qid": 530, "db_id": "singer", "candidate_sql": "SELECT T1.Name ,  max(T2.Highest_Position) FROM singer AS T1 JOIN song AS T2 ON T1.Singer_ID  =  T2.Singer_ID GROUP BY T1.Name"}
+{"qid": 531, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer WHERE Singer_ID NOT IN (SELECT Singer_ID FROM song)"}
+{"qid": 532, "db_id": "singer", "candidate_sql": "SELECT Name FROM singer WHERE Singer_ID NOT IN (SELECT Singer_ID FROM song)"}
+{"qid": 533, "db_id": "singer", "candidate_sql": "SELECT Citizenship FROM singer WHERE Birth_Year <= 1945"}
+{"qid": 534, "db_id": "singer", "candidate_sql": "SELECT DISTINCT Citizenship FROM singer WHERE Birth_Year <= 1945"}

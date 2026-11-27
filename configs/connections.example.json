@@ -1,0 +1,13 @@
+{
+  "california_schools": "PROVE_DB_CALIFORNIA_SCHOOLS",
+  "card_games": "PROVE_DB_CARD_GAMES",
+  "codebase_community": "PROVE_DB_CODEBASE_COMMUNITY",
+  "debit_card_specializing": "PROVE_DB_DEBIT_CARD_SPECIALIZING",
+  "european_football_2": "PROVE_DB_EUROPEAN_FOOTBALL_2",
+  "financial": "PROVE_DB_FINANCIAL",
+  "formula_1": "PROVE_DB_FORMULA_1",
+  "student_club": "PROVE_DB_STUDENT_CLUB",
+  "superhero": "PROVE_DB_SUPERHERO",
+  "thrombosis_prediction": "PROVE_DB_THROMBOSIS_PREDICTION",
+  "toxicology": "PROVE_DB_TOXICOLOGY"
+}

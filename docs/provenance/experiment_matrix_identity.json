@@ -1,0 +1,12 @@
+{
+  "budget": {
+    "rows_sha256": "b0f8d21281f2cc2a319ee25239341c7d1f254280accac40be1f8a166fee5f6bb",
+    "count": 1200,
+    "original_configuration_and_order_match": true
+  },
+  "interactions": {
+    "rows_sha256": "2b0c051d732d69f46f5315bbc087fb673657063b53ca1a814e3199eda07a78fa",
+    "count": 5880,
+    "original_configuration_and_order_match": true
+  }
+}

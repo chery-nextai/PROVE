@@ -1,0 +1,13 @@
+# Upstream vector stack; install in its own supported Python environment.
+# This does not install/run Qdrant server or include any model weights.
+qdrant-client==1.11.1
+fastembed==0.3.6
+
+# Official NLP stack (upstream requirements.txt at the verified commit).
+# Model wheel is a separate ~12 MB download; no production regex fallback.
+spacy==3.7.6
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+# Compatibility pins verified with the original spaCy stack on Python 3.12.
+# New Typer releases no longer provide the Click dependency imported by spaCy 3.7.
+typer==0.12.5
+click==8.1.8

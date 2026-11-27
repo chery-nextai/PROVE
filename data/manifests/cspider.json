@@ -1,0 +1,135 @@
+{
+  "dataset": "cspider",
+  "family": "spider",
+  "dialect": "sqlite",
+  "count": 1034,
+  "annotation_source": "data/offical_data/spider/CSpider/dev.json",
+  "annotation_sha256": "a50f2db0cebf26688daf0fdbabd745046f164a622072c49a0c5c9b088131cf7c",
+  "candidate_source": "benchmark/candidates/reproduced/dail_sql/cspider/27b/full_20261103/candidates.jsonl",
+  "candidate_sha256": "782c4ed63cb542b91d4b03d52899f29690d636a000883b3dd55025e39bc18134",
+  "tasks_sha256": "ab32e142a723d9b85250d2ac84bfca64b653112a5397fade050d2c2f2696dcf1",
+  "normalized_candidates_sha256": "7b746ffe116405a374b8c5ed54f0ac8da5df067b9b449347ae9709af74f3e6c8",
+  "databases": {
+    "battle_death": {
+      "file": "battle_death/battle_death.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/battle_death/battle_death.sqlite",
+      "sha256": "12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d",
+      "bytes": 28672
+    },
+    "car_1": {
+      "file": "car_1/car_1.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/car_1/car_1.sqlite",
+      "sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+      "bytes": 65536
+    },
+    "concert_singer": {
+      "file": "concert_singer/concert_singer.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/concert_singer/concert_singer.sqlite",
+      "sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+      "bytes": 36864
+    },
+    "course_teach": {
+      "file": "course_teach/course_teach.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/course_teach/course_teach.sqlite",
+      "sha256": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793",
+      "bytes": 28672
+    },
+    "cre_Doc_Template_Mgt": {
+      "file": "cre_Doc_Template_Mgt/cre_Doc_Template_Mgt.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/cre_Doc_Template_Mgt/cre_Doc_Template_Mgt.sqlite",
+      "sha256": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5",
+      "bytes": 24576
+    },
+    "dog_kennels": {
+      "file": "dog_kennels/dog_kennels.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/dog_kennels/dog_kennels.sqlite",
+      "sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+      "bytes": 49152
+    },
+    "employee_hire_evaluation": {
+      "file": "employee_hire_evaluation/employee_hire_evaluation.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/employee_hire_evaluation/employee_hire_evaluation.sqlite",
+      "sha256": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373",
+      "bytes": 36864
+    },
+    "flight_2": {
+      "file": "flight_2/flight_2.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/flight_2/flight_2.sqlite",
+      "sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+      "bytes": 77824
+    },
+    "museum_visit": {
+      "file": "museum_visit/museum_visit.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/museum_visit/museum_visit.sqlite",
+      "sha256": "3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd",
+      "bytes": 28672
+    },
+    "network_1": {
+      "file": "network_1/network_1.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/network_1/network_1.sqlite",
+      "sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+      "bytes": 28672
+    },
+    "orchestra": {
+      "file": "orchestra/orchestra.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/orchestra/orchestra.sqlite",
+      "sha256": "13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86",
+      "bytes": 32768
+    },
+    "pets_1": {
+      "file": "pets_1/pets_1.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/pets_1/pets_1.sqlite",
+      "sha256": "8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb",
+      "bytes": 16384
+    },
+    "poker_player": {
+      "file": "poker_player/poker_player.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/poker_player/poker_player.sqlite",
+      "sha256": "63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba",
+      "bytes": 20480
+    },
+    "real_estate_properties": {
+      "file": "real_estate_properties/real_estate_properties.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/real_estate_properties/real_estate_properties.sqlite",
+      "sha256": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29",
+      "bytes": 32768
+    },
+    "singer": {
+      "file": "singer/singer.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/singer/singer.sqlite",
+      "sha256": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a",
+      "bytes": 20480
+    },
+    "student_transcripts_tracking": {
+      "file": "student_transcripts_tracking/student_transcripts_tracking.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/student_transcripts_tracking/student_transcripts_tracking.sqlite",
+      "sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+      "bytes": 49152
+    },
+    "tvshow": {
+      "file": "tvshow/tvshow.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/tvshow/tvshow.sqlite",
+      "sha256": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4",
+      "bytes": 28672
+    },
+    "voter_1": {
+      "file": "voter_1/voter_1.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/voter_1/voter_1.sqlite",
+      "sha256": "815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531",
+      "bytes": 20480
+    },
+    "world_1": {
+      "file": "world_1/world_1.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/world_1/world_1.sqlite",
+      "sha256": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65",
+      "bytes": 319488
+    },
+    "wta_1": {
+      "file": "wta_1/wta_1.sqlite",
+      "source_path": "offical_data/spider/CSpider/database/wta_1/wta_1.sqlite",
+      "sha256": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+      "bytes": 104738816
+    }
+  },
+  "database_hash_status": "Canonical source SHA256SUMS; import/check --deep rehashes actual bytes"
+}

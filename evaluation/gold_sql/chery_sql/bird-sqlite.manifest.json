@@ -1,0 +1,15 @@
+{
+  "source": "gold_review_bird.xlsx",
+  "sha256": "b3dcae536740619f68a2cd09ba711ee440d7f63d33581371ab6ead762d2e4eed",
+  "count": 500,
+  "statuses": {
+    "selected_by_review_decision": 393,
+    "unreviewed_official_fallback": 107
+  },
+  "decisions": {
+    "official": 220,
+    "official/final": 171,
+    "UNREVIEWED": 107,
+    "final": 2
+  }
+}

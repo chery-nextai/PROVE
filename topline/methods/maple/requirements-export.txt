@@ -1,0 +1,9 @@
+# Isolated offline export environment; runtime retrieval pins remain separate.
+torch==2.6.0
+transformers==4.48.3
+tokenizers==0.21.4
+safetensors==0.8.0
+numpy==1.26.4
+onnx==1.23.2
+onnxruntime==1.32.0
+fastembed==0.3.6

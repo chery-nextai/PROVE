@@ -1,0 +1,16 @@
+{
+  "kind": "planned_fixed_candidate_comparison",
+  "datasets": ["spider", "bird-sqlite"],
+  "methods": ["unchanged", "efr", "self_refine", "maple", "pv_sql", "prove"],
+  "model_alias": "27b",
+  "full_repeats": 3,
+  "smoke_repeats": 1,
+  "smoke_selection": {"spider_first_per_database": 1, "bird_first_per_database": 2},
+  "primary_gold": {"spider": "ts", "bird-sqlite": "official"},
+  "secondary_gold": {"spider": "official"},
+  "training_on_evaluation_gold": false,
+  "incomplete_method_policy": "block_and_report; never substitute missing components",
+  "retry_policy": "retain original run; separately name and score infrastructure rechecks",
+  "full_run_gate": "source and resource audit + offline tests + technical smoke + fixed deployment and cost estimate",
+  "status": "implementation_and_smoke_before_full_runs"
+}

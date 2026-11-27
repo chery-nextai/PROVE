@@ -1,0 +1,9 @@
+{
+  "final_sql": "SELECT T1.name, COUNT(T2.student_id) FROM Highschooler AS T1 LEFT JOIN Friend AS T2 ON T1.ID = T2.student_id GROUP BY T1.ID, T1.name",
+  "status": "verified",
+  "verified_units": 1,
+  "accepted_units": 1,
+  "model_calls": 4,
+  "db_calls": 3,
+  "db_cache_hits": 12
+}

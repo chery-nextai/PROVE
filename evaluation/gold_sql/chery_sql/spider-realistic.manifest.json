@@ -1,0 +1,17 @@
+{
+  "source": "gold_review_realistic.xlsx",
+  "sha256": "265aff275dd5378e97f6ec63bbc6298f177720abd592d18ca22dcc6704ef5b2e",
+  "count": 508,
+  "statuses": {
+    "unreviewed_official_fallback": 266,
+    "selected_by_review_decision": 242
+  },
+  "decisions": {
+    "UNREVIEWED": 266,
+    "official/final": 126,
+    "official": 55,
+    "final": 43,
+    "custom": 16,
+    "candidate": 2
+  }
+}

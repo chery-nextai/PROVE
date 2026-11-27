@@ -1,0 +1,17 @@
+{
+  "schema": "light.project_structure.governance.v1.report",
+  "status": "FAIL",
+  "mode": "intake",
+  "issue_count": 1,
+  "issues": [
+    {
+      "severity": "critical",
+      "code": "SOURCE_MUTATED_DURING_INTAKE",
+      "locator": "existing_project.source_unchanged",
+      "message": "intake/scaffold 阶段发生源目录变化。",
+      "suggestion": ""
+    }
+  ],
+  "input_sha256": "sha256:264d01ed3855d5ed4e885355fada96e15bfe52d0babe96e703b28e96fe581150",
+  "honesty": "PASS 只说明结构生命周期证据自洽；不证明数据血缘、许可、实验可复现、统计有效或论文质量。"
+}

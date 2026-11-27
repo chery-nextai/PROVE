@@ -1,0 +1,5 @@
+{
+  "repair_model_alias": "27b",
+  "model_name_note": "Verify served model ID against your endpoint; alias is not an endpoint",
+  "enable_thinking": false
+}
