@@ -8,7 +8,7 @@ python experiments/comparison/pipeline_bird_sqlite.py --limit 1 --execute
 python experiments/comparison/pipeline_baselines.py --datasets spider --methods efr --limit 1 --execute
 ```
 
-Run one selected command after preparing data and setting `PROVE_*`. Without `--execute`, inspect the plan. `--full` selects all questions; choose an unused `--date YYYY-MM-DD`. Use `--resume` only for identical inputs and settings. Maple additionally requires the isolated dependencies and validated resources described in [topline](../../topline/README.md).
+Run one selected command after preparing data and setting `PROVE_*`. Without `--execute`, inspect the plan. `--full` selects all questions; use `--date YYYY-MM-DD` to select the result cell. Execution without `--resume` replaces that cell and its trajectory, including a smaller smoke run. Use another date to retain old results. `--resume` continues identical inputs and settings without restarting completed cases. Maple additionally requires the isolated dependencies and validated resources described in [topline](../../topline/README.md).
 
 Scores: `<dataset>/<method>/<model>/<date>/`. Each directory contains `pipeline.json`, `summary.json`, `report.md` and gold-specific subdirectories. Spider uses official/ts/chery; BIRD uses official/chery. Trajectories are saved separately under `trajectories/`.
 

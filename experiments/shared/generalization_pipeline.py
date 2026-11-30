@@ -23,6 +23,10 @@ GROUPS = {
 }
 
 
+class ConfigurationError(ValueError):
+    """Controlled diagnostic containing variable names, never secret values."""
+
+
 def parser(group):
     datasets, models = GROUPS[group]
     p = argparse.ArgumentParser(description=f'{group}: PROVE repair + independent gold evaluation')
@@ -92,9 +96,10 @@ def pipeline(args, group):
         profile = profiles[model]
         env = {target: source.get(variable, '') for target, variable in profile['environment'].items()}
         if args.execute and (not env.get('PROVE_MODEL') or not env.get('PROVE_BASE_URL')):
-            raise ValueError(f'Missing endpoint environment variables for {model}')
+            missing = [profile['environment'][key] for key in ('PROVE_MODEL', 'PROVE_BASE_URL') if not env.get(key)]
+            raise ConfigurationError(f'Missing endpoint variables for {model}: {", ".join(missing)}. Export them or use --env-file /path/to/private.env.')
         if env.get('PROVE_MODEL') and env['PROVE_MODEL'] != profile['model']:
-            raise ValueError(f'Actual configured model differs from declared {model} profile')
+            raise ConfigurationError(f'Model name mismatch for {model}: {profile["environment"]["PROVE_MODEL"]} must match the model identity declared in --profiles. Check the deployment identity before editing the profile.')
         # Planning uses the declared name; execution requires actual configuration.
         env['PROVE_MODEL'] = env.get('PROVE_MODEL') or profile['model']
         for dataset in args.datasets:
@@ -142,6 +147,8 @@ def main(group, argv=None):
     p = parser(group)
     try:
         results = pipeline(p.parse_args(argv), group)
+    except ConfigurationError as exc:
+        p.exit(2, f'{group}: {exc}\n')
     except (ValueError, OSError, KeyError) as exc:
         p.exit(2, f'{group}: configuration failed ({type(exc).__name__}). Check endpoint profiles and connections.\n')
     print(json.dumps([dict(dataset=r['dataset'], profile=r['profile'], success=r['success'],

@@ -37,7 +37,10 @@ def test_pipeline_repairs_scores_and_resumes(project,monkeypatch,dataset,golds):
     assert (scores/'report.md').exists()
     assert all((scores/gold/'evaluation.jsonl').is_file() for gold in golds)
     assert not (scores/'repair').exists()
-    with pytest.raises(ValueError,match='Pipeline exists'):run_pipeline(args)
+    (scores/'stale.txt').write_text('old score')
+    (trace/'stale.txt').write_text('old trace')
+    assert run_pipeline(args)['questions']==1
+    assert not (scores/'stale.txt').exists() and not (trace/'stale.txt').exists()
     monkeypatch.setattr('prove.cli.client_factory',lambda settings:lambda:pytest.fail('Resume repeated inference'))
     args.resume=True
     assert run_pipeline(args)['scores']==report['scores']
@@ -64,3 +67,31 @@ def test_model_failure_is_not_reported_as_successful_smoke(project,monkeypatch):
     assert not report['health']['technical_smoke_pass']
     assert report['health']['failures'][0]['kind']=='transport_error'
     assert all(s['valid'] for s in report['scores'].values())
+
+
+@pytest.mark.integration('spider')
+def test_existing_one_question_trace_is_replaced_by_five(project, monkeypatch):
+    monkeypatch.setenv('PROVE_MODEL','offline-overwrite')
+    monkeypatch.setenv('PROVE_BASE_URL','https://offline.invalid')
+    def factory(settings):
+        # Each client is task-local; grounding can be omitted for this storage test.
+        return lambda: replay_client([dict(requirements=[]),dict(action=dict(kind='finish'))],settings)[0]
+    monkeypatch.setattr('prove.cli.client_factory',factory)
+    args=parser().parse_args(['--root',str(project),'--date','2026-11-27','--execute'])
+    run_pipeline(args)
+    args.limit=5
+    result=run_pipeline(args)
+    assert result['questions']==5
+    assert all(s['total']==5 for s in result['scores'].values())
+
+
+def test_replacement_refuses_active_trace(project, monkeypatch):
+    from prove.runtime.runner import run_lock
+    monkeypatch.setenv('PROVE_MODEL','offline-locked')
+    args=parser().parse_args(['--root',str(project),'--date','2026-11-27','--execute'])
+    trace=project/'trajectories/spider/prove/offline-locked/2026-11-27'
+    with run_lock(trace):
+        (trace/'keep.txt').write_text('active')
+        with pytest.raises(ValueError,match='Another process'):
+            run_pipeline(args)
+        assert (trace/'keep.txt').read_text()=='active'

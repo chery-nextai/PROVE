@@ -66,7 +66,7 @@ def test_native_pipeline_forwards_dialect_and_private_mapping(project, monkeypat
     mapping.write_text(json.dumps({'california_schools': 'PRIVATE_MYSQL_DB'}))
     def repair(args):
         assert str(mapping) == str(args.connections)
-        args.output.mkdir(parents=True)
+        args.output.mkdir(parents=True, exist_ok=True)
         cfg = benchmark(ROOT, 'bird-mysql')
         item = load_items(cfg['tasks'], cfg['candidates'])[0]
         item.update(final_sql=item['candidate_sql'], status='abstained', trace=[])
@@ -83,3 +83,17 @@ def test_native_pipeline_forwards_dialect_and_private_mapping(project, monkeypat
     assert len(seen) == 2
     assert all(k['dialect'] == 'mysql' and k['connections'] == {'california_schools': 'PRIVATE_MYSQL_DB'} for k in seen)
     assert 'private-not-recorded' not in ''.join(p.read_text() for p in (project/'experiments').rglob('*.json'))
+
+
+def test_missing_endpoint_reports_variable_names_without_secrets(project, monkeypatch, capsys):
+    from experiments.shared.generalization_pipeline import main
+    monkeypatch.delenv('VLLM_QWEN38_27B_MODEL_NAME', raising=False)
+    monkeypatch.delenv('VLLM_QWEN38_27B_MODEL_URL', raising=False)
+    monkeypatch.setenv('VLLM_QWEN38_27B_MODEL_API_KEY', 'private-test-secret')
+    with pytest.raises(SystemExit) as error:
+        main('datasets', ['--root', str(project), '--execute'])
+    assert error.value.code == 2
+    message = capsys.readouterr().err
+    assert 'VLLM_QWEN38_27B_MODEL_NAME' in message
+    assert 'VLLM_QWEN38_27B_MODEL_URL' in message
+    assert 'private-test-secret' not in message

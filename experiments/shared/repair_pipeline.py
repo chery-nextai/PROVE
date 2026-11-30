@@ -102,15 +102,16 @@ def run_pipeline(args):
         return None
     with run_lock(output):
         manifest = output/'pipeline.json'
+        if not args.resume:
+            from experiments.shared.output_policy import replace_outputs
+            replace_outputs(output, repair_output)
         if manifest.exists():
-            if not args.resume or json.loads(manifest.read_text())['identity'] != identity:
-                raise ValueError('Pipeline exists or identity changed; use a new directory or identical --resume')
+            if json.loads(manifest.read_text())['identity'] != identity:
+                raise ValueError('Pipeline identity changed; resume requires identical inputs and settings')
         else:
             if any(p.name != '.lock' for p in output.iterdir()):
-                raise ValueError('Nonempty pipeline directory; choose a new output')
+                raise ValueError('Nonempty pipeline directory without a manifest')
             write_json(manifest, dict(identity=identity, state='running'))
-        if not (output/'summary.json').exists() and repair_output.exists() and not args.resume:
-            raise ValueError('Trajectory output already exists; choose another date')
         command = ['run', '--root', str(root), '--dataset', dataset, '--method', method,
                    '--settings', str(settings), '--trace-mode', args.trace_mode,
                    '--output', str(repair_output)]

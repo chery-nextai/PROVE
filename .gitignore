@@ -101,3 +101,6 @@ docs/provenance/structure-governance-input.json
 docs/provenance/structure-governance.json
 docs/provenance/superseded-smoke-deletion-20261126.json
 docs/provenance/temp-cover-move-20261126.json
+
+# Local native database credentials.
+configs/native-database.env

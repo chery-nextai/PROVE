@@ -26,7 +26,9 @@ def test_efr_pipeline_preserves_method_trajectories(tmp_path,monkeypatch):
     assert not {'trace','model_log','diagnosis'}&row.keys()
     raw=json.loads((trajectory/'cases.jsonl').read_text())
     assert raw['trace'] and raw['model_log']
-    with pytest.raises(ValueError,match='Pipeline exists'):pipeline(args)
+    (output/'stale.txt').write_text('old')
+    assert pipeline(args)[0]['scores']==report['scores']
+    assert not (output/'stale.txt').exists()
     args.resume=True
     monkeypatch.setattr('topline.runtime.client_factory',lambda settings:lambda:pytest.fail('Resume repeated inference'))
     assert pipeline(args)[0]['scores']==report['scores']

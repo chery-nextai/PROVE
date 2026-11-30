@@ -16,7 +16,7 @@ python experiments/ablation/pipeline.py --datasets spider --methods prove withou
 
 The first command only prints the default plan: two datasets, four methods, one question each. Choose the second command's scope as needed after setting the endpoint and preparing data. Add `--full --date YYYY-MM-DD` for a complete run. Runs may incur inference costs. Each combination runs once by default.
 
-Scores: `<dataset>/<method>/<model>/<date>/`. Trajectories: `trajectories/<dataset>/<method>/<model>/<date>/`. Existing runs cannot be overwritten; resume requires identical inputs and settings. A failed combination is retained and produces a failure exit status. Valid fallback scores do not imply method health.
+Scores: `<dataset>/<method>/<model>/<date>/`. Trajectories: `trajectories/<dataset>/<method>/<model>/<date>/`. Execution without `--resume` replaces the selected date cell and its trajectory. Use another date to retain old results; resume requires identical inputs and settings. A failed combination is retained and produces a failure exit status. Valid fallback scores do not imply method health.
 
 For paired analysis, use the same dataset, gold and question IDs:
 

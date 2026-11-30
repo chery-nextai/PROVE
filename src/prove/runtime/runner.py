@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import time
+from tqdm import tqdm
 
 from prove.runtime.storage import read_jsonl, write_json, write_jsonl, record_for_output
 
@@ -97,7 +98,8 @@ def run_items(items, output, settings, client_factory, database_factory, *, iden
                     usage_missing_calls=getattr(client, 'usage_missing_calls', getattr(client, 'calls', 0)))
         consecutive, stopped = {}, False
         failure = None
-        with ThreadPoolExecutor(max_workers=settings.workers) as pool:
+        label = 'Repair ' + '/'.join(str(identity[k]) for k in ('dataset', 'method') if k in identity)
+        with tqdm(total=len(items), initial=len(by_id), desc=label.strip(), unit='case', dynamic_ncols=True) as progress, ThreadPoolExecutor(max_workers=settings.workers) as pool:
             pending = {pool.submit(execute, row) for _, row in zip(range(settings.workers), pending_items)}
             while pending:
                 done, pending = wait(pending, return_when=FIRST_COMPLETED)
@@ -112,6 +114,7 @@ def run_items(items, output, settings, client_factory, database_factory, *, iden
                     row = record_for_output(row, settings.trace_mode)
                     by_id[row['qid']] = row
                     write_json(output/'progress'/f'{row["qid"]}.json', row)
+                    progress.update(1)
                     if row.get('failure_kind', '').startswith('unexpected_'):
                         stopped = True
                         failure = row['error_type']

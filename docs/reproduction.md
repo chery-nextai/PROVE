@@ -8,7 +8,7 @@ Prepare databases using [data instructions](../data/README.md), configure the en
 python experiments/comparison/pipeline_spider_dev.py --execute
 ```
 
-Success requires completed state, healthy model execution, valid scoring and expected coverage. The default is a one-question smoke check; `--full` selects the complete dataset. Use separate dates for changed settings and `--resume` only for an identical run. Keep failed cases and saved fallback SQL. Do not select runs by final accuracy.
+Success requires completed state, healthy model execution, valid scoring and expected coverage. The default is a one-question smoke check; `--full` selects the complete dataset. Category comparison/generalization/ablation pipelines replace the selected date cell and its trajectory unless `--resume` is supplied. Use a separate date to retain old results; resume requires an identical run. Keep failed cases and saved fallback SQL. Do not select runs by final accuracy.
 
 Score official, TS-SQL and Chery-SQL references separately. Spider's default preprocessing removes DISTINCT; `--keep-distinct` changes the evaluation. BIRD preserves upstream typed-tuple set comparison without added floating-point tolerance. Single-database EX is not the multi-instance test-suite metric.
 

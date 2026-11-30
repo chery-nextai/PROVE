@@ -6,3 +6,4 @@ authors:
   - family-names: Xu
     given-names: Weifeng
 version: 1.0.0
+repository-code: "https://github.com/chery-nextai/PROVE"

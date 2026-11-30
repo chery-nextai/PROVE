@@ -1,0 +1,13 @@
+{
+  "california_schools": "PROVE_MYSQL_CALIFORNIA_SCHOOLS",
+  "card_games": "PROVE_MYSQL_CARD_GAMES",
+  "codebase_community": "PROVE_MYSQL_CODEBASE_COMMUNITY",
+  "debit_card_specializing": "PROVE_MYSQL_DEBIT_CARD_SPECIALIZING",
+  "european_football_2": "PROVE_MYSQL_EUROPEAN_FOOTBALL_2",
+  "financial": "PROVE_MYSQL_FINANCIAL",
+  "formula_1": "PROVE_MYSQL_FORMULA_1",
+  "student_club": "PROVE_MYSQL_STUDENT_CLUB",
+  "superhero": "PROVE_MYSQL_SUPERHERO",
+  "thrombosis_prediction": "PROVE_MYSQL_THROMBOSIS_PREDICTION",
+  "toxicology": "PROVE_MYSQL_TOXICOLOGY"
+}

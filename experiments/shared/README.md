@@ -4,6 +4,7 @@ Category pipelines call these modules rather than copying repair or scoring algo
 
 | Modules | Responsibility |
 | --- | --- |
+| `output_policy.py` | Locked replacement of selected score/trajectory cells |
 | `repair_pipeline.py` | Repair, independent gold scoring, health checks, output identity and resume |
 | `generalization_pipeline.py` | Dataset/model selection, profile validation and private environment setup |
 | `efficiency_pipeline.py` | Resource and sweep orchestration |

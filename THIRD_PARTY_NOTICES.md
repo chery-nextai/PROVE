@@ -1,6 +1,6 @@
 # Third-party materials
 
-The project-wide code license is awaiting owner selection. This file does not replace the original licenses or establish rights absent from a source.
+Institutional review of the PROVE-authored code license is pending. This file does not replace the original licenses or establish rights absent from a source.
 
 | Material | Preserved source and terms |
 | --- | --- |

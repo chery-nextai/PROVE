@@ -206,3 +206,22 @@ def test_evaluation_report_failure_leaves_failed_manifest(tmp_path, monkeypatch)
     output=tmp_path/'output'
     with pytest.raises(OSError):evaluate(cases,gold,output,db_root=folder.parent)
     assert json.loads((output/'manifest.json').read_text())['state']=='failed'
+
+
+def test_repair_progress_counts_saved_cases_on_resume(tmp_path, monkeypatch):
+    from tqdm import tqdm
+    import io
+    bars = []
+    def progress(**kwargs):
+        bar = tqdm(file=io.StringIO(), **kwargs)
+        bars.append(bar)
+        return bar
+    monkeypatch.setattr('prove.runtime.runner.tqdm', progress)
+    items = [dict(qid=i, db_id='db', question='Q', candidate_sql='SELECT 1') for i in range(3)]
+    def repair(item, *args, **kwargs):
+        return dict(**item, final_sql='SELECT 1', status='abstained')
+    options = dict(identity={'dataset': 'test', 'method': 'prove'}, repair_fn=repair)
+    run_items(items, tmp_path/'run', Settings(workers=2), lambda: None, lambda _: None, **options)
+    assert bars[-1].total == 3 and bars[-1].n == 3
+    run_items(items, tmp_path/'run', Settings(workers=2), lambda: None, lambda _: None, resume=True, **options)
+    assert bars[-1].initial == 3 and bars[-1].n == 3

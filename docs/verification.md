@@ -20,7 +20,7 @@ Code, English project documentation, frozen benchmark inputs, evaluation referen
 
 ## Before public release
 
-- Select the project license; the current LICENSE grants no project-wide open-source license.
+- Complete institutional license review; the current LICENSE is an internal review notice and grants no project-wide open-source license.
 - Resolve MapleDoctor/MapleRepair-derived redistribution terms and confirm frozen prediction/derived-data terms. Project licensing does not override third-party rights.
 - Finalize paper metadata and public links. Do not invent download locations for unavailable ledgers or workbooks.
 - Resolve the paper/runtime probe-limit distinction: 200 claimed rows versus the 20,000 execution bound and five preview rows.

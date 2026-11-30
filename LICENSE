@@ -1,7 +1,11 @@
-Project-wide licensing decision pending owner selection.
+PROVE License Notice
 
-No project-wide open-source license is granted by this preparation.
-The owner has explicitly deferred this decision before public release.
+Copyright (c) 2026 PROVE contributors. All rights reserved.
 
-Third-party code and data remain governed by their respective original terms.
-See THIRD_PARTY_NOTICES.md and the preserved vendor/source records.
+The institutional license review for the PROVE-authored source code has not
+yet completed. This snapshot is provided for internal review only and does not
+grant permission to redistribute or use the code.
+
+Replace this notice with the institution-approved open-source license before
+publishing a release. Third-party components remain under their own licenses,
+as documented in NOTICE.md and THIRD_PARTY_NOTICES.md.

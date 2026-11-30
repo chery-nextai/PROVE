@@ -18,6 +18,6 @@ The first command prints a plan. The second runs one question per combination an
 
 Native dialects require `.[native]` and separate `--mysql-connections` / `--postgresql-connections` mappings from database IDs to private DSN environment-variable names. See [native setup](../../docs/native-databases.md). No SQLite substitution is made. Fingerprint checks scan native contents before and after repair.
 
-Add `--full --date YYYY-MM-DD` for all selected questions. Use a new date for changed settings; `--resume` requires an identical identity. Execution may incur model costs. Success requires completed state, technical health, valid scoring and expected coverage; fallback SQL can be scoreable even after model failure.
+Add `--full --date YYYY-MM-DD` for all selected questions. Execution without `--resume` replaces the selected date cell and its trajectory, including smaller smoke runs. Use another date to retain old results; `--resume` requires an identical identity. Execution may incur model costs. Success requires completed state, technical health, valid scoring and expected coverage; fallback SQL can be scoreable even after model failure.
 
 Scores: `<group>/<dataset>/prove/<model>/<date>/`. Trajectories: `trajectories/<dataset>/prove/<model>/<date>/`. Spider dev scores official/ts/chery; other datasets score official/chery. `run_cross_dataset.py` is an advanced repair-only matrix tool, not the recommended repair-and-score entry.

@@ -1,4 +1,4 @@
-include README.md LICENSE THIRD_PARTY_NOTICES.md CITATION.cff requirements-reproduction.txt .env.example .gitignore
+include README.md LICENSE NOTICE.md THIRD_PARTY_NOTICES.md CITATION.cff requirements-reproduction.txt .env.example .gitignore
 recursive-include configs *.json
 recursive-include data *.json *.jsonl *.md
 recursive-include evaluation *.json *.jsonl *.md *LICENSE*
@@ -91,3 +91,5 @@ exclude docs/provenance/structure-governance-input.json
 exclude docs/provenance/structure-governance.json
 exclude docs/provenance/superseded-smoke-deletion-20261126.json
 exclude docs/provenance/temp-cover-move-20261126.json
+
+exclude configs/native-database.env

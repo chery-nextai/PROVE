@@ -19,4 +19,4 @@ Prepare publisher databases using [data instructions](../data/README.md). Config
 python experiments/comparison/pipeline_spider_dev.py --limit 1 --execute
 ```
 
-Success requires completed pipeline state, healthy model execution and valid scores. Inspect the report and trajectory; one-question accuracy is not full benchmark performance. Add `--full` with an unused date only when ready. See [experiments](../experiments/README.md) for other categories and [native setup](native-databases.md) for MySQL/PostgreSQL.
+Success requires completed pipeline state, healthy model execution and valid scores. Inspect the report and trajectory; one-question accuracy is not full benchmark performance. Add `--full` when ready. Reusing a date without `--resume` replaces that cell and its trajectory; use another date to retain old results. See [experiments](../experiments/README.md) for other categories and [native setup](native-databases.md) for MySQL/PostgreSQL.

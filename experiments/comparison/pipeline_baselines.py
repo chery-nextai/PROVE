@@ -1,6 +1,6 @@
 """Run the comparison repair and evaluation pipeline.
 
-Run from the repository root. Without --execute, print the plan. Defaults use small smoke runs; --full selects the full experiment scope. Model execution sends questions, schema and evidence to the configured endpoint and may incur costs. Use a new --date for changed settings; --resume requires an identical run. Success: completed state, technical_smoke_pass=true and valid scores. See the directory README for data, model and output details.
+Run from the repository root. Without --execute, print the plan. Defaults use small smoke runs; --full selects the full experiment scope. Model execution sends questions, schema and evidence to the configured endpoint and may incur costs. Without --resume, execution replaces the selected date cell and its trajectory. Use --resume only for an identical interrupted run; use another date to retain old results. Success: completed state, technical_smoke_pass=true and valid scores. See the directory README for data, model and output details.
 
 Examples (replace placeholder paths and dates):
     .venv/bin/python experiments/comparison/pipeline_baselines.py --datasets spider --methods efr --execute
@@ -88,9 +88,12 @@ def pipeline(a):
                       tasks_sha256=sha256(cfg['tasks']),candidates_sha256=sha256(cfg['candidates']),limit=len(items),workers=a.workers,
                       gold_sha256={k:sha256(v) for k,v in gold_paths.items()},trajectory_path=str(trajectory))
         with run_lock(output):
+            if not a.resume:
+                from experiments.shared.output_policy import replace_outputs
+                replace_outputs(output, trajectory)
             manifest=output/'pipeline.json'
             if manifest.exists():
-                if not a.resume or json.loads(manifest.read_text())['identity']!=identity:raise ValueError('Pipeline exists or identity differs; no overwrite')
+                if json.loads(manifest.read_text())['identity']!=identity:raise ValueError('Pipeline identity differs; resume requires identical inputs and settings')
             else:
                 if any(p.name!='.lock' for p in output.iterdir()):raise ValueError('Output directory is nonempty')
                 write_json(manifest,dict(identity=identity,state='running'))

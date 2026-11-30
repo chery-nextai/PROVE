@@ -1,6 +1,7 @@
 """Independent scoring of saved SQL, using unchanged upstream comparisons."""
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
+from tqdm import tqdm
 from pathlib import Path
 
 from prove.data import sha256, valid_id
@@ -131,7 +132,12 @@ def evaluate(cases, gold, output, *, family='spider', dialect='sqlite', db_root=
     write_json(output/'manifest.json', dict(**identity, state='running'))
     try:
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            rows = list(pool.map(score, predictions))
+            futures = {pool.submit(score, item): index for index, item in enumerate(predictions)}
+            rows = [None] * len(predictions)
+            with tqdm(total=len(predictions), desc=f'Score {Path(gold).parent.name}', unit='case', dynamic_ncols=True) as progress:
+                for future in as_completed(futures):
+                    rows[futures[future]] = future.result()
+                    progress.update(1)
         if any(sha256(path) != digest for path, digest in hashes.items()) or database_identity() != databases:
             raise ValueError('Evaluation inputs or database changed')
     except Exception as exc:
