@@ -1,9 +1,37 @@
 cff-version: 1.2.0
-message: "Please cite PROVE; manuscript publication metadata will be added after confirmation."
+message: "Please cite the PROVE manuscript using the preferred citation."
 title: "PROVE: Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence"
 type: software
 authors:
   - family-names: Xu
     given-names: Weifeng
+  - family-names: Fan
+    given-names: Shiqi
+  - family-names: Liu
+    given-names: Hai
+  - family-names: Yi
+    given-names: Hanling
+  - family-names: Zhang
+    given-names: Changwang
+  - family-names: Dai
+    given-names: Chuang
 version: 1.0.0
 repository-code: "https://github.com/chery-nextai/PROVE"
+preferred-citation:
+  type: unpublished
+  title: "PROVE: Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence"
+  authors:
+    - family-names: Xu
+      given-names: Weifeng
+    - family-names: Fan
+      given-names: Shiqi
+    - family-names: Liu
+      given-names: Hai
+    - family-names: Yi
+      given-names: Hanling
+    - family-names: Zhang
+      given-names: Changwang
+    - family-names: Dai
+      given-names: Chuang
+  year: 2026
+  notes: "Manuscript; publication identifiers not yet provided."

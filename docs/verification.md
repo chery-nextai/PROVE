@@ -22,8 +22,8 @@ Code, English project documentation, frozen benchmark inputs, evaluation referen
 
 - Complete institutional license review; the current LICENSE is an internal review notice and grants no project-wide open-source license.
 - Resolve MapleDoctor/MapleRepair-derived redistribution terms and confirm frozen prediction/derived-data terms. Project licensing does not override third-party rights.
-- Finalize paper metadata and public links. Do not invent download locations for unavailable ledgers or workbooks.
-- Resolve the paper/runtime probe-limit distinction: 200 claimed rows versus the 20,000 execution bound and five preview rows.
+- Manuscript title and authors are recorded in CITATION.cff; a public paper archive URL and publication identifiers remain unavailable.
+- The reviewed final manuscript now states the 20,000-row execution bound and five-row preview. See paper-alignment.md for remaining protocol gaps.
 - Resolve the resource-table P50 display difference: recomputation yields 17.65 seconds while the manuscript displays 17.66. Preserve measurements rather than adjusting them to force agreement.
 
 Passing tests does not establish publication rights or complete scientific reproduction. See [third-party notices](../THIRD_PARTY_NOTICES.md) and [reproduction boundaries](reproduction.md).

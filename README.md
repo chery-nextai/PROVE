@@ -1,17 +1,46 @@
-# PROVE
-
+<h1 align="center">PROVE</h1>
 <p align="center"><strong>Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence</strong></p>
+<p align="center">Weifeng Xu · Shiqi Fan · Hai Liu · Hanling Yi · Changwang Zhang · Chuang Dai</p>
+<p align="center">NEXTAI Research Institute, Chery Group</p>
+<p align="center"><a href="https://www.overleaf.com/project/6b04043cbb84acfb477791df">Manuscript workspace</a> · <a href="docs/quickstart.md">Quickstart</a> · <a href="docs/method.md">Method</a> · <a href="data/README.md">Data</a> · <a href="docs/paper-alignment.md">Paper-to-code audit</a></p>
 
-<p align="center">Chery NextAI Research Institute, Chery Group</p>
+## 💡 Why PROVE?
 
-PROVE repairs an existing SQL candidate against a question and a database. It grounds task requirements, gathers database evidence when needed, proposes linked SQL edits, reviews the complete change, and updates the candidate only after acceptance. It returns the latest accepted candidate if further repair fails or runs out of budget.
+A query can execute successfully and still answer the wrong question. For example, an inner join drops students with no friends. A left join restores them, but `COUNT(*)` then reports one friend for an unmatched student. The join and count must be repaired together.
 
-This repository provides the paper implementation and experiment pipelines. [Quickstart](docs/quickstart.md) · [Method and modules](docs/method.md) · [Data](data/README.md) · [Reproduction](docs/reproduction.md) · [Verification and release status](docs/verification.md).
+PROVE repairs existing SQL through three stages: **Task Grounding**, **Progressive Evidence-Guided Proposal**, and **SQL Proposal Review**. Accepted proposals update the current candidate; further diagnosis and review share the same per-question budgets. The latest accepted SQL is retained if a later attempt fails.
 
-## ✨ Updates
+```mermaid
+flowchart LR
+    Q[Question and context] --> G[Task Grounding]
+    G --> P[Evidence-Guided Proposal]
+    C[Candidate SQL and database] --> P
+    P --> R[SQL Proposal Review]
+    R --> U[Candidate Update]
+    R -->|More evidence or revision| P
+    U -->|Next diagnosis within budget| P
+    U --> O[Latest accepted SQL]
+```
 
-- The repository contains the PROVE controller, independent evaluation, reproducible experiment pipelines, and selected 27B SQL repair trajectories.
-- Large databases, model caches, runtime outputs, and private credentials remain local and are prepared from pinned manifests.
+Chery-SQL provides separately curated evaluation references. Gold SQL is loaded only for scoring, after repair. Benchmark inputs, model outputs, official references, TS-SQL-based references, and Chery-SQL remain distinct.
+
+## 📣 Updates
+
+- **2026-12-02:** Added manuscript authors, citation information, and an explicit paper-to-code audit. The manuscript is complete; publication venue, DOI, and a public paper URL have not been supplied.
+- Includes SQLite/MySQL/PostgreSQL repair, experiment entry points, fixed-candidate baseline adaptations, and selected Spider-series 27B reference trajectories.
+
+## 📊 Reproduce the paper
+
+| Experiment | Entry point | Scope |
+| --- | --- | --- |
+| Main comparison | `experiments/comparison/` | Spider dev and BIRD SQLite; same frozen candidates per method |
+| Generalization | `experiments/generalization/` | Dataset, language, SQL dialect, and model-scale groups |
+| Component ablations | `experiments/ablation/pipeline.py` | Task Grounding and model-requested probe replacements |
+| Resource accounting | `experiments/efficiency/pipeline_resources.py` | Calls, known tokens, and latency |
+| Exploratory sweeps | `experiments/efficiency/pipeline_{budget,interactions}.py` | Frozen 60+60-question matrices; **not the manuscript's full-benchmark curves** |
+| Case studies | `experiments/case_studies/` | Recorded replay, selected traces, and public error patterns |
+
+Start with the account-free demo below. Then prepare data and run a small pipeline before a full experiment. See [experiment instructions](experiments/README.md) and the [critical audit](docs/paper-alignment.md). Current pipelines and local fresh runs do not establish exact reproduction of every manuscript table.
 
 ## 🚀 Install
 
@@ -106,7 +135,7 @@ python scripts/replay_case.py
 
 These commands make no model requests. Database-dependent integration tests explicitly skip when publisher databases are absent; use `-m "not integration"` for the portable suite and `-m integration` after data preparation. See [test guide](tests/README.md). Real replay requires the prepared Spider database. Historical result reconstruction, offline replay, and fresh inference are different checks; none is a proof of semantic correctness.
 
-The maintained repository is [chery-nextai/PROVE](https://github.com/chery-nextai/PROVE). Final paper metadata remains pending confirmation. Third-party materials retain their own terms; see [NOTICE.md](NOTICE.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The maintained repository is [chery-nextai/PROVE](https://github.com/chery-nextai/PROVE). See the [paper-to-code audit](docs/paper-alignment.md) for supported protocols and remaining gaps. Third-party materials retain their own terms; see [NOTICE.md](NOTICE.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Generalization repair-and-evaluation pipelines: [datasets, languages, SQL dialects, and model scales](experiments/generalization/README.md).
 
@@ -116,8 +145,17 @@ Recorded [Spider-series 27B trajectories used as Chery-SQL construction referenc
 
 ## 📝 Citation
 
-Citation metadata is provided in [CITATION.cff](CITATION.cff). Final manuscript publication details will be added after confirmation.
+```bibtex
+@unpublished{xu2026prove,
+  title={PROVE: Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence},
+  author={Xu, Weifeng and Fan, Shiqi and Liu, Hai and Yi, Hanling and Zhang, Changwang and Dai, Chuang},
+  year={2026},
+  note={Manuscript}
+}
+```
 
-## 📄 License
+See [CITATION.cff](CITATION.cff). The Overleaf workspace may require access; it is not a public paper archive. No acceptance, DOI, or arXiv identifier is asserted.
 
-The PROVE-authored code is currently provided for internal review while institutional license review is pending. No project-wide open-source license is granted by this snapshot. See [LICENSE](LICENSE). Third-party code and data retain their original terms.
+## 📄 License and third-party materials
+
+The current [LICENSE](LICENSE) is an internal-review notice and grants no open-source redistribution permission. Public release requires resolving this restriction and the MapleDoctor-derived source terms. See [third-party notices](THIRD_PARTY_NOTICES.md). Publisher databases and model weights are downloaded separately.

@@ -27,7 +27,7 @@ Trajectories use `trajectories/<dataset>/<method>/<model>/<date>/`. Comparison s
 
 - Smoke checks establish technical connectivity, not benchmark accuracy or full paper reproduction.
 - Native BIRD inputs are independent target-dialect predictions. Results from other input versions are not interchangeable.
-- The documented 200-row probe description differs from the 20,000-row execution bound and five-row preview; report these limits explicitly.
+- Repair execution uses a 20,000-row bound and five-row model preview, matching the reviewed manuscript settings.
 - Resource summaries cover recorded task logs, not a complete orphan/inflight HTTP ledger. Unknown token usage is not zero.
 - Business snapshots are not distributed. Constructed public examples do not establish production repair quality.
 - Repeated means and sample standard deviations require explicitly matched runs; a single run is not a repeated estimate.
