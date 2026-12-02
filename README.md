@@ -2,7 +2,7 @@
 <p align="center"><strong>Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence</strong></p>
 <p align="center">Weifeng Xu · Shiqi Fan · Hai Liu · Hanling Yi · Changwang Zhang · Chuang Dai</p>
 <p align="center">NEXTAI Research Institute, Chery Group</p>
-<p align="center"><a href="https://www.overleaf.com/project/6b04043cbb84acfb477791df">Manuscript workspace</a> · <a href="docs/quickstart.md">Quickstart</a> · <a href="docs/method.md">Method</a> · <a href="data/README.md">Data</a> · <a href="docs/paper-alignment.md">Paper-to-code audit</a></p>
+<p align="center"><a href="docs/quickstart.md">Quickstart</a> · <a href="docs/method.md">Method</a> · <a href="data/README.md">Data</a> · <a href="docs/paper-alignment.md">Paper-to-code audit</a></p>
 
 ## 💡 Why PROVE?
 
@@ -154,7 +154,7 @@ Recorded [Spider-series 27B trajectories used as Chery-SQL construction referenc
 }
 ```
 
-See [CITATION.cff](CITATION.cff). The Overleaf workspace may require access; it is not a public paper archive. No acceptance, DOI, or arXiv identifier is asserted.
+See [CITATION.cff](CITATION.cff). No acceptance, DOI, or arXiv identifier is asserted.
 
 ## 📄 License and third-party materials
 
