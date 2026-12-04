@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 1144" role="img" aria-labelledby="hero-title hero-description">
+<title id="hero-title">PROVE — From evidence to better SQL</title>
+<desc id="hero-description">An illustrated detective follows question requirements, investigates database evidence and reviews a complete SQL repair in a progressive loop. Chery-SQL follows a separate offline path of anonymous model assessment and human review. Saved SQL is evaluated against the released gold; gold is not an input to online repair.</desc>
+<defs>
+ <pattern id="paper-dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#d5ddd9" opacity=".44"/></pattern>
+ <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V8" stroke="#c1d7e2" stroke-width="1" opacity=".35"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#17364d" flood-opacity=".09"/></filter>
+ <filter id="smallshadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#17364d" flood-opacity=".08"/></filter>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9Z" fill="#102941"/></marker>
+ <marker id="green-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9Z" fill="#087f6a"/></marker>
+ <marker id="gold-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9Z" fill="#a66c22"/></marker>
+ <symbol id="query" viewBox="0 0 120 140">
+  <rect x="7" y="15" width="106" height="112" rx="7" fill="#fff" stroke="#102941" stroke-width="2.6"/>
+  <path d="M7 39H113" stroke="#102941" stroke-width="2"/>
+  <path d="M14 15H106Q113 15 113 22V38H7V22Q7 15 14 15Z" fill="#e2f0ff"/>
+  <circle cx="18" cy="27" r="2" fill="#8daab8"/><circle cx="26" cy="27" r="2" fill="#8daab8"/>
+  <text x="100" y="31" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#1287ec">.sql</text>
+  <g font-family="Menlo,Consolas,monospace" font-weight="600" font-size="13">
+   <text x="17" y="61" fill="#1287ec">SELECT</text><text x="74" y="61" fill="#102941">...</text>
+   <text x="17" y="83" fill="#1287ec">FROM</text><text x="59" y="83" fill="#102941">...</text>
+   <text x="17" y="105" fill="#087f6a">WHERE</text><text x="68" y="105" fill="#102941">...</text>
+  </g>
+  <path d="M18 116H60" stroke="#b4c9d3" stroke-width="2" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="db" viewBox="0 0 130 130">
+  <path d="M17 26V103C17 122 113 122 113 103V26" fill="#e4f3ff" stroke="#102941" stroke-width="2.8"/>
+  <ellipse cx="65" cy="26" rx="48" ry="17" fill="#cce5fb" stroke="#102941" stroke-width="2.8"/>
+  <path d="M17 52C17 74 113 74 113 52M17 77C17 99 113 99 113 77" fill="none" stroke="#102941" stroke-width="2.3"/>
+  <path d="M27 103Q65 117 103 103" fill="none" stroke="#9cc8e7" stroke-width="1.5"/>
+  <circle cx="34" cy="49" r="3.4" fill="#1287ec"/><circle cx="46" cy="52" r="3.4" fill="#1287ec"/>
+ </symbol>
+ <symbol id="requirements" viewBox="0 0 150 150">
+  <path d="M21 15H130V138H21Z" fill="#fff" stroke="#102941" stroke-width="2.6"/>
+  <path d="M39 39H111" stroke="#9eb1bd" stroke-width="5" stroke-linecap="round"/>
+  <path d="M36 66 43 73 56 56M36 95 43 102 56 85" fill="none" stroke="#087f6a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 65H110M69 94H104M37 120H95" stroke="#94a8b9" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="22" cy="128" r="20" fill="#1287ec" stroke="#fff" stroke-width="3"/>
+  <path d="M16 126C11 116 30 114 28 124 27 128 22 127 22 132M22 139V139" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="evidence" viewBox="0 0 170 155">
+  <rect x="9" y="18" width="132" height="110" rx="5" fill="#fff" stroke="#102941" stroke-width="2.5"/>
+  <path d="M9 43H141" stroke="#102941" stroke-width="2.5"/><path d="M53 43V128M97 43V128M9 72H141M9 100H141" stroke="#b8ccd5" stroke-width="1.8"/>
+  <rect x="56" y="75" width="38" height="23" fill="#a5dacf"/><rect x="100" y="103" width="38" height="22" fill="#e5f2ee"/>
+  <circle cx="96" cy="78" r="42" fill="#f2fcfa" fill-opacity=".97" stroke="#087f6a" stroke-width="6"/>
+  <path d="M127 111 156 140" stroke="#102941" stroke-width="15" stroke-linecap="round"/><path d="M129 113 153 137" stroke="#087f6a" stroke-width="7" stroke-linecap="round"/>
+  <g font-family="monospace" font-size="12.5" font-weight="700" text-anchor="middle">
+   <text x="96" y="62" fill="#1287ec">SELECT</text>
+   <text x="96" y="81" fill="#102941">COUNT(*)</text>
+   <text x="96" y="100" fill="#087f6a">FROM ...</text>
+  </g>
+  <path d="m114 34 10-6m-1 17 12 1" stroke="#1287ec" stroke-width="2" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="review" viewBox="0 0 150 155" overflow="visible">
+  <use href="#query" x="10" y="1" width="124" height="145"/>
+  <g transform="translate(65 -45) rotate(9 50 105)">
+  <path d="M14 127 80 61 92 73 28 139 11 143Z" fill="#cce7df" stroke="#102941" stroke-width="2.5"/>
+  <path d="m80 61 8-8q3-3 6 0l7 7q3 3 0 6l-9 7" fill="#fff" stroke="#102941" stroke-width="2.5"/>
+  <path d="m14 127 14 12-17 4Z" fill="#e0bb8f" stroke="#102941" stroke-width="2"/>
+  </g>
+  <circle cx="119" cy="120" r="27" fill="#087f6a" stroke="#fff" stroke-width="4"/>
+  <path d="m107 120 8 8 17-20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ </symbol>
+ <symbol id="accepted" viewBox="0 0 150 155">
+  <use href="#query" width="120" height="140" x="10" y="0"/>
+  <circle cx="113" cy="116" r="29" fill="#087f6a" stroke="#fff" stroke-width="4"/>
+  <path d="m100 115 9 10 19-24" stroke="#fff" stroke-width="4.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ </symbol>
+ <symbol id="blind" viewBox="0 0 130 125">
+  <rect x="15" y="32" width="100" height="74" rx="19" fill="#cce5fb" stroke="#102941" stroke-width="2.7"/>
+  <path d="M65 32V17" stroke="#102941" stroke-width="2.7"/><circle cx="65" cy="12" r="7" fill="#d4e9df" stroke="#102941" stroke-width="2.7"/>
+  <rect x="10" y="49" width="110" height="24" rx="8" fill="#102941"/>
+  <path d="M49 90H81" stroke="#087f6a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M15 78H8M115 78H122" stroke="#102941" stroke-width="6" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="human" viewBox="0 0 180 160">
+  <!-- Conceptual collaborative adjudication, not a claim about reviewer count. -->
+  <path d="M65 80V63Q68 51 90 51Q112 51 115 63V80" fill="#d1e5dd" stroke="#102941" stroke-width="2.6"/>
+  <path d="M82 47V57L90 63 98 57V47" fill="#efccac" stroke="#102941" stroke-width="2.1"/>
+  <ellipse cx="90" cy="31" rx="18" ry="21" fill="#fae5cc" stroke="#102941" stroke-width="2.4"/>
+  <path d="M72 31Q66 9 82 7Q105-1 109 22L108 33 99 20 89 25 81 19Z" fill="#102941"/>
+  <circle cx="83" cy="32" r="1.8" fill="#102941"/><circle cx="98" cy="32" r="1.8" fill="#102941"/>
+  <path d="M85 42Q90 46 96 41" fill="none" stroke="#102941" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- Two colleagues face inward across the round table. -->
+  <path d="M4 128V108Q5 91 29 91Q54 91 58 108V128" fill="#cce2f2" stroke="#102941" stroke-width="2.5"/>
+  <path d="M22 85V95L29 101 37 94V85" fill="#efccac" stroke="#102941" stroke-width="2"/>
+  <ellipse cx="29" cy="71" rx="18" ry="22" fill="#fae5cc" stroke="#102941" stroke-width="2.4"/>
+  <path d="M11 70Q6 48 22 47Q44 41 47 63L45 72 36 58 28 62 20 57Z" fill="#102941"/>
+  <circle cx="27" cy="72" r="1.8" fill="#102941"/><circle cx="39" cy="72" r="1.8" fill="#102941"/>
+  <path d="M27 83Q33 88 39 81" fill="none" stroke="#102941" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M123 128V108Q127 91 151 91Q174 91 176 108V128" fill="#e7d6b9" stroke="#102941" stroke-width="2.5"/>
+  <path d="M144 85V95L152 101 160 94V85" fill="#efccac" stroke="#102941" stroke-width="2"/>
+  <path d="M131 71Q127 44 151 46Q178 45 173 83L166 95H137Z" fill="#102941"/>
+  <ellipse cx="151" cy="72" rx="18" ry="22" fill="#fae5cc" stroke="#102941" stroke-width="2.4"/>
+  <path d="M133 67Q133 46 152 46Q172 46 170 69L160 58 151 63 144 56Z" fill="#102941"/>
+  <circle cx="141" cy="73" r="1.8" fill="#102941"/><circle cx="153" cy="73" r="1.8" fill="#102941"/>
+  <path d="M140 83Q146 88 152 82" fill="none" stroke="#102941" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- Elliptical perspective makes the round table readable at icon scale. -->
+  <path d="M35 108V119Q90 149 145 119V108" fill="#c3d9d0" stroke="#102941" stroke-width="2.5"/>
+  <path d="M84 137V155M96 137V155M74 155H106" stroke="#102941" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="90" cy="108" rx="58" ry="24" fill="#f2f6ef" stroke="#102941" stroke-width="2.5"/>
+  <path d="M78 87V78M102 87V78M47 103 60 98M133 103 121 98" fill="none" stroke="#102941" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="73" y="94" width="31" height="26" rx="2" fill="#fff" stroke="#102941" stroke-width="1.7" transform="rotate(-10 89 107)"/>
+  <text x="79" y="105" font-family="Menlo,monospace" font-size="8" font-weight="700" fill="#1287ec" transform="rotate(-10 89 107)">SQL</text><path d="M89 112 94 116 103 104" fill="none" stroke="#087f6a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M121 8H166Q172 8 172 14V30Q172 36 166 36H142L132 45V36H121Q115 36 115 30V14Q115 8 121 8Z" fill="#fff" stroke="#102941" stroke-width="2"/>
+  <circle cx="132" cy="22" r="2" fill="#087f6a"/><circle cx="144" cy="22" r="2" fill="#087f6a"/><circle cx="156" cy="22" r="2" fill="#087f6a"/>
+ </symbol>
+ <symbol id="gold-query" viewBox="0 0 180 155">
+  <rect x="41" y="15" width="105" height="116" rx="6" fill="#efe1c4" stroke="#b68b49" stroke-width="2"/>
+  <use href="#query" x="12" y="3" width="116" height="135"/>
+  <rect x="20" y="19" width="101" height="21" rx="3" fill="#f7e8c8"/>
+  <text x="108" y="34" text-anchor="end" font-family="Menlo,monospace" font-size="11" font-weight="700" fill="#9b631d">gold.sql</text>
+  <rect x="112" y="70" width="52" height="69" rx="4" fill="#fff" stroke="#102941" stroke-width="2"/>
+  <path d="m120 83 4 4 7-8m-11 22 4 4 7-8m-11 22 4 4 7-8" fill="none" stroke="#087f6a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M138 83H156M138 101H156M138 119H153" stroke="#b0c4c5" stroke-width="2.3"/>
+  <circle cx="124" cy="131" r="19" fill="#a66c22" stroke="#fff" stroke-width="3"/>
+  <path d="m115 130 6 7 12-15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ </symbol>
+ <symbol id="sql-pair" viewBox="0 0 170 140">
+  <use href="#query" x="0" y="9" width="96" height="112"/>
+  <use href="#query" x="72" y="9" width="96" height="112"/>
+  <circle cx="23" cy="22" r="13" fill="#102941" stroke="#fff" stroke-width="2"/>
+  <circle cx="96" cy="22" r="13" fill="#102941" stroke="#fff" stroke-width="2"/>
+  <text x="23" y="27" text-anchor="middle" font-family="Arial" font-size="14" fill="#fff">A</text>
+  <text x="96" y="27" text-anchor="middle" font-family="Arial" font-size="14" fill="#fff">B</text>
+ </symbol>
+ <symbol id="execution" viewBox="0 0 170 75">
+  <use href="#db" x="0" y="6" width="60" height="60"/>
+  <path d="M65 35H87" fill="none" stroke="#102941" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="99" y="13" width="66" height="48" rx="3" fill="#fff" stroke="#102941" stroke-width="2"/>
+  <path d="M99 27H165M99 43H165M120 27V61M143 27V61" stroke="#a6c1c7" stroke-width="1.4"/>
+  <path d="m104 19 3 3 5-7" fill="none" stroke="#087f6a" stroke-width="2"/>
+ </symbol>
+ <symbol id="compare" viewBox="0 0 80 70">
+  <path d="M12 20H68M40 10V60M25 60H55M18 21 7 41H29Z M62 21 51 41H73Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M7 41Q18 52 29 41M51 41Q62 52 73 41" fill="none" stroke="currentColor" stroke-width="3"/>
+ </symbol>
+ <symbol id="detective" viewBox="0 0 280 330">
+  <!-- Original detective: round spectacles, bow tie and blue jacket. -->
+  <ellipse cx="138" cy="310" rx="97" ry="13" fill="#d8e5e8"/>
+  <path d="M92 266 85 302 115 304 130 270M144 269 151 304 181 303 174 262" fill="#405a78" stroke="#102941" stroke-width="3"/>
+  <path d="M82 299C67 300 62 311 69 316H115V300M151 300V316H198C205 309 195 300 180 298" fill="#f9fafb" stroke="#102941" stroke-width="3"/>
+  <path d="M81 206C55 210 44 224 36 245L62 258 86 233" fill="#1c7bb9" stroke="#102941" stroke-width="3"/>
+  <path d="M60 249C42 242 33 249 35 260 39 272 54 272 64 260" fill="#fae2c6" stroke="#102941" stroke-width="3"/>
+  <path d="M175 206 196 211 212 183 229 196C225 226 204 246 181 244" fill="#1c7bb9" stroke="#102941" stroke-width="3"/>
+  <path d="M78 217 98 195H159L180 215 184 278C159 287 111 287 80 275Z" fill="#147fbe" stroke="#102941" stroke-width="3"/>
+  <path d="M104 199 126 230 151 199" fill="#fff" stroke="#102941" stroke-width="2.5"/>
+  <path d="M97 198 91 224 112 230 100 241 116 273M158 198 166 223 145 230 159 241 139 275" fill="none" stroke="#102941" stroke-width="2.3"/>
+  <path d="M118 220 99 210 101 233 119 225M125 220 145 211 144 233 126 225" fill="#b74745" stroke="#102941" stroke-width="2.2"/><ellipse cx="122" cy="223" rx="6" ry="7" fill="#c5564b" stroke="#102941" stroke-width="2"/>
+  <path d="M117 175V200Q127 211 142 198V176" fill="#efc89e" stroke="#102941" stroke-width="3"/>
+  <ellipse cx="125" cy="114" rx="68" ry="77" fill="#fae2c6" stroke="#102941" stroke-width="3"/>
+  <path d="M59 117C42 65 63 34 97 28 127 11 162 30 176 48 195 54 199 83 187 114L172 93 156 72 140 93 119 71 102 93 82 74 67 115Z" fill="#102941" stroke="#102941" stroke-width="3"/>
+  <path d="M70 41 56 24 94 31M112 27 137 9 144 34" fill="#102941" stroke="#102941" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 123C45 116 43 144 59 149M187 123C203 114 203 142 187 147" fill="#fae2c6" stroke="#102941" stroke-width="2.5"/>
+  <path d="M78 108Q91 100 105 108M143 107Q158 99 170 107" fill="none" stroke="#102941" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="94" cy="128" rx="28" ry="24" fill="#fff" fill-opacity=".7" stroke="#102941" stroke-width="3"/><ellipse cx="157" cy="128" rx="28" ry="24" fill="#fff" fill-opacity=".7" stroke="#102941" stroke-width="3"/>
+  <path d="M122 125Q126 120 130 125M67 122 57 117M184 122 191 117" fill="none" stroke="#102941" stroke-width="3"/>
+  <ellipse cx="99" cy="129" rx="5.5" ry="9" fill="#102941"/><ellipse cx="151" cy="129" rx="5.5" ry="9" fill="#102941"/>
+  <circle cx="100" cy="126" r="1.9" fill="#fff"/><circle cx="152" cy="126" r="1.9" fill="#fff"/>
+  <path d="m125 134-4 12 8 1M111 163Q127 174 144 159" fill="none" stroke="#102941" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M217 194 239 157" stroke="#102941" stroke-width="15" stroke-linecap="round"/>
+  <path d="M218 192 238 158" stroke="#087f6a" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="249" cy="132" r="34" fill="#e9f8f7" fill-opacity=".85" stroke="#102941" stroke-width="5"/><circle cx="249" cy="132" r="27" fill="none" stroke="#1287ec" stroke-width="2"/>
+  <path d="M236 120H261M236 130H258M236 140H253" stroke="#087f6a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M208 183C208 173 221 170 225 181L229 189C224 202 214 202 208 191Z" fill="#fae2c6" stroke="#102941" stroke-width="2.6"/>
+ </symbol>
+</defs>
+<style>
+.label{font-family:Arial,Helvetica,sans-serif;letter-spacing:0}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.mono{font-family:Menlo,Consolas,monospace}
+</style>
+<rect width="1440" height="1144" rx="18" fill="#fafbf8"/>
+<rect width="1440" height="1144" rx="18" fill="url(#paper-dot)"/>
+<rect x="16" y="16" width="1408" height="1208" rx="12" fill="none" stroke="#d4dfdc"/>
+
+<rect x="54" y="47" width="7" height="22" fill="#087f6a"/>
+
+<text x="74" y="65" font-size="13" fill="#5a7180" font-weight="600" text-anchor="start" class="label ">EVIDENCE-GUIDED SQL REPAIR FRAMEWORK</text>
+<text x="54" y="129" font-size="48" fill="#102941" font-weight="600" text-anchor="start" class="label serif">From evidence</text>
+<text x="54" y="184" font-size="48" fill="#102941" font-weight="600" text-anchor="start" class="label serif">to better SQL.</text>
+<path d="M555 82V184" stroke="#c8d9d5" fill="none"/><text x="586" y="77" fill="#087f6a" font-family="Arial" font-size="14" font-weight="700" text-anchor="start">EVIDENCE</text><rect x="585" y="93" width="82" height="63" rx="7" fill="#fff" stroke="#bfd5ce"/><rect x="686" y="93" width="82" height="63" rx="7" fill="#fff" stroke="#bfd5ce"/><rect x="787" y="93" width="82" height="63" rx="7" fill="#fff" stroke="#bfd5ce"/><text x="626" y="120" fill="#102941" font-family="Arial" font-size="16" font-weight="600" text-anchor="middle">“each”</text><path d="M603 136H648" fill="none" stroke="#97b7ae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="700" y="105" width="54" height="38" rx="2" fill="#eef7f4"/><path d="M700 117H754M700 130H754M718 105V143" fill="none" stroke="#adcac1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><text x="828" y="117" fill="#1287ec" font-family="monospace" font-size="12" font-weight="600" text-anchor="middle">JOIN</text><text x="828" y="138" fill="#087f6a" font-family="monospace" font-size="12" font-weight="600" text-anchor="middle">COUNT</text><path d="M667 124H686M768 124H787M869 124H927" fill="none" stroke="#087f6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="676" cy="124" r="3" fill="#087f6a"/><circle cx="777" cy="124" r="3" fill="#087f6a"/><circle cx="902" cy="124" r="3" fill="#087f6a"/><circle cx="739" cy="122" r="22" fill="#effaf8" fill-opacity=".75" stroke="#087f6a" stroke-width="3"/><text x="739" y="128" fill="#087f6a" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">0</text><path d="M755 139 770 153" fill="none" stroke="#102941" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M755 139 770 153" fill="none" stroke="#087f6a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><svg xmlns="http://www.w3.org/2000/svg" width="188" height="61" viewBox="50 24 590 190" role="img" aria-label="PROVE SQL evidence investigation and iterative repair" x="934" y="93" overflow="hidden"><g fill="none" stroke="#102941" stroke-width="16" stroke-linecap="square" stroke-linejoin="round">
+<path d="M66 193 V96 H103 Q130 96 130 122 Q130 148 103 148 H66" />
+<path d="M164 193 V96 H201 Q228 96 228 122 Q228 148 201 148 H164" />
+<path d="M200 148 L232 193" stroke-linecap="butt" />
+<path d="M624 96 H566 V193 H624 M566 144 H616" />
+</g><g transform="translate(250 30) scale(1)"><path d="M140 141 L175 176" stroke="#102941" stroke-width="19" stroke-linecap="round" /><path d="M160 161 L176 177" stroke="#087F6A" stroke-width="19" stroke-linecap="round" /><circle cx="94" cy="98" r="64" fill="#F0F8FC" /><path d="M29.99 109.29 A65 65 0 0 1 88.33 33.25" fill="none" stroke="#8DC9E7" stroke-width="7" stroke-linecap="round" /><path d="M97.30 32.46 L81.66 25.80 L83.05 41.74 Z" fill="#8DC9E7" /><path d="M108.62 34.67 A65 65 0 0 1 155.82 118.09" fill="none" stroke="#0E89FF" stroke-width="9" stroke-linecap="round" /><path d="M153.04 126.65 L165.28 114.85 L150.06 109.91 Z" fill="#0E89FF" /><path d="M146.59 136.21 A65 65 0 0 1 51.36 147.06" fill="none" stroke="#087F6A" stroke-width="11" stroke-linecap="round" /><path d="M44.56 141.15 L50.64 157.03 L61.13 144.95 Z" fill="#087F6A" /><path d="M65 79 V121 C65 139 123 139 123 121 V79 Z" fill="white" stroke="#102941" stroke-width="4" />
+ <ellipse cx="94" cy="79" rx="29" ry="10" fill="#D9EDFC" stroke="#102941" stroke-width="4" />
+ <path d="M65 99 C65 115 123 115 123 99 M65 119 C65 135 123 135 123 119" fill="none" stroke="#0E89FF" stroke-width="3.5" />
+ 
+ 
+ <defs><pattern id="header-hat-tartan" width="15" height="14" patternUnits="userSpaceOnUse"><rect width="15" height="14" fill="#C9AD80" /><path d="M0 0 V14 M0 0 H15" stroke="#766047" stroke-width="3" /><path d="M7.5 0 V14 M0 7 H15" stroke="#A18A65" stroke-width="1.5" /></pattern></defs>
+ <path d="M53 25 Q39 22 30 32 Q40 41 64 36 L127 36 Q151 41 161 32 Q149 22 137 25 Z" fill="#9B7952" stroke="#102941" stroke-width="3" stroke-linejoin="round" />
+ <path d="M54 29 Q54 3 76 -7 Q94 -14 111 -7 Q135 2 137 29 Q96 39 54 29 Z" fill="url(#header-hat-tartan)" stroke="#102941" stroke-width="3" />
+ <path d="M65 26 Q60 13 69 -3 Q80 -12 89 -7 L89 27 Z M101 27 V-7 Q112 -12 123 -1 Q132 13 126 27 Z" fill="#B79B71" stroke="#102941" stroke-width="2.5" />
+ <path d="M94 -9 Q78 -24 74 -14 Q75 -5 94 -9 Q110 -25 116 -15 Q114 -4 94 -9 Z" fill="#846747" stroke="#102941" stroke-width="2.5" />
+ <path d="M94 -9 L89 2 M94 -9 L101 1" stroke="#102941" stroke-width="2.5" stroke-linecap="round" />
+ <path d="M55 29 Q95 39 137 29" fill="none" stroke="#102941" stroke-width="3" />
+ </g><path d="M452 139 L480 191 L535 96" fill="none" stroke="#087F6A" stroke-width="17" stroke-linecap="square" stroke-linejoin="round" /><path d="M 2.460938 0  L 2.460938 21.473437  L 16.95 21.473437  L 16.95 18.942187  L 5.301563 18.942187  L 5.301563 12.290625  L 15.379687 12.290625  L 15.379687 9.754687  L 5.301563 9.754687  L 5.301563 0  L 2.460938 0  z M 20.275195 0  L 20.275195 15.557812  L 22.64707 15.557812  L 22.64707 13.2  Q 23.556445 14.854687 24.325195 15.379687  Q 25.093945 15.909375 26.017383 15.909375  Q 27.348633 15.909375 28.726758 15.060937  L 27.817383 12.614062  Q 26.851758 13.185937 25.886133 13.185937  Q 25.018945 13.185937 24.329883 12.665625  Q 23.64082 12.145312 23.350195 11.221875  Q 22.90957 9.815625 22.90957 8.146875  L 22.90957 0  L 20.275195 0  z M 29.313867 7.776562  Q 29.313867 12.098437 31.713867 14.179688  Q 33.720117 15.909375 36.607617 15.909375  Q 39.813867 15.909375 41.848242 13.804688  Q 43.887305 11.704688 43.887305 7.996875  Q 43.887305 4.996875 42.987305 3.271875  Q 42.087305 1.551562 40.362305 0.6  Q 38.641992 -0.351562 36.607617 -0.351562  Q 33.34043 -0.351562 31.324805 1.74375  Q 29.313867 3.839062 29.313867 7.776562  z M 32.023242 7.776562  Q 32.023242 4.790625 33.326367 3.304688  Q 34.629492 1.81875 36.607617 1.81875  Q 38.57168 1.81875 39.874805 3.309375  Q 41.17793 4.804688 41.17793 7.865625  Q 41.17793 10.753125 39.86543 12.239062  Q 38.55293 13.725 36.607617 13.725  Q 34.629492 13.725 33.326367 12.24375  Q 32.023242 10.767188 32.023242 7.776562  z M 46.978125 0  L 46.978125 15.557812  L 49.335938 15.557812  L 49.335938 13.373437  Q 50.067187 14.517187 51.28125 15.210938  Q 52.5 15.909375 54.051562 15.909375  Q 55.78125 15.909375 56.8875 15.192187  Q 57.99375 14.475 58.448437 13.185937  Q 60.295312 15.909375 63.253125 15.909375  Q 65.56875 15.909375 66.810937 14.625  Q 68.057812 13.345313 68.057812 10.678125  L 68.057812 0  L 65.432812 0  L 65.432812 9.801562  Q 65.432812 11.38125 65.175 12.075  Q 64.921875 12.773438 64.246875 13.195312  Q 63.576562 13.621875 62.667187 13.621875  Q 61.026562 13.621875 59.939062 12.529687  Q 58.85625 11.442187 58.85625 9.0375  L 58.85625 0  L 56.221875 0  L 56.221875 10.10625  Q 56.221875 11.864062 55.575 12.740625  Q 54.932812 13.621875 53.465625 13.621875  Q 52.354687 13.621875 51.407812 13.035937  Q 50.465625 12.45 50.039062 11.320312  Q 49.6125 10.195312 49.6125 8.071875  L 49.6125 0  L 46.978125 0  z M 90.95332 5.010937  L 93.676758 4.673437  Q 93.03457 2.2875 91.29082 0.965625  Q 89.54707 -0.351562 86.837695 -0.351562  Q 83.425195 -0.351562 81.423633 1.748437  Q 79.42207 3.853125 79.42207 7.645312  Q 79.42207 11.573437 81.442383 13.739062  Q 83.467383 15.909375 86.687695 15.909375  Q 89.80957 15.909375 91.787695 13.785937  Q 93.76582 11.6625 93.76582 7.809375  Q 93.76582 7.575 93.751758 7.10625  L 82.150195 7.10625  Q 82.295508 4.542187 83.598633 3.178125  Q 84.901758 1.81875 86.851758 1.81875  Q 88.300195 1.81875 89.326758 2.578125  Q 90.35332 3.342188 90.95332 5.010937  z M 82.295508 9.271875  L 90.981445 9.271875  Q 90.808008 11.235938 89.987695 12.215625  Q 88.726758 13.739062 86.720508 13.739062  Q 84.901758 13.739062 83.664258 12.525  Q 82.426758 11.310937 82.295508 9.271875  z M 101.309766 0  L 95.389453 15.557812  L 98.173828 15.557812  L 101.516016 6.239063  Q 102.055078 4.729687 102.509766 3.107813  Q 102.861328 4.335938 103.489453 6.065625  L 106.948828 15.557812  L 109.658203 15.557812  L 103.770703 0  L 101.309766 0  z M 112.001953 18.440625  L 112.001953 21.473437  L 114.641016 21.473437  L 114.641016 18.440625  L 112.001953 18.440625  z M 112.001953 0  L 112.001953 15.557812  L 114.641016 15.557812  L 114.641016 0  L 112.001953 0  z M 128.745117 0  L 128.745117 1.964062  Q 127.263867 -0.351562 124.395117 -0.351562  Q 122.53418 -0.351562 120.973242 0.675  Q 119.412305 1.701562 118.554492 3.539062  Q 117.701367 5.376562 117.701367 7.7625  Q 117.701367 10.092187 118.474805 11.990625  Q 119.25293 13.889062 120.804492 14.896875  Q 122.360742 15.909375 124.27793 15.909375  Q 125.68418 15.909375 126.781055 15.314062  Q 127.882617 14.723437 128.57168 13.771875  L 128.57168 21.473437  L 131.191992 21.473437  L 131.191992 0  L 128.745117 0  z M 120.410742 7.7625  Q 120.410742 4.776562 121.666992 3.295313  Q 122.92793 1.81875 124.643555 1.81875  Q 126.373242 1.81875 127.57793 3.229687  Q 128.787305 4.645313 128.787305 7.542187  Q 128.787305 10.739062 127.554492 12.229687  Q 126.326367 13.725 124.526367 13.725  Q 122.768555 13.725 121.587305 12.290625  Q 120.410742 10.85625 120.410742 7.7625  z M 145.9875 5.010937  L 148.710938 4.673437  Q 148.06875 2.2875 146.325 0.965625  Q 144.58125 -0.351562 141.871875 -0.351562  Q 138.459375 -0.351562 136.457812 1.748437  Q 134.45625 3.853125 134.45625 7.645312  Q 134.45625 11.573437 136.476562 13.739062  Q 138.501563 15.909375 141.721875 15.909375  Q 144.84375 15.909375 146.821875 13.785937  Q 148.8 11.6625 148.8 7.809375  Q 148.8 7.575 148.785937 7.10625  L 137.184375 7.10625  Q 137.329688 4.542187 138.632812 3.178125  Q 139.935937 1.81875 141.885937 1.81875  Q 143.334375 1.81875 144.360938 2.578125  Q 145.3875 3.342188 145.9875 5.010937  z M 137.329688 9.271875  L 146.015625 9.271875  Q 145.842187 11.235938 145.021875 12.215625  Q 143.760937 13.739062 141.754687 13.739062  Q 139.935937 13.739062 138.698437 12.525  Q 137.460938 11.310937 137.329688 9.271875  z M 152.02207 0  L 152.02207 15.557812  L 154.393945 15.557812  L 154.393945 13.345313  Q 156.10957 15.909375 159.343945 15.909375  Q 160.750195 15.909375 161.931445 15.403125  Q 163.112695 14.896875 163.698633 14.076562  Q 164.28457 13.25625 164.518945 12.13125  Q 164.664258 11.395312 164.664258 9.567187  L 164.664258 0  L 162.025195 0  L 162.025195 9.464062  Q 162.025195 11.076562 161.71582 11.873437  Q 161.411133 12.670312 160.62832 13.14375  Q 159.845508 13.621875 158.79082 13.621875  Q 157.10332 13.621875 155.879883 12.553125  Q 154.656445 11.484375 154.656445 8.498437  L 154.656445 0  L 152.02207 0  z M 178.859766 5.7  L 181.451953 5.3625  Q 181.025391 2.68125 179.272266 1.1625  Q 177.523828 -0.351562 174.973828 -0.351562  Q 171.781641 -0.351562 169.841016 1.734375  Q 167.900391 3.825 167.900391 7.720312  Q 167.900391 10.2375 168.734766 12.126563  Q 169.569141 14.020312 171.275391 14.9625  Q 172.981641 15.909375 174.992578 15.909375  Q 177.523828 15.909375 179.136328 14.625  Q 180.748828 13.345313 181.203516 10.9875  L 178.639453 10.589062  Q 178.273828 12.159375 177.341016 12.946875  Q 176.412891 13.739062 175.091016 13.739062  Q 173.098828 13.739062 171.851953 12.309375  Q 170.609766 10.884375 170.609766 7.795312  Q 170.609766 4.659375 171.809766 3.239062  Q 173.014453 1.81875 174.945703 1.81875  Q 176.497266 1.81875 177.537891 2.770312  Q 178.578516 3.721875 178.859766 5.7  z M 194.356641 5.010937  L 197.080078 4.673437  Q 196.437891 2.2875 194.694141 0.965625  Q 192.950391 -0.351562 190.241016 -0.351562  Q 186.828516 -0.351562 184.826953 1.748437  Q 182.825391 3.853125 182.825391 7.645312  Q 182.825391 11.573437 184.845703 13.739062  Q 186.870703 15.909375 190.091016 15.909375  Q 193.212891 15.909375 195.191016 13.785937  Q 197.169141 11.6625 197.169141 7.809375  Q 197.169141 7.575 197.155078 7.10625  L 185.553516 7.10625  Q 185.698828 4.542187 187.001953 3.178125  Q 188.305078 1.81875 190.255078 1.81875  Q 191.703516 1.81875 192.730078 2.578125  Q 193.756641 3.342188 194.356641 5.010937  z M 185.698828 9.271875  L 194.384766 9.271875  Q 194.211328 11.235938 193.391016 12.215625  Q 192.130078 13.739062 190.123828 13.739062  Q 188.305078 13.739062 187.067578 12.525  Q 185.830078 11.310937 185.698828 9.271875  z M 214.482422 2.357813  L 214.862109 0.028125  Q 213.751172 -0.20625 212.869922 -0.20625  Q 211.435547 -0.20625 210.643359 0.248437  Q 209.855859 0.703125 209.532422 1.44375  Q 209.208984 2.184375 209.208984 4.55625  L 209.208984 13.504687  L 207.277734 13.504687  L 207.277734 15.557812  L 209.208984 15.557812  L 209.208984 19.410937  L 211.829297 20.990625  L 211.829297 15.557812  L 214.482422 15.557812  L 214.482422 13.504687  L 211.829297 13.504687  L 211.829297 4.410938  Q 211.829297 3.28125 211.969922 2.957812  Q 212.110547 2.639063 212.424609 2.446875  Q 212.738672 2.254687 213.324609 2.254687  Q 213.765234 2.254687 214.482422 2.357813  z M 216.081445 7.776562  Q 216.081445 12.098437 218.481445 14.179688  Q 220.487695 15.909375 223.375195 15.909375  Q 226.581445 15.909375 228.61582 13.804688  Q 230.654883 11.704688 230.654883 7.996875  Q 230.654883 4.996875 229.754883 3.271875  Q 228.854883 1.551562 227.129883 0.6  Q 225.40957 -0.351562 223.375195 -0.351562  Q 220.108008 -0.351562 218.092383 1.74375  Q 216.081445 3.839062 216.081445 7.776562  z M 218.79082 7.776562  Q 218.79082 4.790625 220.093945 3.304688  Q 221.39707 1.81875 223.375195 1.81875  Q 225.339258 1.81875 226.642383 3.309375  Q 227.945508 4.804688 227.945508 7.865625  Q 227.945508 10.753125 226.633008 12.239062  Q 225.320508 13.725 223.375195 13.725  Q 221.39707 13.725 220.093945 12.24375  Q 218.79082 10.767188 218.79082 7.776562  z M 244.513477 0  L 242.066602 0  L 242.066602 21.473437  L 244.700977 21.473437  L 244.700977 13.814063  Q 246.374414 15.909375 248.966602 15.909375  Q 250.400977 15.909375 251.680664 15.328125  Q 252.965039 14.751562 253.790039 13.701562  Q 254.619727 12.65625 255.088477 11.175  Q 255.557227 9.698437 255.557227 8.010937  Q 255.557227 4.0125 253.579102 1.828125  Q 251.600977 -0.351562 248.835352 -0.351562  Q 246.079102 -0.351562 244.513477 1.95  L 244.513477 0  z M 244.480664 7.89375  Q 244.480664 5.1 245.244727 3.853125  Q 246.491602 1.81875 248.615039 1.81875  Q 250.340039 1.81875 251.600977 3.31875  Q 252.861914 4.81875 252.861914 7.795312  Q 252.861914 10.842187 251.652539 12.290625  Q 250.443164 13.739062 248.732227 13.739062  Q 247.002539 13.739062 245.741602 12.239062  Q 244.480664 10.739062 244.480664 7.89375  z M 269.415234 5.010937  L 272.138672 4.673437  Q 271.496484 2.2875 269.752734 0.965625  Q 268.008984 -0.351562 265.299609 -0.351562  Q 261.887109 -0.351562 259.885547 1.748437  Q 257.883984 3.853125 257.883984 7.645312  Q 257.883984 11.573437 259.904297 13.739062  Q 261.929297 15.909375 265.149609 15.909375  Q 268.271484 15.909375 270.249609 13.785937  Q 272.227734 11.6625 272.227734 7.809375  Q 272.227734 7.575 272.213672 7.10625  L 260.612109 7.10625  Q 260.757422 4.542187 262.060547 3.178125  Q 263.363672 1.81875 265.313672 1.81875  Q 266.762109 1.81875 267.788672 2.578125  Q 268.815234 3.342188 269.415234 5.010937  z M 260.757422 9.271875  L 269.443359 9.271875  Q 269.269922 11.235938 268.449609 12.215625  Q 267.188672 13.739062 265.182422 13.739062  Q 263.363672 13.739062 262.126172 12.525  Q 260.888672 11.310937 260.757422 9.271875  z M 281.206055 2.357813  L 281.585742 0.028125  Q 280.474805 -0.20625 279.593555 -0.20625  Q 278.15918 -0.20625 277.366992 0.248437  Q 276.579492 0.703125 276.256055 1.44375  Q 275.932617 2.184375 275.932617 4.55625  L 275.932617 13.504687  L 274.001367 13.504687  L 274.001367 15.557812  L 275.932617 15.557812  L 275.932617 19.410937  L 278.55293 20.990625  L 278.55293 15.557812  L 281.206055 15.557812  L 281.206055 13.504687  L 278.55293 13.504687  L 278.55293 4.410938  Q 278.55293 3.28125 278.693555 2.957812  Q 278.83418 2.639063 279.148242 2.446875  Q 279.462305 2.254687 280.048242 2.254687  Q 280.488867 2.254687 281.206055 2.357813  z M 289.541016 2.357813  L 289.920703 0.028125  Q 288.809766 -0.20625 287.928516 -0.20625  Q 286.494141 -0.20625 285.701953 0.248437  Q 284.914453 0.703125 284.591016 1.44375  Q 284.267578 2.184375 284.267578 4.55625  L 284.267578 13.504687  L 282.336328 13.504687  L 282.336328 15.557812  L 284.267578 15.557812  L 284.267578 19.410937  L 286.887891 20.990625  L 286.887891 15.557812  L 289.541016 15.557812  L 289.541016 13.504687  L 286.887891 13.504687  L 286.887891 4.410938  Q 286.887891 3.28125 287.028516 2.957812  Q 287.169141 2.639063 287.483203 2.446875  Q 287.797266 2.254687 288.383203 2.254687  Q 288.823828 2.254687 289.541016 2.357813  z M 302.769727 5.010937  L 305.493164 4.673437  Q 304.850977 2.2875 303.107227 0.965625  Q 301.363477 -0.351562 298.654102 -0.351562  Q 295.241602 -0.351562 293.240039 1.748437  Q 291.238477 3.853125 291.238477 7.645312  Q 291.238477 11.573437 293.258789 13.739062  Q 295.283789 15.909375 298.504102 15.909375  Q 301.625977 15.909375 303.604102 13.785937  Q 305.582227 11.6625 305.582227 7.809375  Q 305.582227 7.575 305.568164 7.10625  L 293.966602 7.10625  Q 294.111914 4.542187 295.415039 3.178125  Q 296.718164 1.81875 298.668164 1.81875  Q 300.116602 1.81875 301.143164 2.578125  Q 302.169727 3.342188 302.769727 5.010937  z M 294.111914 9.271875  L 302.797852 9.271875  Q 302.624414 11.235938 301.804102 12.215625  Q 300.543164 13.739062 298.536914 13.739062  Q 296.718164 13.739062 295.480664 12.525  Q 294.243164 11.310937 294.111914 9.271875  z M 308.776172 0  L 308.776172 15.557812  L 311.148047 15.557812  L 311.148047 13.2  Q 312.057422 14.854687 312.826172 15.379687  Q 313.594922 15.909375 314.518359 15.909375  Q 315.849609 15.909375 317.227734 15.060937  L 316.318359 12.614062  Q 315.352734 13.185937 314.387109 13.185937  Q 313.519922 13.185937 312.830859 12.665625  Q 312.141797 12.145312 311.851172 11.221875  Q 311.410547 9.815625 311.410547 8.146875  L 311.410547 0  L 308.776172 0  z M 326.501367 6.9  L 329.17793 7.134375  Q 329.370117 5.521875 330.063867 4.490625  Q 330.762305 3.459375 332.224805 2.821875  Q 333.691992 2.184375 335.524805 2.184375  Q 337.14668 2.184375 338.393555 2.667187  Q 339.64043 3.15 340.245117 3.989062  Q 340.854492 4.832813 340.854492 5.83125  Q 340.854492 6.839062 340.268555 7.59375  Q 339.682617 8.348437 338.337305 8.864062  Q 337.470117 9.201562 334.512305 9.909375  Q 331.554492 10.621875 330.368555 11.25  Q 328.826367 12.05625 328.07168 13.246875  Q 327.32168 14.442187 327.32168 15.923437  Q 327.32168 17.55 328.24043 18.960938  Q 329.163867 20.376562 330.935742 21.107812  Q 332.712305 21.839063 334.87793 21.839063  Q 337.263867 21.839063 339.087305 21.070312  Q 340.91543 20.301562 341.895117 18.80625  Q 342.874805 17.315625 342.949805 15.426562  L 340.226367 15.220312  Q 340.006055 17.254687 338.735742 18.295312  Q 337.470117 19.335938 334.995117 19.335938  Q 332.416992 19.335938 331.235742 18.389062  Q 330.05918 17.446875 330.05918 16.115625  Q 330.05918 14.957812 330.893555 14.207812  Q 331.713867 13.4625 335.17793 12.679688  Q 338.641992 11.896875 339.931055 11.310937  Q 341.806055 10.44375 342.69668 9.117188  Q 343.591992 7.795312 343.591992 6.065625  Q 343.591992 4.35 342.612305 2.83125  Q 341.632617 1.317187 339.79043 0.473437  Q 337.95293 -0.365625 335.656055 -0.365625  Q 332.74043 -0.365625 330.766992 0.482812  Q 328.798242 1.33125 327.67793 3.0375  Q 326.557617 4.748437 326.501367 6.9  z M 363.751758 2.301562  Q 365.729883 0.9375 367.398633 0.309375  L 366.564258 -1.66875  Q 364.248633 -0.834375 361.94707 0.965625  Q 359.561133 -0.365625 356.673633 -0.365625  Q 353.758008 -0.365625 351.386133 1.040625  Q 349.014258 2.446875 347.729883 4.992188  Q 346.450195 7.542187 346.450195 10.739062  Q 346.450195 13.917187 347.739258 16.523438  Q 349.02832 19.129687 351.40957 20.49375  Q 353.79082 21.857812 356.73457 21.857812  Q 359.706445 21.857812 362.092383 20.442187  Q 364.483008 19.026563 365.73457 16.485937  Q 366.986133 13.945312 366.986133 10.753125  Q 366.986133 8.1 366.179883 5.98125  Q 365.37832 3.867188 363.751758 2.301562  z M 357.493945 5.934375  Q 359.954883 5.245312 361.55332 3.88125  Q 364.056445 6.16875 364.056445 10.753125  Q 364.056445 13.359375 363.170508 15.304688  Q 362.28457 17.254687 360.57832 18.332812  Q 358.87207 19.410937 356.748633 19.410937  Q 353.570508 19.410937 351.475195 17.235937  Q 349.379883 15.060937 349.379883 10.739062  Q 349.379883 6.548437 351.451758 4.307812  Q 353.523633 2.067187 356.748633 2.067187  Q 358.27207 2.067187 359.617383 2.639063  Q 358.286133 3.501562 356.804883 3.867188  L 357.493945 5.934375  z M 370.694531 0  L 370.694531 21.473437  L 373.535156 21.473437  L 373.535156 2.535937  L 384.110156 2.535937  L 384.110156 0  L 370.694531 0  z M 387.904102 0  L 387.904102 3.004687  L 390.908789 3.004687  L 390.908789 0  L 387.904102 0  z " transform="translate(60 263) scale(1 -1)" fill="#087F6A" /></svg><text x="586" y="185" fill="#102941" font-family="Arial" font-size="23" font-weight="500" text-anchor="start">Let evidence make the case.</text>
+<g transform="translate(1183 81) rotate(5 91 46)"><rect width="182" height="92" rx="3" fill="#fff" stroke="#b8cbc5" stroke-width="1.8"/><path d="M7 7H175V85H7Z" fill="none" stroke="#d5e0db"/>
+<text x="91" y="35" text-anchor="middle" font-family="Arial" font-size="15" fill="#516d7e">EXECUTABLE</text><path d="M66 49H116M66 57H116M88 43 96 64" stroke="#b74745" stroke-width="2.7"/><text x="91" y="78" text-anchor="middle" font-family="Arial" font-size="15" fill="#102941">CORRECT</text></g>
+<rect x="36" y="219" width="270" height="450" rx="14" fill="#e7f0f5" stroke="#b8d1df" stroke-width="1.3"/>
+<text x="171" y="253" font-size="20" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Leading open-source</text>
+<text x="171" y="281" font-size="18" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Text-to-SQL frameworks</text>
+<rect x="75" y="302" width="192" height="28" rx="5" fill="#fff" stroke="#b8d1df"/>
+<text x="171" y="322" font-size="16" fill="#235a83" font-weight="600" text-anchor="middle" class="label ">DAIL-SQL</text>
+<rect x="75" y="337" width="192" height="28" rx="5" fill="#fff" stroke="#b8d1df"/>
+<text x="171" y="357" font-size="16" fill="#235a83" font-weight="600" text-anchor="middle" class="label ">DeepEye-SQL</text>
+<g stroke="#102941" stroke-width="2.3" fill="#fff"><rect x="126" y="389" width="90" height="58" rx="9"/><path d="M145 389V381M162 389V381M180 389V381M197 389V381M145 447V455M162 447V455M180 447V455M197 447V455M126 403H118M126 420H118M216 403H224M216 420H224" fill="none"/></g>
+<path d="m151 403-11 12 11 12m39-24 11 12-11 12m-14-29-10 34" fill="none" stroke="#1287ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M171 461V482" fill="none" stroke="#102941" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<use href="#query" x="126" y="491" width="90" height="105"/>
+<path d="m217 549 20 35h-40Z" fill="#faead2" stroke="#a66c22" stroke-width="2"/><path d="M217 559V569M217 576V576" stroke="#a66c22" stroke-width="3" stroke-linecap="round"/>
+<text x="171" y="620" font-size="22" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Generated SQL</text>
+<text x="171" y="647" font-size="15" fill="#996326" font-weight="400" text-anchor="middle" class="label ">May contain semantic errors</text>
+<rect x="330" y="219" width="774" height="450" rx="14" fill="#eef6f4" stroke="#c0dad1" stroke-width="1.3"/>
+<text x="355" y="256" font-size="26" fill="#102941" font-weight="600" text-anchor="start" class="label ">PROVE</text>
+<text x="475" y="255" font-size="19" fill="#516d7e" font-weight="400" text-anchor="start" class="label ">Progressive repair of generated SQL</text>
+<use href="#detective" x="343" y="385" width="166" height="196"/>
+<path d="M356 301H492Q500 301 500 309V352Q500 360 492 360H450L438 372 438 360H356Q348 360 348 352V309Q348 301 356 301Z" fill="#fff" stroke="#8faab6" stroke-width="1.5"/>
+<text x="363" y="325" font-size="18" fill="#102941" font-weight="600" text-anchor="start" class="label ">Question</text>
+<text x="363" y="348" font-size="17" fill="#102941" font-weight="400" text-anchor="start" class="label ">&amp; context</text>
+<text x="587" y="306" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">01  Question</text>
+<text x="587" y="327" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">requirements</text>
+<use href="#requirements" x="529" y="340" width="116" height="116"/>
+<rect x="558" y="365" width="69" height="57" rx="6" fill="#fff" stroke="#8faab6" stroke-width="1.4"/><path d="M570 422V431L581 422" fill="#fff" stroke="#8faab6" stroke-width="1.4"/>
+<circle cx="591" cy="392" r="29" fill="#effaf8" stroke="#102941" stroke-width="2.6"/><circle cx="591" cy="392" r="25" fill="none" stroke="#087f6a" stroke-width="1.8"/><path d="M612 414 635 437" fill="none" stroke="#102941" stroke-width="8" stroke-linecap="round"/><path d="M613 415 633 435" fill="none" stroke="#087f6a" stroke-width="3" stroke-linecap="round"/>
+<text x="591" y="388" font-size="14" fill="#087f6a" font-weight="600" text-anchor="middle" class="label ">each</text>
+<text x="591" y="405" font-size="14" fill="#087f6a" font-weight="600" text-anchor="middle" class="label ">all</text>
+<text x="587" y="489" font-size="16" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Find the clues</text>
+<path d="M652 399H696" fill="none" stroke="#087f6a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green-arrow)" />
+<text x="782" y="306" font-size="16" fill="#102941" font-weight="600" text-anchor="middle" class="label ">02  Evidence-guided</text>
+<text x="782" y="327" font-size="16" fill="#102941" font-weight="600" text-anchor="middle" class="label ">repair</text>
+<use href="#evidence" x="716" y="340" width="132" height="121"/>
+<text x="782" y="487" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Collect database</text>
+<text x="782" y="508" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">evidence</text>
+<use href="#query" x="697" y="580" width="40" height="47"/>
+<text x="744" y="608" font-size="13" fill="#516d7e" font-weight="400" text-anchor="start" class="label ">Generated SQL</text>
+<path d="M782 575V542" fill="none" stroke="#087f6a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green-arrow)" />
+<use href="#db" x="838" y="552" width="47" height="47"/>
+<path d="M861 549V475Q861 456 844 451" fill="none" stroke="#087f6a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green-arrow)" />
+<path d="M307 513H330" fill="none" stroke="#102941" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M864 399H902" fill="none" stroke="#087f6a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green-arrow)" />
+<text x="983" y="313" font-size="16" fill="#102941" font-weight="600" text-anchor="middle" class="label ">03  Review the repair</text>
+<use href="#review" x="917" y="338" width="126" height="130"/>
+<text x="983" y="487" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Complete SQL</text>
+<text x="983" y="508" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">proposal</text>
+<path d="M1051 429Q1082 429 1082 465V611Q1082 638 1053 638H705Q685 638 685 618V450Q685 430 708 430" fill="none" stroke="#087f6a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green-arrow)" />
+<text x="838" y="621" font-size="14" fill="#087f6a" font-weight="400" text-anchor="start" class="label ">Need more evidence? Continue.</text>
+<rect x="1132" y="330" width="246" height="225" rx="8" fill="#fff" stroke="#c7d8d4" stroke-width="1.6"/>
+<use href="#accepted" x="1195" y="351" width="124" height="128"/>
+<text x="1255" y="501" font-size="23" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Final SQL</text>
+<text x="1255" y="532" font-size="15" fill="#516d7e" font-weight="400" text-anchor="middle" class="label ">Latest accepted query</text>
+<path d="M1050 387H1120" fill="none" stroke="#102941" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="36" y="720" width="1368" height="400" rx="14" fill="#f7f0e4" stroke="#e1cfac" stroke-width="1.3"/>
+<text x="60" y="756" font-size="14" fill="#a66c22" font-weight="700" text-anchor="start" class="label ">HUMAN-REVIEWED GOLD SQL</text>
+<text x="60" y="804" font-size="35" fill="#102941" font-weight="600" text-anchor="start" class="label serif">Chery-SQL</text>
+<text x="60" y="843" font-size="21" fill="#102941" font-weight="400" text-anchor="start" class="label ">Better gold SQL.</text>
+<text x="60" y="873" font-size="19" fill="#102941" font-weight="400" text-anchor="start" class="label ">More reliable evaluation.</text>
+<text x="60" y="920" font-size="15" fill="#a66c22" font-weight="600" text-anchor="start" class="label ">Spider family · 5 datasets</text>
+<rect x="60" y="935" width="112" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="116.0" y="953" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Spider dev</text>
+<rect x="180" y="935" width="130" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="245.0" y="953" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Spider-Syn</text>
+<rect x="60" y="969" width="150" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="135.0" y="987" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Spider-Realistic</text>
+<rect x="218" y="969" width="94" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="265.0" y="987" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Spider-DK</text>
+<rect x="60" y="1003" width="100" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="110.0" y="1021" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">CSpider</text>
+<text x="60" y="1060" font-size="15" fill="#a66c22" font-weight="600" text-anchor="start" class="label ">BIRD Mini-Dev · 3 dialects</text>
+<rect x="60" y="1075" width="66" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="93.0" y="1093" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">SQLite</text>
+<rect x="134" y="1075" width="66" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="167.0" y="1093" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">MySQL</text>
+<rect x="208" y="1075" width="104" height="26" rx="5" fill="#fffaf0" stroke="#dfcda9"/>
+<text x="260.0" y="1093" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">PostgreSQL</text>
+<text x="441" y="792" font-size="18" fill="#102941" font-weight="600" text-anchor="middle" class="label ">SQL review materials</text>
+<use href="#sql-pair" x="370" y="810" width="142" height="117"/>
+<text x="441" y="947" font-size="15" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Anonymous queries</text>
+<use href="#execution" x="389" y="964" width="105" height="47"/>
+<text x="441" y="1034" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Read-only execution</text>
+<text x="441" y="1055" font-size="13" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Status · rows · samples</text>
+<path d="M514 886H549" fill="none" stroke="#a66c22" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-arrow)" />
+<rect x="563" y="779" width="239" height="276" rx="8" fill="#fffaf0" stroke="#dac49f" stroke-width="1.4"/>
+<text x="682" y="808" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">01  Anonymous review</text>
+<use href="#blind" x="641" y="827" width="82" height="79"/>
+<text x="682" y="930" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Qwen3.7-Max</text>
+<text x="682" y="956" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">Question · context · schema</text>
+<text x="682" y="979" font-size="14" fill="#766344" font-weight="400" text-anchor="middle" class="label ">+ execution observations</text>
+<path d="M579 998H786" fill="none" stroke="#e4d8c0"/>
+<text x="682" y="1032" font-size="13" fill="#a66c22" font-weight="600" text-anchor="middle" class="label ">Sources &amp; traces hidden</text>
+<path d="M808 886H832" fill="none" stroke="#a66c22" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-arrow)" />
+<rect x="845" y="779" width="239" height="276" rx="8" fill="#fffaf0" stroke="#dac49f" stroke-width="1.4"/>
+<text x="964" y="808" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">02  Human review</text>
+<use href="#human" x="895" y="824" width="138" height="123"/>
+<text x="964" y="979" font-size="16" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Review SQL &amp; evidence</text>
+<path d="M860 998H1069" fill="none" stroke="#e4d8c0"/>
+<text x="964" y="1032" font-size="14" fill="#a66c22" font-weight="600" text-anchor="middle" class="label ">Keep or correct SQL</text>
+<path d="M1090 908H1120" fill="none" stroke="#a66c22" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-arrow)" />
+<use href="#gold-query" x="1142" y="843" width="178" height="153"/>
+<text x="1231" y="1025" font-size="21" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Gold SQL</text>
+<text x="1231" y="1053" font-size="16" fill="#766344" font-weight="400" text-anchor="middle" class="label ">+ review records</text>
+<path d="M1255 562V650" fill="none" stroke="#102941" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="1138" y="661" width="234" height="112" rx="7" fill="#edf7f4" stroke="#a5cec3" stroke-width="1.8"/>
+<g color="#087f6a">
+<use href="#compare" x="1229" y="670" width="51" height="45"/>
+</g>
+<text x="1255" y="747" font-size="17" fill="#102941" font-weight="600" text-anchor="middle" class="label ">Evaluate repaired SQL</text>
+<path d="M1255 835V780" fill="none" stroke="#a66c22" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gold-arrow)" />
+</svg>

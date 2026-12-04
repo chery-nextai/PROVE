@@ -10,7 +10,7 @@
 
 LLM-generated SQL can execute successfully yet fail to answer the question correctly, as documented in [SQLens](https://arxiv.org/abs/2506.04494). **PROVE progressively repairs candidate SQL using question requirements and on-demand database evidence, within shared per-question call budgets.**
 
-<p align="center"><a href="assets/readme/prove-concept.png"><img src="assets/readme/prove-concept.png" alt="Concept illustration: question, candidate SQL and database feed an evidence-guided repair loop; offline Chery-SQL construction supports evaluation of the saved SQL." width="100%"></a></p>
+<p align="center"><a href="assets/readme/prove-concept.png"><img src="assets/readme/prove-concept.png" alt="PROVE uses question requirements and database evidence to progressively repair generated SQL. Chery-SQL combines anonymous model assessment and human review across five Spider-family datasets and three BIRD dialects; gold SQL is used only for evaluation." width="100%"></a></p>
 
 Key contributions:
 
