@@ -1,10 +1,10 @@
-# Chery-SQL curation
+# Chery-SQL gold SQL review
 
 Chery-SQL provides human-reviewed gold SQL for the Spider family and BIRD Mini-Dev. The review materials make annotation decisions inspectable alongside the selected queries. [Browse gold SQL](../evaluation/gold_sql/chery_sql/README.md) · [Explore review trajectories](../trajectories/chery_sql/README.md)
 
-## Coverage
+## Datasets and SQL dialects
 
-| Benchmark setting | Question–setting records | SQL text changes | Custom selections |
+| Dataset or SQL dialect | Question records | SQL text changes | Custom selections |
 | --- | ---: | ---: | ---: |
 | Spider dev | 1,034 | 147 | 11 |
 | CSpider | 1,034 | 211 | 47 |
@@ -22,9 +22,11 @@ Counts summarize the source review workbooks. SQL text changes are measured agai
 
 Model-assisted assessment compares anonymized SQL using the question, context, schema, and execution observations. SQL sources and PROVE traces are hidden at this stage. Human reviewers make the final decisions and may consult both sources and repair traces.
 
-![Chery-SQL review process](../assets/readme/chery-construction.png)
+![How to build Chery-SQL for the Spider family and BIRD Mini-Dev](../assets/readme/chery-sql-review.png)
 
-The workbooks contain 3,467 populated decision cells, including automatic markers. Blank cells fall back to official SQL; workbook fields alone cannot establish human review coverage.
+[Paper Figure 3](../assets/readme/chery-construction.png)
+
+The workbooks contain 3,467 populated decision cells, including automatic markers. Blank cells fall back to official SQL; workbook fields alone cannot establish which questions received individual human review.
 
 ## Examples
 
@@ -34,4 +36,4 @@ The workbooks contain 3,467 populated decision cells, including automatic marker
 | Spider dev qid 125 | A text-valued horsepower column is compared directly with a number | Compare numeric horsepower values. |
 | Spider dev qid 1028 | A union is used for citizenships shared by two age groups | Use an intersection to require membership in both groups. |
 
-Gold SQL and offline review records are unavailable during online repair. Human curation may use PROVE traces, so official and TS-SQL gold provide supplementary evaluations.
+Gold SQL and offline review records are unavailable during repair. Human reviewers may consult PROVE traces when selecting or correcting gold SQL. We also report scores against official gold SQL and TS-SQL-based gold.
