@@ -3,6 +3,12 @@
 <h1 align="center">PROVE</h1>
 <p align="center"><strong>Progressive Repair of Text-to-SQL with On-Demand, Verifiable Evidence</strong></p>
 <p align="center"><a href="https://github.com/simon-xu-dev">Weifeng Xu</a> · <a href="https://github.com/chery-nextai">Shiqi Fan</a> · <a href="https://github.com/chery-nextai">Hai Liu</a> · <a href="https://github.com/chery-nextai">Hanling Yi</a> · <a href="https://github.com/chery-nextai">Changwang Zhang</a> · <a href="https://github.com/chery-nextai">Chuang Dai</a><br><a href="https://github.com/chery-nextai">NEXTAI Research Institute</a>, <a href="https://www.chery.cn/">Chery Group</a></p>
+<p align="center">
+  <a href="https://simon-xu-dev.github.io/prove-project/"><img src="https://img.shields.io/badge/Project-Page-086352?style=flat&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
+  <img src="https://img.shields.io/badge/arXiv-Coming_soon-b31b1b?style=flat&amp;logo=arxiv&amp;logoColor=white" alt="arXiv: Coming soon">
+  <a href="https://github.com/chery-nextai/PROVE/stargazers"><img src="https://img.shields.io/github/stars/chery-nextai/PROVE?style=social" alt="GitHub Stars"></a>
+  <a href="https://simon-xu-dev.github.io/prove-project/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcountapi.mileshilliard.com%2Fapi%2Fv1%2Fget%2Fchery_nextai_prove_project_page_views&amp;query=%24.value&amp;label=Project+views&amp;color=086352&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiA0QzYgNCAyIDkgMSAxMmMxIDMgNSA4IDExIDhzMTAtNSAxMS04Yy0xLTMtNS04LTExLTh6bTAgM2E1IDUgMCAxIDEgMCAxMCA1IDUgMCAwIDEgMC0xMHptMCAyYTMgMyAwIDEgMCAwIDYgMyAzIDAgMCAwIDAtNnoiLz48L3N2Zz4%3D&amp;cacheSeconds=300" alt="Project page views"></a>
+</p>
 <p align="center"><a href="#overview">Overview</a> · <a href="#news">News</a> · <a href="#demo">Demo</a> · <a href="#quickstart">Quickstart</a> · <a href="#method">Method</a> · <a href="#chery-sql">Chery-SQL</a> · <a href="#results">Results</a></p>
 
 <a id="overview"></a>
